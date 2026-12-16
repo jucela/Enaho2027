@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?> 
+<resources> 
+   
+    <string name="m_nro">N°</string>
+    <string name="m_nombres">Nombres</string>
+    <string name="m_apellidos">Apellidos</string>
+    <string name="m_sexo">Sexo</string>
+    <string name="m_Edad_anhos">Edad (Años)</string>
+    <string name="m_Edad_meses">Edad (Meses)</string>
+    <string name="m_celular">Teléfono celular</string>
+    <string name="m_fijo">Teléfono fijo</string>
+    <string name="m_actividad">Actividad</string>
+    
+<!--     <string name="campoena01a_fin_titulo">Fin de ENAHO01A</string> -->
+    <string name="campoena01a_p881">88. La entrevista se realiz\u00F3 en:</string>
+    <string name="campoena01a_p882">(Acepte una o más alternativas)</string>  
+
+    
+</resources> 

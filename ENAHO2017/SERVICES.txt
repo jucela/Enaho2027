@@ -1,0 +1,69 @@
+
+URL_RAIZ:https://webapp.inei.gob.pe:8443
+
+ENVIO DE PUNTOS GPS
+----------------------
+URL:/EnahoWeb/webresources/files/ubicacionGpsUsuario
+PARAMETROS:{usuario=JLAVADO, serial=AID_8c7b10c70a145cd9, estado=, anho=2026, conglomerado=, vivienda=, hogar=, resultado=, modo=, bateria=97.0, simulado=false, version=3.1p, tempBattery=27.9, conexion=Wifi, hotspot=false, latitud=-12.0563572, longitud=-77.0427147, fecha=01/07/2026 17:58:20}
+RESPONSE:{"tag":"status","status":true,"error_msg":"ok"}
+
+CONSULTA DE INFORMACION
+-----------------------
+URL:/EnahoWeb/webresources/files/consultaInfo
+PARAMETROS:{dni=45512285}
+RESPONSE:{"tag":"status","status":true,"error_msg":"{\"sistema_integrado_usuario\":\"JLAVADO\",\"usuario\":\"\",\"sistema_monitoreo_usuario\":\"\",\"sistema_integrado_url\":\"https:\/\/webapp.inei.gob.pe:8443\/EnahoWeb\",\"identificar_encuestador_url\":\"https:\/\/www.inei.gob.pe\/estadisticas\/encuestas\/\",\"sistema_monitoreo_url\":\"https:\/\/webapi.inei.gob.pe\/enaho\/\",\"correo\":\"enaho.informatica@gmail.com\"}"}
+
+CONSULTAR  RUTAS
+-----------------------
+URL:/EnahoWeb/webresources/files/consultaRuta
+PARAMETROS:{usuario=JLAVADO, dni=45512285} O {usuario=JZEVALLOS, dni=10182576} con usuario JLAVADO no se peuede enviar.
+RESPONSE: {"tag":"status","status":true,"error_msg":""} o {"tag":"status","status":true,"error_msg":"[{\"result\":\"0\",\"fecha\":\"01\/07\/2026\",\"fechafin\":\"\",\"usuario\":\"JZEVALLOS \",\"actividad\":\"Oficina\",\"idRuta\":\"4474\",\"odei\":\"15\",\"horade\":\"20:23\",\"obv\":\"PRUEBA INFORMÁTICA \",\"fechacreacion\":\"2026-07-01 19:21:51.243\",\"conglome\":\"\",\"vivienda\":\"\",\"dni\":\"10182576\",\"horahasta\":\"21:23\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-07-01 09:36:17.4\",\"obv\":\"\",\"horade\":\"12:00\",\"fechafin\":\"\",\"fecha\":\"01\/07\/2026\",\"usuario\":\"JZEVALLOS\",\"conglome\":\"018045\",\"vivienda\":\"094\",\"actividad\":\"RECUPERAR\",\"idRuta\":\"4473\",\"dni\":\"10182576\",\"horahasta\":\"\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-07-01 09:35:51.883\",\"obv\":\"\",\"horade\":\"10:30\",\"fechafin\":\"\",\"fecha\":\"01\/07\/2026\",\"usuario\":\"JZEVALLOS\",\"conglome\":\"018045\",\"vivienda\":\"016\",\"actividad\":\"RECUPERAR\",\"idRuta\":\"4472\",\"dni\":\"10182576\",\"horahasta\":\"\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-30 15:11:40.89\",\"obv\":\"Se pidió permiso a coordinadora por todo el día por asunto personal \",\"horade\":\"15:10\",\"fechafin\":\"\",\"fecha\":\"30\/06\/2026\",\"usuario\":\"JZEVALLOS\",\"conglome\":\"\",\"vivienda\":\"\",\"actividad\":\"PERMISO PARTICULAR\",\"idRuta\":\"4471\",\"dni\":\"10182576\",\"horahasta\":\"00:00\"}, {\"result\":\"0\",\"fecha\":\"28\/06\/2026\",\"fechafin\":\"\",\"usuario\":\"JZEVALLOS\",\"actividad\":\"Oficina\",\"idRuta\":\"4470\",\"odei\":\"15\",\"horade\":\"23:58\",\"obv\":\"PRUEBA ENAHO\",\"fechacreacion\":\"2026-06-28 23:55:28.69\",\"conglome\":\"\",\"vivienda\":\"\",\"dni\":\"10182576\",\"horahasta\":\"23:59\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-28 12:13:11.003\",\"obv\":\"\",\"horade\":\"12:30\",\"fechafin\":\"\",\"fecha\":\"28\/06\/2026\",\"usuario\":\"JZEVALLOS \",\"conglome\":\"017823\",\"vivienda\":\"\",\"actividad\":\"SUPERVISAR\",\"idRuta\":\"4469\",\"dni\":\"10182576\",\"horahasta\":\"00:00\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-28 08:37:44.827\",\"obv\":\"\",\"horade\":\"10:30\",\"fechafin\":\"\",\"fecha\":\"28\/06\/2026\",\"usuario\":\"JZEVALLOS \",\"conglome\":\"016240\",\"vivienda\":\"053\",\"actividad\":\"RECUPERAR\",\"idRuta\":\"4468\",\"dni\":\"10182576\",\"horahasta\":\"\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-27 09:32:25.273\",\"obv\":\"\",\"horade\":\"09:30\",\"fechafin\":\"\",\"fecha\":\"27\/06\/2026\",\"usuario\":\"JZEVALLOS \",\"conglome\":\"017823\",\"vivienda\":\"\",\"actividad\":\"SUPERVISAR\",\"idRuta\":\"4467\",\"dni\":\"10182576\",\"horahasta\":\"00:00\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-26 09:00:47.81\",\"obv\":\"\",\"horade\":\"09:30\",\"fechafin\":\"\",\"fecha\":\"26\/06\/2026\",\"usuario\":\"JZEVALLOS \",\"conglome\":\"017823\",\"vivienda\":\"\",\"actividad\":\"SUPERVISAR\",\"idRuta\":\"4466\",\"dni\":\"10182576\",\"horahasta\":\"00:00\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-25 06:17:48.107\",\"obv\":\"\",\"horade\":\"09:00\",\"fechafin\":\"\",\"fecha\":\"25\/06\/2026\",\"usuario\":\"JZEVALLOS \",\"conglome\":\"017823\",\"vivienda\":\"\",\"actividad\":\"SUPERVISAR\",\"idRuta\":\"4465\",\"dni\":\"10182576\",\"horahasta\":\"00:00\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-24 14:56:17.96\",\"obv\":\"\",\"horade\":\"16:00\",\"fechafin\":\"\",\"fecha\":\"24\/06\/2026\",\"usuario\":\"JZEVALLOS \",\"conglome\":\"017823\",\"vivienda\":\"\",\"actividad\":\"SUPERVISAR\",\"idRuta\":\"4464\",\"dni\":\"10182576\",\"horahasta\":\"00:00\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-24 11:31:02.733\",\"obv\":\"Reunión recojo de carga de semana se empezó a las 9 de la mañana \",\"horade\":\"11:30\",\"fechafin\":\"\",\"fecha\":\"24\/06\/2026\",\"usuario\":\"JZEVALLOS \",\"conglome\":\"\",\"vivienda\":\"\",\"actividad\":\"OFICINA\",\"idRuta\":\"4463\",\"dni\":\"10182576\",\"horahasta\":\"00:00\"}, {\"odei\":\"15\",\"fechacreacion\":\"2026-06-23 09:11:58.5\",\"obv\":\"\",\"horade\":\"10:00\",\"fechafin\":\"\",\"fecha\":\"23\/06\/2026\",\"usuario\":\"J
+
+CONSULTA HORA DE SERVIDOR
+-----------------------
+URL:/EnahoWeb/webresources/files/consultaHora
+PARAMETROS:----
+RESPONSE:{"hora":"2026-07-01 18:24:01.805"}
+
+ENVIAR RUTA
+-----------------------
+URL:/EnahoWeb/webresources/files/grabarRuta
+PARAMETROS:{usuario=JZEVALLOS, odei=15, dni=10182576, fecha=01-07-2026, fechafin=, horade=20:23, horahasta=21:23, actividad=Oficina, obv=PRUEBA INFORMÁTICA 6, conglome=, vivienda=, result=}
+RESPONSE:{"tag":"status","status":true,"error_msg":"ok"}
+
+ACTUALIZAR RUTA
+-----------------------
+URL:/EnahoWeb/webresources/files/actualizarRuta
+PARAMETROS:{usuario=JZEVALLOS, odei=15, dni=10182576, fecha=01-07-2026, fechafin=, horade=20:23, horahasta=21:23, actividad=Oficina, obv=PRUEBA INFORMÁTICA 6, conglome=, vivienda=, result=, id=4474, fechacreacion=2026-07-01 19:21:51.243}
+RESPONSE:{"tag":"status","status":true,"error_msg":"ok"}
+
+CONSULTAR LISTA DE VIVIENDAS ENVIADAS
+---------------------------------------
+URL:/EnahoWeb/webresources/files/consultaSubidos_v2
+PARAMETROS:{usuario=JLAVADO, modo=1, base=0}
+RESPONSE: {"tag":"status","status":true,"error_msg":"[{\"nombre\":\"2026-000300-023.zip\",\"fechatexto\":\"2026-06-30 02:29:53.583\",\"usuario\":\"JLAVADO\",\"idArchivo\":3295742}, {\"nombre\":\"2026-000110-073.zip\",\"fechatexto\":\"2026-03-25 15:27:49.077\",\"usuario\":\"JLAVADO\",\"idArchivo\":3204255}, {\"nombre\":\"2026-000110-060.zip\",\"fechatexto\":\"2026-03-25 15:16:16.367\",\"usuario\":\"JLAVADO\",\"idArchivo\":3204242}, {\"nombre\":\"2026-000110-029.zip\",\"fechatexto\":\"2026-03-25 15:04:45.837\",\"usuario\":\"JLAVADO\",\"idArchivo\":3204232}, {\"nombre\":\"2026-000110-029.zip\",\"fechatexto\":\"2026-03-25 14:50:48.897\",\"usuario\":\"JLAVADO\",\"idArchivo\":3204221}, {\"nombre\":\"2026-000101-007.zip\",\"fechatexto\":\"2026-02-06 12:39:11.677\",\"usuario\":\"JLAVADO\",\"idArchivo\":3160831}, {\"nombre\":\"2025-000110-014.zip\",\"fechatexto\":\"2025-08-04 10:28:30.977\",\"usuario\":\"JLAVADO\",\"idArchivo\":2995299}, {\"nombre\":\"2025-000110-014.zip\",\"fechatexto\":\"2025-08-03 22:24:55.433\",\"usuario\":\"JLAVADO\",\"idArchivo\":2994971}, {\"nombre\":\"2025-000110-014.zip\",\"fechatexto\":\"2025-08-03 10:09:11.047\",\"usuario\":\"JLAVADO\",\"idArchivo\":2994029}, {\"nombre\":\"2025-000110-014.zip\",\"fechatexto\":\"2025-08-03 09:57:38.373\",\"usuario\":\"JLAVADO\",\"idArchivo\":2994019}, {\"nombre\":\"2025-000105-091.zip\",\"fechatexto\":\"2025-08-02 19:26:32.37\",\"usuario\":\"JLAVADO\",\"idArchivo\":2993696}, {\"nombre\":\"2025-000105-091.zip\",\"fechatexto\":\"2025-08-02 19:22:35.563\",\"usuario\":\"JLAVADO\",\"idArchivo\":2993693}, {\"nombre\":\"2025-000103-090.zip\",\"fechatexto\":\"2025-08-02 19:15:06.19\",\"usuario\":\"JLAVADO\",\"idArchivo\":2993689}, {\"nombre\":\"2025-000103-090.zip\",\"fechatexto\":\"2025-08-02 19:07:52.177\",\"usuario\":\"JLAVADO\",\"idArchivo\":2993684}, {\"nombre\":\"2025-000103-090.zip\",\"fechatexto\":\"2025-08-02 17:20:37.423\",\"usuario\":\"JLAVADO\",\"idArchivo\":2993574}, {\"nombre\":\"2025-015282-091.zip\",\"fechatexto\":\"2025-08-02 16:04:17.617\",\"usuario\":\"JLAVADO\",\"idArchivo\":2993506}, {\"nombre\":\"2025-000101-082.zip\",\"fechatexto\":\"2025-07-02 16:15:49.707\",\"usuario\":\"JLAVADO\",\"idArchivo\":2964108}, {\"nombre\":\"2025-000101-052.zip\",\"fechatexto\":\"2025-07-02 16:01:21.5\",\"usuario\":\"JLAVADO\",\"idArchivo\":2964087}, {\"nombre\":\"2025-000101-026.zip\",\"fechatexto\":\"2025-07-02 15:03:31.797\",\"usuario\":\"JLAVADO\",\"idArchivo\":2964003}, {\"nombre\":\"2025-000101-007.zip\",\"fechatexto\":\"2025-06-30 16:43:25.183\",\"usuario\":\"JLAVADO\",\"idArchivo\":2962183}, {\"nombre\":\"2025-000101-007.zip\",\"fechatexto\":\"2025-06-30 16:42:57.877\",\"usuario\":\"JLAVADO\",\"idArchivo\":2962182}, {\"nombre\":\"2025-000101-007.zip\",\"fechatexto\":\"2025-06-30 16:11:59.197\",\"usuario\":\"JLAVADO\",\"idArchivo\":2962181}, {\"nombre\":\"2025-018065-040.zip\",\"fechatexto\":\"2025-05-13 18:13:10.713\",\"usuario\":\"JLAVADO\",\"idArchivo\":2927330}, {\"nombre\":\"2025-016224-138.zip\",\"fechatexto\":\"2025-05-13 15:58:13.86\",\"usuario\":\"JLAVADO\",\"idArchivo\":2927159}, {\"nombre\":\"2025-017978-024.zip\",\"fechatexto\":\"2025-05-13 15:55:36.723\",\"usuario\":\"JLAVADO\",\"idArchivo\":2927157}, {\"nombre\":\"2025-016219-059.zip\",\"fechatexto\":\"2025-03-11 11:36:25.583\",\"usuario\":\"JLAVADO\",\"idArchivo\":2874177}, {\"nombre\":\"2024-019946-071.zip\",\"fechatexto\":\"2024-08-21 21:59:43.243\",\"usuario\":\"JLAVADO\",\"idArchivo\":2711926}, {\"nombre\":\"2024-019628-009.zip\",\"fechatexto\":\"2024-06-18 10:47:20.043\",\"usuario\":\"JLAVADO\",\"idArchivo\":2649053}]"}
+
+
+ENVIO DE VIVIENDAS (EXPORTACION DE XML)
+---------------------------------------
+URL:/EnahoWeb/webresources/files/uploadMultiple_v2
+PARAMETROS:{file=[Ljava.io.File;@4b9c7f8, usuario=JLAVADO, conexion=Wifi, modo=1, base=0, pin=, json={"INCENTIVOS":[]}}
+RESPONSE:{"tag":"100","status":true,"error_msg":"2026-000300-040.zip   "}
+
+DESCARGA DE BACKUP (IMPORTACION)
+--------------------------------
+URL		  :/EnahoWeb/webresources/files/descargaBackup_v2
+PARAMETROS:{anho=2026, conglomerado=000300, vivienda=023, usuario=JLAVADO, modo=1, base=0}
+RESPONSE  :[B@a7154f5
+
+ENVIAR P110A DEL AGUA
+-----------------------
+URL:/EnahoWeb/webresources/files/aguaService
+PARAMETROS:{usuario=JLAVADO, serial='000000',anho=2026, conglomerado=000300, vivienda=023,hogar=1,fechaInicio="01-07-2026",fechaFin="02-07-2026",p110a="0.5",resultado="1",}
+RESPONSE:{"tag":"status","status":true,"error_msg":"ok"}
+
+
+
+
+
+

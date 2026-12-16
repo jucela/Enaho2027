@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titulo_cobertura_enaho02">Cobertura del ENAHO.02</string>
+    
+    <string name="c_201">201</string>
+    <string name="c_202A">202A</string>
+    <string name="c_202B">202B</string>
+    <string name="c_507">507</string>
+    <string name="c_517">517</string>
+    <string name="c_5118">5118</string>
+    <string name="c_5378">5378</string>
+    
+    <string name="c_agricola">Agrícola</string>
+    <string name="c_p2100_tot">P2100 Tot</string>
+    <string name="c_p2100_ok">P2100 Ok</string>
+    <string name="c_p2400_tot">P2400 Tot</string>
+    <string name="c_p2400_ok">P2400 Ok</string>
+    <string name="c_pecuaria">Pecuaria</string>
+    <string name="c_p2500_tot">P2500 Tot</string>
+    <string name="c_p2500_ok">P2500 Ok</string>
+    <string name="c_p2700_tot">P2700 Tot</string>
+    <string name="c_p2700_ok">P2700 Ok</string>
+    <string name="c_forestal">Forestal</string>
+    <string name="c_p2300_tot">P2300 Tot</string>
+    <string name="c_p2300_ok">P2300 Ok</string>
+    <string name="c_estado">Estado</string>
+    <string name="c_total">Total</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+     <string name="campoena02_cap_2600">2600. SUBPRODUCTOS PECUARIOS</string>
+    <string name="campoena02_cap_2600_subtit">INDIQUE EL NOMBRE DE LOS SUBPRODUCTOS PECUARIOS</string>
+    <string name="campoena02_cap_2600p0">En los últimos 12 meses, de su producción, \u00BFelaboró subproductos pecuarios tales como: leche, queso, mantequilla, miel de abeja, etc.?</string>
+    <string name="campoena02_cap_2600p0_1">1. Si</string>  
+	<string name="campoena02_cap_2600p0_2">2. No</string>
+	<string name="campoena02_cap_2600p1_busqueda_producto">Busqueda Producto:</string>
+    <string name="campoena02_cap_2600p1_producto">Producto</string>
+    <string name="campoena02_cap_2600p1_subproducto">Subproducto</string>
+    <string name="campoena02_cap_2600p1">1.\u00BFCUÁL FUE LA PRODUCCIÓN TOTAL?</string>
+    <string name="campoena02_cap_2600p1_cantidad">Cantidad</string>
+    <string name="campoena02_cap_2600p1_unidad_medida">Unidad de Medida</string>
+    <string name="campoena02_cap_2600p1_equivalencia">Equivalencia en KG.</string>
+    <string name="campoena02_cap_2600p1_especifique">(Espec. Unid. Med.)</string>
+    <string name="campoena02_cap_2600p2">2.DE DICHA PRODUCCIÓN \u00BFCUÁNTO SE DESTINÓ A:</string>
+    <string name="campoena02_cap_2600p2_destino">Destino</string>
+    <string name="campoena02_cap_2600p2_cantidad">Cantidad</string>
+    <string name="campoena02_cap_2600p2_valor">Valor (S/.) (Enteros)</string>
+    <string name="campoena02_cap_2600p2_venta">Ventas?</string>
+    <string name="campoena02_cap_2600p2_consumo_hogar">Consumo del hogar?</string>
+    <string name="campoena02_cap_2600p2_otros">Otros?</string>
+    <string name="campoena02_cap_2600p2_total">TOTAL</string>
+    
+    <string name="campoena02_cap_2600_enero">Ene.</string>
+    <string name="campoena02_cap_2600_febrero">Feb</string>
+    <string name="campoena02_cap_2600_marzo">Mar.</string>
+    <string name="campoena02_cap_2600_abril">Abr.</string>
+    <string name="campoena02_cap_2600_mayo">May.</string>
+    <string name="campoena02_cap_2600_junio">Jun.</string>
+    <string name="campoena02_cap_2600_julio">Jul.</string>
+    <string name="campoena02_cap_2600_agosto">Ago.</string>
+    <string name="campoena02_cap_2600_septiembre">Sep.</string>
+    <string name="campoena02_cap_2600_octubre">Oct.</string>
+    <string name="campoena02_cap_2600_noviembre">Nov.</string>
+    <string name="campoena02_cap_2600_diciembre">Dic.</string>
+    
+      <string name="campoena02_cap_2600sub3a">Litros de leche para elaborar una unidad de producto</string>
+      <string name="campoena02_cap_2600sub3b">Litros de leche destinada a producto</string>
+</resources>

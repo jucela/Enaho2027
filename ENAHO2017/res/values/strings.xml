@@ -1,0 +1,416 @@
+<resources>
+   
+    <string name="app_name">ENAHO2027</string>
+    <string name="app_fullname">Encuesta Nacional de Hogares 2027</string>
+    <string name="title_login">Ingreso de Usuario</string>
+    
+    <string name="uno">1</string>   
+    
+    <string name="app_version">Version</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="action_example">Example action</string>
+    <string name="action_grabar"></string>
+    <string name="action_salir">Salir</string>
+    <string name="action_configuracion">Configuración</string>
+    <string name="action_marco">Ir a Marco</string>
+    <string name="action_visitas">Ir a Visitas</string>
+    <string name="action_cap100">Ir a Cap100</string>
+    <string name="action_cap100_agua_segura">Ir a Cap100 - Agua Segura</string>
+    <string name="action_cap200">Ir a Cap200</string>
+    <string name="action_cap600">Ir a Cap600</string>
+    <string name="action_cap700">Ir a Cap700</string>
+    <string name="action_cap700A">Ir a Cap700A</string>
+    <string name="action_cap800">Ir a Cap800</string>
+    <string name="action_cap900">Ir a Cap900</string>
+    <string name="action_observaciones">Observaciones</string>
+    
+    <string name="rb_encuestador">Encuestador</string>
+    <string name="rb_digitador">Digitador</string>
+    
+    <string name="rb_campo">Campo</string>
+    <string name="rb_reentrevista">Reentrevista\n(Muestreo)</string>
+    <string name="rb_supervision">Supervisión</string>
+    
+    <string name="titulo_marco">Relación de Viviendas del Conglomerado</string>
+    <string name="titulo_cobertura">Cobertura del ENAHO01</string>    
+    <string name="titulo_importacion_por_hogar">Importación por Hogar</string>
+    <string name="m_activo">Activo</string>
+    <string name="m_conglomerado">Congl.</string>
+    <string name="m_nro_vivienda">Viv. N°</string>
+    <string name="m_seleccion_vivienda">Sel. N°</string>
+    <string name="m_hogar">Hogar N°</string>
+    <string name="m_viv_reemplazada">Reemp.</string>
+    <string name="m_num_hogar">N° Hogares</string>
+    <string name="m_tot_hogar">Total Hogares</string>
+    <string name="m_resultado">Res. Enc.</string>
+    <string name="m_direccion">Dirección</string>
+    <string name="m_puerta">Puerta</string>
+    <string name="m_interior">Interior</string>
+    <string name="m_piso">Piso</string>
+    <string name="m_mz">Mz</string>    
+    <string name="m_lt">Lote</string>
+    <string name="m_gobernabilidad">Gober.</string>
+    <string name="m_transparencia">Transp.</string>
+    <string name="m_percepcion">Percep.</string>
+    
+    <string name="titulo_planruta">Plan de Ruta</string>
+    <string name="pr_id">N°</string>
+    <string name="pr_usuario">Usuario</string>
+    <string name="pr_actividad">Actividad</string>
+    <string name="pr_conglome">Conglome</string>
+    <string name="pr_vivienda">Sel.</string>
+    <string name="pr_fecha">Fec Inicio</string>
+    <string name="pr_fechafin">Fec Fin</string>
+    <string name="pr_hora">Hora Ini</string>
+    <string name="pr_horafin">Hora Fin</string>
+    <string name="pr_resultado">Res.</string>
+    <string name="pr_observacion">Observacion</string>   
+    
+    <string name="titulo_mensajes">Plan de Ruta</string>
+    <string name="me_id">N°</string>
+    <string name="me_mensaje">Mensaje</string>    
+    <string name="me_usuario">Usuario</string>
+    <string name="me_fecha">Fecha</string>
+    
+    <string name="titulo_vivienda">Reporte de Caratula - Vivienda</string>
+    <string name="viv_id">N°</string>    
+    <string name="viv_conglome">Conglome</string>
+    <string name="viv_vivienda">Sel.</string>
+    <string name="viv_latitud">Latitud</string>
+    <string name="viv_longitud">Longitud</string>
+    
+    <string name="titulo_enfermedades">Reporte de Enfermedades Cronicas</string>
+    <string name="en_id">N°</string>    
+    <string name="en_conglome">Conglome</string>
+    <string name="en_vivienda">Sel.</string>
+    <string name="en_hogar">Hogar</string>
+    <string name="en_persona">Cod Per.</string>
+    <string name="en_descripcion">Enfermedad o Malestar Crónico</string>
+    <string name="en_edad">Edad</string>
+    <string name="en_p301">P301</string>
+    <string name="en_pregunta">Preg.</string>
+    
+    <string name="titulo_otros">Reporte de Preguntas Otros</string>
+    <string name="ot_id">N°</string>    
+    <string name="ot_conglome">Conglome</string>
+    <string name="ot_vivienda">Sel.</string>
+    <string name="ot_hogar">Hog.</string>
+    <string name="ot_persona">Cod Per.</string>
+    <string name="ot_cuestionario">Cuestio.</string>
+    <string name="ot_pregunta">Preg.</string>
+    <string name="ot_ocurrencia">Ocurr.</string>
+    <string name="ot_descripcion">Enfermedad o Malestar Crónico</string>
+    <string name="ot_otros">Texto</string>
+    
+    <string name="pr_nuevo">Nuevo</string>
+    <string name="pt_actividad">Actividad</string>
+    <string name="pt_conglome">Conglomerado</string>
+    <string name="pt_vivienda">Selección</string>
+    <string name="pt_fecha">Fecha Inicial</string>
+    <string name="pt_fechafin">Fecha Final</string>
+    <string name="pt_hora">Hora Inicial</string>
+    <string name="pt_horafin">Hora Final</string>
+    <string name="pt_result">Resultado</string>
+    <string name="pt_obs">Observacion</string>
+    
+    <string name="pc_conglome">Conglome</string>
+    <string name="pc_vivienda">Sel.</string>
+    <string name="pc_hogar">Hog.</string>
+    <string name="pc_producto">Producto</string>
+    <string name="pc_frecuencia">Frec.</string>
+    <string name="pc_cantidad">Cant.</string>
+    <string name="pc_unidad">Uni.</string>
+    <string name="pc_monto">Monto</string>
+    <string name="pc_precio">Precio</string>
+    <string name="pc_donde">Donde</string>
+    <string name="pc_tipo">Tipo</string>
+    
+    <string name="ott_grupo">Grupo</string>
+    <string name="ott_grupoSugerido">Grupo Sugerido</string>
+    <string name="ott_hogar">Hogar</string>
+    <string name="ott_cuestionario">Cuestionario</string>
+    <string name="ott_pregunta">Pregunta</string>
+    <string name="ott_otros">Descripcion</string>
+    <string name="ott_persona">Cod. Persona</string>
+    <string name="ott_ocupacion">Ocupación/Rama de Actividad</string>
+    <string name="btn_cambiar_grupo">Cambiar Grupo</string>
+    
+    <string name="m_conglo">Conglomerado</string>
+    <string name="m_p110">Selección P110</string>
+    <string name="m_totalp110">Total P110</string>
+    <string name="m_porcentp110">Porcentaje (%)</string>
+    <string name="m_total">Total</string>    
+    
+    <string name="m_sconglomerado">Conglomerado</string>	
+	<string name="m_svivienda">Vivienda</string>
+	<string name="m_svivienda_destino">Vivienda Destino</string>	
+    
+	<string name="m_nrovivienda">Viv. Nº</string>
+    <string name="m_vivienda">Sel. Nº</string>
+    <string name="m_orden">Ord.</string>
+    <string name="m_estado">Est.</string>
+    <string name="m_reemplazo">Reemp.</string>
+    <string name="m_seleccion_anterior">Sel. Ant.</string>
+    <string name="m_ocupada">Ocu.</string>
+    <string name="m_grupo">Grup.</string>
+    <string name="m_nomcpp">Nom. CCPP</string>
+    <string name="m_aerini">Aerini</string>
+    <string name="m_aerfin">Aerfin</string>
+    <string name="m_nom_via">Aerfin</string>
+    
+    <string name="c_titulo_cobertura">Cobertura</string>
+    <string name="c_reemplazo">Reem.</string>
+    <string name="c_100">100</string>
+    <string name="c_200">200</string>
+    <string name="c_602">602</string>
+    <string name="c_602a">602A</string>
+    <string name="c_603">603</string>
+    <string name="c_604">604</string>
+    <string name="c_605">605</string>
+    <string name="c_606">606</string>
+    <string name="c_606d">606D</string>
+    <string name="c_607">607</string>
+    <string name="c_609">609</string>
+    <string name="c_610">610</string>
+    <string name="c_611">611</string>
+    <string name="c_612">612</string>
+    <string name="c_612a">612A</string>
+    <string name="c_700">700</string>
+    <string name="c_710">710</string>
+    <string name="c_800">800</string>
+    <string name="c_130">Ins Ali</string>
+    <string name="c_900">900..</string>
+    <string name="c_estado">ESTADO</string>
+    
+
+    <string name="c_601ok">601 Ok</string>
+    <string name="c_601_1">601_1</string>
+    <string name="c_601_2">601_2</string>
+    
+    
+    <string name="c_300">300</string>
+    <string name="c_300A">300A</string>
+    <string name="c_300_A">300_A</string>
+    <string name="c_400">400</string>
+    <string name="c_400A">400A</string>
+    <string name="c_500">500</string>
+    <string name="c_500A">500A</string>
+    <string name="c_500B">500B</string>
+    <string name="c_500C">500C</string>
+    <string name="c_500D">500D</string>
+    <string name="c_500E">500E</string>
+    <string name="no_tiene">3. No tiene</string>
+    
+    <string name="c_p201">Per.</string>
+    <string name="c_actividad">Act.</string>
+    <string name="c_p202a">Nombres</string>
+    <string name="c_p202b">Apellidos</string>
+    <string name="c_p507">507</string>
+    <string name="c_p510a">510-A</string>
+    <string name="c_p510b">510-B</string>
+    <string name="c_p5117">511-7</string>
+    <string name="c_p517">517</string>
+    <string name="c_p517b">517-B</string>
+    <string name="c_p517c">517-C</string>    
+    <string name="c_e13a">E13A</string>
+    <string name="c_e13b">E13B</string>
+    <string name="c_e13c">E13C</string>
+    <string name="c_e20">20.Producción</string>
+    <string name="c_e30">30.Comercio</string>
+    <string name="c_e40">40.Servicios</string>
+    <string name="c_e50">50.Otros Gastos</string>
+    <string name="c_tot">TOT</string>
+
+    
+    <string name="h_clave">Clave</string>
+    <string name="h_usuario">Usuario</string>
+    <string name="h_pin">PIN</string>
+    
+    <string name="btn_gps">Capturar coordenadas GPS</string>
+    
+    <!--     MENUES -->
+    <string name="cargar_marco">Cargar Marco</string>
+    <string name="backup">Generar backup</string>
+    <string name="observaciones">Observaciones</string>
+    
+<!--     <string name="enaho">Encuesta Nacional de Hogares <xliff:g id="anho">%1$d</xliff:g> </string> -->
+    <string name="enaho">ENAHO</string>
+    <string name="enahoTitulo">Encuesta Nacional de Hogares</string>
+    <string name="sistema">Sistema de Entrevistas</string>
+    
+    <string name="login_desc">Login</string>
+    <string name="login_name">Usuario</string>
+    <string name="login_contrasena">Contraseña</string>
+    
+    <string name="cargado_marco">Cargado del marco de viviendas</string>
+    
+    <string name="tituloHome">Marco de Viviendas</string>
+    <string name="odei">ODEI/OZEI</string>
+    <string name="anho">Año</string>
+    <string name="mes">Mes</string>
+    <string name="periodo">Periodo</string>
+    <string name="conglomerado">Conglomerado</string>
+    
+    <string name="nveces">N° Veces</string>
+    <string name="nsemanas">N° Semanas</string>
+    <string name="anhos">Años</string>
+    <string name="meses">Meses</string>
+    <string name="ubigeo">Ubigeo</string>
+    <string name="departamento">Departamento</string>
+    <string name="provincia">Provincia</string>
+    <string name="distrito">Distrito</string>
+    <string name="continente">Continente</string>
+    <string name="pais">Pais</string>
+    <string name="vacio"></string>
+    
+<!--     Opciones Cuestionario -->
+    
+    <string name="fecha">Fecha</string>
+    <string name="hora">Hora</string>
+    
+    <string name="aperturaVivienda">Apertura Vivienda</string>
+    <string name="aperturaHogar">Apertura Hogar</string>
+    <string name="enaho900">CAP 900</string>
+    <string name="enaho01">ENAHO 01</string>
+    <string name="enaho01_cap600">ENAHO 01 - CAP 600</string>
+    <string name="enaho01A">ENAHO 01A</string>
+    <string name="enaho01B">ENAHO 01B</string>
+    <string name="enaho02">ENAHO 02</string>
+    <string name="enaho04">ENAHO 04</string>
+    <string name="action_viviendas">VIVIENDAS</string>
+    <string name="enaho_p110">P110</string>
+    
+    <string name="enaho_vivienda">Vivienda</string>
+    <string name="enaho_enfermadades">Enfermedades</string>
+    <string name="enaho_productos_comprados">Prod. comprados</string>
+    <string name="enaho_productos_nocomprados">Prod. no comprados</string>
+    <string name="enaho_preguntas_otros">Otros</string>
+    <string name="enaho_literal_actividades">Literal Act.</string>
+    <string name="enaho_cobertura_200">Cobertura 200</string>
+    
+    <string name="lblDepartamento">Departamento:</string>
+    <string name="lblProvincia">Provincia:</string>
+    <string name="lblDistrito">Distrito:</string>
+    
+    <string name="modifica">Modifica</string>
+	<string name="iniciar">Iniciar</string>
+	<string name="cerrar">Cerrar</string>
+	<string name="elimina">Elimina</string>
+	<string name="guardar">Guardar</string>
+	<string name="nuevo">Nuevo</string>
+	
+	<string name="visita">Visita Nº</string>
+	<string name="horaInicio">Hora Inicio</string>
+	<string name="horaTermino">Hora Termino</string>
+	<string name="resultado">Resultado</string>
+	<string name="subresultado">Subresultado</string>
+	<string name="lugarEntrevista">Lugar de la entrevista</string>
+	<string name="proxVisita">Proxima Visita</string>
+	<string name="cod_sup">DNI Supervisor</string>
+	<string name="cod_enc">DNI Encuestador</string>
+
+	<string name="iniciar_entrevista">Iniciar entrevista</string>
+	
+	<string name="si">1. Si</string>
+	<string name="no">2. No</string>
+	<string name="ns">No sabe</string>
+	<string name="codigo">Código</string>
+<!-- 	<string name="rb_si">1. S\u00ed</string> -->
+<!--     <string name="rb_no">2. No</string> -->
+	
+	<string name="soles">S/.</string>
+	<string name="aviso_legal">CUESTIONARIO CONFIDENCIAL: AMPARADO POR EL DECRETO LEGISLATIVO Nº 604 Y POR EL DECRETO SUPREMO 043&#8211;2001&#8211;PCM: SECRETO ESTADÍSTICO</string>
+		
+	<string name="acepte_alternativas">(Acepte una o más alternativas)</string>
+	
+	<string name="monto_mensual_soles">MONTO MENSUAL (S/.)</string>
+    
+	<string name="informante">Informante</string>
+	
+	<string name="persona">Persona</string>
+	
+<!-- 	EXPORTACION -->
+	<string name="titulo_exportacion">Exportación de Viviendas del Conglomerado</string>
+	<string name="btnServidor">2. Servidor</string>
+	<string name="btnConsulta">3. Consulta</string>
+	<string name="btnTablet">1. Tablet</string>
+	<string name="selecionado">Seleccionado</string>
+	<string name="m_nro_hogares">Nro de Hogares</string>
+<!-- 	<string name="aviso_modo_supervision">NOTA: Con la base supervisión solo se exportan las visitas del SUPERVISOR (No se exportan los capítulos de la encuesta)</string> -->
+	
+	
+<!-- 	REPORTES -->	
+	<string name="r_titulo_ext">Relación de Precios Extremos</string>
+	<string name="r_nro">N°</string>
+    <string name="r_codigo">Codigo</string>
+    <string name="r_producto">Producto</string>
+    <string name="r_obtuvieron">Como lo obtuvieron</string>
+    <string name="r_consumo_comprado">Consumo diario comprado</string>
+    <string name="r_consumo_obtenido">Consumo diario no comprado</string>
+    
+    <string name="r_descripcion">Descripcion del Producto</string>
+    <string name="r_frecuencia">Frecuencia</string>    
+    <string name="r_cantidad">Cantidad</string>
+    <string name="r_unidad">Unidad de medida</string>
+    <string name="r_monto">Monto S/.</string>
+    <string name="r_precio">Precio por Kg. S/.</string>
+    <string name="r_donde">Donde compro</string>    
+    <string name="r_titulo_precios">Relacion de Precios Extremos</string>
+    
+    <string name="r_archivo">Nombre del archivo</string>
+    <string name="r_usuario">Usuario</string>
+    <string name="r_fecha">Fecha de Subida</string>
+    <string name="r_hora">Hora de Subida</string>
+    
+    <string name="r_hogar">Hog</string>
+    <string name="r_vivienda">viv</string>
+    <string name="r_res_ini">Res. Ini</string>
+    <string name="r_res_fin">Res. Fin</string>
+    <string name="r_cap200">Cap200 miembros</string>
+    <string name="r_cap300">Cap300 omisión</string>
+    <string name="r_cap400">Cap400 omisión</string>
+    <string name="r_cap500">Cap500 omisión</string>
+    <string name="r_cap601No">Cap601 No</string>
+    <string name="r_cap601Omi">Cap601 omisión</string>
+    <string name="r_cap602No">Cap602 No</string>    
+    <string name="r_cap602Omi">Cap602 omisión</string>
+    <string name="r_cap602aNo">Cap602a No</string>    
+    <string name="r_cap602aOmi">Cap602a omisión</string>
+    <string name="r_cap603No">Cap603 No</string>
+    <string name="r_cap603Omi">Cap603 omisión</string>
+    <string name="r_cap604No">Cap604 No</string>    
+    <string name="r_cap604Omi">Cap604 omisión</string>
+    <string name="r_cap605No">Cap605 No</string>
+    <string name="r_cap605Omi">Cap605 omisión</string>
+    <string name="r_cap606No">Cap606 No</string>    
+    <string name="r_cap606Omi">Cap606 omisión</string>
+    <string name="r_cap606dNo">Cap606d No</string>    
+    <string name="r_cap606dOmi">Cap606d omisión</string>
+    <string name="r_cap607No">Cap607 No</string>
+    <string name="r_cap607Omi">Cap607 omisión</string>
+    <string name="r_cap609No">Cap609 No</string>    
+    <string name="r_cap609Omi">Cap609 omisión</string>
+    <string name="r_cap610No">Cap610 No</string>
+    <string name="r_cap610Omi">Cap610 omisión</string>
+    <string name="r_cap611No">Cap611 No</string>    
+    <string name="r_cap611Omi">Cap611 omisión</string>
+    <string name="r_cap612No">Cap612 No</string>    
+    <string name="r_cap612Omi">Cap612 omisión</string>
+    <string name="r_cap559">Cap559</string>
+    
+    <string name="nota_traslado">Nota: La vivienda destino debe estar vacía</string>
+    
+        
+    <!--     REPORTES DE SUPERVISION -->
+	 <string name="rep_sup_pregunta">Pregunta</string>
+	 <string name="rep_sup_nombre">Nombre de la Pregunta</string>
+	 <string name="rep_sup_capitulo">Capítulo</string>
+	 <string name="rep_sup_subpregunta">Item</string>
+	 <string name="rep_sup_persona">Persona</string>
+	 <string name="rep_sup_error">Tipo Error.</string>
+	 <string name="rep_sup_osbervacion">Compilación de Obs.</string>
+    
+    
+</resources>

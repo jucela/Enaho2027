@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?> 
+<resources> 
+    
+    <string name="campoena01b_motivoOmision">Motivo de la omisión de datos</string>
+    <string name="campoena01b_motivoOmision_1">Rechazo</string>
+    <string name="campoena01b_motivoOmision_2">Otro motivo</string>
+    
+    <string name="campoena01b_titulo">GOBERNABILIDAD, DEMOCRACIA Y TRANSPARENCIA </string>    
+    <string name="campoena01b_cap_10">GOBERNABILIDAD (Persona de 18 años y más edad)</string> 
+    <string name="campoena01b_cap_10n">Persona Nº</string> 
+    <string name="campoena01b_cap_10i">Número de la persona informante</string>     
+    <string name="campoena01b_cap_10p1">1. Actualmente, ¿ Tiene usted confianza en instituciones tales como:</string> 
+    <string name="campoena01b_cap_10p1_1">1. El Jurado Nacional de Elecciones - JNE?</string> 
+    <string name="campoena01b_cap_10p1_2">2. Oficina Nacional de Procesos Electorales - ONPE?</string>
+    <string name="campoena01b_cap_10p1_3">3. Registro Nacional de Identificación y Estado Civil - RENIEC?</string>
+    <string name="campoena01b_cap_10p1_4">4. La Municipalidad Provincial?</string>
+    <string name="campoena01b_cap_10p1_5">5. La Municipalidad Distrital?</string>
+    <string name="campoena01b_cap_10p1_6">6. La Policia Nacional del Perú?</string> 
+    <string name="campoena01b_cap_10p1_7">7. Las Fuerzas Armadas?</string>
+    <string name="campoena01b_cap_10p1_8">8. El Gobierno Regional?</string>
+    <string name="campoena01b_cap_10p1_9">9. El Poder Judicial (Juzgados, Juez de Paz, etc.)?</string>
+    <string name="campoena01b_cap_10p1_10">10. El Ministerio de Educación (centros educativos, etc.)?</string> 
+    <string name="campoena01b_cap_10p1_11">11. La Defensoría del Pueblo?</string>
+    <string name="campoena01b_cap_10p1_12">12. El Congreso de la República?</string>
+    <string name="campoena01b_cap_10p1_13">13. Los Partidos Políticos?</string>
+    <string name="campoena01b_cap_10p1_14">14. La Prensa Escrita?</string>
+    <string name="campoena01b_cap_10p1_15">15. La Radio o Televisión?</string> 
+    <string name="campoena01b_cap_10p1_16">16. La Iglesia Católica?</string>
+    <string name="campoena01b_cap_10p1_17">17. La Procuraduría Anticorrupción?</string>
+    <string name="campoena01b_cap_10p1_18">18. Ministerio Público - Fiscalía de la Nación?</string>
+    <string name="campoena01b_cap_10p1_19">19. Contraloría General de la República?</string>
+    <string name="campoena01b_cap_10p1_20">20. Superintendencia Nacional de Aduanas y Administración Tributaria (ADUANAS-SUNAT)?</string>
+    <string name="campoena01b_cap_10p1_21">21. La Comisión de Alto Nivel Anticorrupción?</string>
+        
+	<string name="campoena01b_cap_10_fecha">Fecha de Entrevista:</string>
+	<string name="campoena01b_cap_10_hint01">(Persona de 18 años y más edad)</string>
+	<string name="campoena01b_cap_10p1_hint01">Continuación de la pregunta anterior</string>
+	<string name="campoena01b_cap_10p1_hint02">Continua en la siguiente pantalla</string>
+	<string name="campoena01b_cap_10_hint1">(USE TARJETA N° 1)</string>
+	<string name="campoena01b_cap_10_hint2">(USE TARJETA N° 2)</string>
+	<string name="campoena01b_cap_10_hint3">(USE TARJETA N° 3)</string>
+    <string name="campoena01a_cap_10p101">1. Nada</string>
+    <string name="campoena01a_cap_10p102">2. Poco</string> 
+    <string name="campoena01a_cap_10p103">3. Suficiente</string> 
+    <string name="campoena01a_cap_10p104">4. Bastante</string>     
+    <string name="campoena01a_cap_10p105">5. No sabe</string>
+    
+    <string name="campoena01b_cap_10p2">2. En su opinión, actualmente, ¿Cuáles son los principales problemas del país?</string> 
+    <string name="campoena01b_cap_10p2_0">2.1 De acuerdo a la respuesta, pregunte. ¿Cuál es el más importante, en orden de prioridad?: Primera prioridad = 1, Segunda Prioridad = 2, etc.</string>
+    <string name="campoena01b_cap_10p2_1">La Corrupción</string> 
+    <string name="campoena01b_cap_10p2_2">La falta de credibilidad y transparencia del gobierno</string>
+    <string name="campoena01b_cap_10p2_3">La falta de empleo</string>
+    <string name="campoena01b_cap_10p2_4">Falta de seguridad ciudadana</string>
+    <string name="campoena01b_cap_10p2_5">Violencia en los hogares</string>
+    <string name="campoena01b_cap_10p2_6">Falta de cobertura / Mala atención en salud pública</string> 
+    <string name="campoena01b_cap_10p2_7">Falta de cobertura del sistema de seguridad social</string>
+    <string name="campoena01b_cap_10p2_8">Mala calidad de la educación estatal</string>
+    <string name="campoena01b_cap_10p2_9">Violación de derechos humanos</string>
+    <string name="campoena01b_cap_10p2_10">Bajos sueldos / aumento de precios</string> 
+    <string name="campoena01b_cap_10p2_11">Pobreza</string>
+    <string name="campoena01b_cap_10p2_12">Falta de vivienda</string>
+    <string name="campoena01b_cap_10p2_13">Falta de apoyo a la agricultura</string>
+    <string name="campoena01b_cap_10p2_14">Mal funcionamiento de la democracia</string>
+    <string name="campoena01b_cap_10p2_15">Delincuencia</string> 
+    <string name="campoena01b_cap_10p2_16">Otro</string>
+    <string name="campoena01b_cap_10p2_17">NINGUNO</string>
+    
+    <string name="campoena01b_cap_10p2Problema">Problema</string>
+    <string name="campoena01b_cap_10p2prioridad">Prioridad</string>
+    
+    <string name="campoena01b_cap_10p2a1">2A1. En su opinión: </string>
+    <string name="campoena01b_cap_10p2a1_1">1. ¿ La gestión del Gobierno Central es:</string> 
+    <string name="campoena01b_cap_10p2a1_2">2. ¿ La gestión del Gobierno Regional es:</string>
+    <string name="campoena01b_cap_10p2a1_3">3. ¿ La gestión del Gobierno Local Provincial es:</string>
+    <string name="campoena01b_cap_10p2a1_4">4. ¿ La gestión del Gobierno Local Distrital es:</string>
+    
+    <string name="campoena01a_cap_10p2a101">1. Muy buena?</string> 
+    <string name="campoena01a_cap_10p2a102">2. Buena?</string> 
+    <string name="campoena01a_cap_10p2a103">3. Mala?</string> 
+    <string name="campoena01a_cap_10p2a104">4. Muy mala?</string>     
+    <string name="campoena01a_cap_10p2a105">5. NO SABE / NO RESPONDE</string>
+    
+    <string name="campoena01b_cap_10p3">3. \u00BF Sabe Ud. qué es Democracia ?</string>
+    <string name="campoena01b_cap_10p3_1">1. Si</string>
+    <string name="campoena01b_cap_10p3_2">2. No</string>
+    
+    <string name="campoena01b_cap_10p4">4. \u00BF Cuál cree Ud. que es la característica más importante de la democracia ?</string>
+    <string name="campoena01b_cap_10p4_1">Elecciones periódicas, limpias y transparentes</string> 
+    <string name="campoena01b_cap_10p4_2">Existencia de partidos políticos</string> 
+    <string name="campoena01b_cap_10p4_3">Economía que asegura el ingreso o salario digno</string>
+    <string name="campoena01b_cap_10p4_4">Participación de la gente en el gobierno local</string>
+    <string name="campoena01b_cap_10p4_5">Libertad de expresar libremente las ideas</string>
+    <string name="campoena01b_cap_10p4_6">El respeto de los derechos de todas las personas</string>
+    <string name="campoena01b_cap_10p4_7">Otro</string>
+    <string name="campoena01b_cap_10p4_8">NO SABE</string>
+    
+    <string name="campoena01b_cap_10p5">5. En su opinión, en el Perú ¿La democracia sirve :</string>
+    <string name="campoena01b_cap_10p5_1">Para elegir autoridades?</string> 
+    <string name="campoena01b_cap_10p5_2">Para ser representados?</string> 
+    <string name="campoena01b_cap_10p5_3">Para lograr el bienestar familiar?</string>
+    <string name="campoena01b_cap_10p5_4">Para que los derechos de las personas sean respetados?</string>
+    <string name="campoena01b_cap_10p5_5">No sirve para nada?</string>
+    
+    <string name="campoena01b_cap_10p6_hint">DEMOCRACIA: Es cuando el pueblo puede elegir a sus autoridades, tomar decisiones mediante
+        un referéndum o revocatoria y/o participar en el gobierno de acuerdo a las reglas vigentes.</string>        
+    
+    <string name="campoena01b_cap_10p22b1_hint">A continuación le haré una pregunta a usted sobre su percepción de inseguridad</string>
+    <string name="campoena01b_cap_10p22b2_hint">A continuación le haré algunas preguntas para saber si Ud. ha sido VICTIMA de algunos hechos delictivos</string>    
+    
+    
+    <string name="campoena01b_cap_10p6">6. En su opinión, ¿La democracia en el Perú es:</string> 
+    <string name="campoena01b_cap_10p6_1">Muy importante?</string>
+    <string name="campoena01b_cap_10p6_2">Importante?</string> 
+    <string name="campoena01b_cap_10p6_3">Poco importante?</string>
+    <string name="campoena01b_cap_10p6_4">Nada importante?</string>
+    <string name="campoena01b_cap_10p6_5">NO SABE</string>
+    
+    <string name="campoena01b_cap_10p7">7. En el Perú, ¿La democracia funciona: </string>
+    <string name="campoena01b_cap_10p7_1">Muy bien?</string> 
+    <string name="campoena01b_cap_10p7_2">Bien?</string> 
+    <string name="campoena01b_cap_10p7_3">Mal?</string>
+    <string name="campoena01b_cap_10p7_4">Muy mal?</string>
+    <string name="campoena01b_cap_10p7_5">NO SABE</string>  
+      
+	<string name="campoena01b_cap_10p8">8. ¿Ud. cree que la democracia funciona mal / muy mal, debido :</string>
+	<string name="campoena01b_cap_10p8_1">A los políticos?</string> 
+    <string name="campoena01b_cap_10p8_2">A los ciudadanos?</string> 
+    <string name="campoena01b_cap_10p8_3">A que las leyes son malas?</string>
+    <string name="campoena01b_cap_10p8_4">Otro?</string>    
+      
+	<string name="campoena01b_cap_10p9">9. \u00BF Con cuál de las siguientes opiniones, está Ud. más de acuerdo ?</string>
+	<string name="campoena01b_cap_10p9_1">Un gobierno democrático es siempre preferible</string> 
+    <string name="campoena01b_cap_10p9_2">En algunas circunstancias, es preferible un gobierno autoritario que uno democrático</string> 
+    <string name="campoena01b_cap_10p9_3">Me da lo mismo que sea democrático o autoritario</string>
+    <string name="campoena01b_cap_10p9_4">NO SABE</string>
+    
+    <string name="campoena01b_cap_10p10">10. Según Usted, en el Perú hay respeto por </string>
+	<string name="campoena01b_cap_10p10_1">1. ¿La libertad de expresión?</string> 
+    <string name="campoena01b_cap_10p10_2">2. ¿La igualdad frente a la ley?</string> 
+    <string name="campoena01b_cap_10p10_3">3. ¿La libertad política (poder elegir partidos y candidatos que uno quiera)?</string>
+    <string name="campoena01b_cap_10p10_4">4. ¿Las elecciones transparentes?</string> 
+	
+    <string name="campoena01b_cap_10p21">21. \u00BF Con qué grupo (comunidad) se siente Ud. más identificado:</string>
+    <string name="campoena01b_cap_10p21_1">Su departamento, provincia, distrito o centro poblado?</string> 
+    <string name="campoena01b_cap_10p21_2">Su etnia o raza?</string> 
+    <string name="campoena01b_cap_10p21_3">Su comunidad campesina, indígena?</string>
+    <string name="campoena01b_cap_10p21_4">Su grupo o posición religiosa?</string>
+    <string name="campoena01b_cap_10p21_5">Otro?</string>    
+   
+    
+    <string name="campoena01b_cap_10p22_hint">DISCRIMINACIÓN (Persona de 18 años y más edad)</string>
+<!--     <string name="campoena01b_cap_10p22">22. En los últimos 5 años, de {0} Ud. se ha sentido maltratado/a o han intentado discriminarlo/a en los lugares o situaciones siguientes:</string> -->
+<!-- 	<string name="campoena01b_cap_10p22_1">¿En su centro educativo (colegio, universidad, instituto)? </string>  -->
+<!--     <string name="campoena01b_cap_10p22_2">¿En su centro de trabajo?</string>  -->
+<!--     <string name="campoena01b_cap_10p22_3">¿Al solicitar un servicio en una dependencia pública (ministerios, municipalidades u otras)?</string> -->
+<!--     <string name="campoena01b_cap_10p22_4">¿En los establecimientos de salud (centro de salud, hospital, etc.)?</string> -->
+<!--     <string name="campoena01b_cap_10p22_5">¿En la comisaría o por un policía en la calle?</string> -->
+<!--     <string name="campoena01b_cap_10p22_6">¿Al solicitar un empleo?</string> -->
+<!--     <string name="campoena01b_cap_10p22_7">¿Al acudir a algún local público (club, restaurante, tienda, discoteca, etc.)?</string> -->
+<!--     <string name="campoena01b_cap_10p22_8">¿En cualquier oficina del sector privado (bancos, compañia de luz, teléfono, etc?</string> -->
+<!--     <string name="campoena01b_cap_10p22_9">¿Otro?</string> -->
+    
+<!--     <string name="campoena01b_cap_10p22a">22A. ¿Cuál cree que fue la razón o motivo principal por el cual fue tratado/a así? (USE TARJETA N° 5)</string> -->
+<!--     <string name="campoena01b_cap_10p22a_1">Por su color de piel/raza</string>  -->
+<!--     <string name="campoena01b_cap_10p22a_2">Por su idioma/ lengua/ forma de hablar/dejo/acento</string>  -->
+<!--     <string name="campoena01b_cap_10p22a_3">Por sus costumbres (música, comida, vestimenta)</string> -->
+<!--     <string name="campoena01b_cap_10p22a_4">Por su origen familiar/su lugar de nacimiento/su región de procedencia</string> -->
+<!--     <string name="campoena01b_cap_10p22a_5">Por ser pobre / no tener dinero</string> -->
+<!--     <string name="campoena01b_cap_10p22a_6">Por su lugar de residencia / donde vive</string> -->
+<!--     <string name="campoena01b_cap_10p22a_7">Por no tener conocidos o vara</string> -->
+<!--     <string name="campoena01b_cap_10p22a_8">Por tener alguna discapacidad</string> -->
+<!--     <string name="campoena01b_cap_10p22a_9">Por ser mujer</string> -->
+<!--     <string name="campoena01b_cap_10p22a_10">Por su orientación sexual</string> -->
+<!--     <string name="campoena01b_cap_10p22a_11">Otro motivo</string> -->
+
+    <string name="campoena01b_cap_10p221">22.1. En los últimos 12 meses, de {0} Ud., se ha sentido discriminado/a en el país por:</string>
+    <string name="campoena01b_cap_10p221_1">¿Su color de piel, rasgos físicos o rasgos faciales? </string>
+    <string name="campoena01b_cap_10p221_2">¿Su lengua o por su forma de hablar/acento? </string>
+    <string name="campoena01b_cap_10p221_3">¿Su vestimenta? </string>
+    <string name="campoena01b_cap_10p221_4">¿Su origen o lugar de residencia? </string>
+    <string name="campoena01b_cap_10p221_5">¿Sus costumbres? </string>
+    <string name="campoena01b_cap_10p221_6">¿Su nivel de ingresos/dinero? </string>
+    <string name="campoena01b_cap_10p221_7">¿Su grado de educación? </string>
+    <string name="campoena01b_cap_10p221_8">¿Su edad? </string>
+    <string name="campoena01b_cap_10p221_9">¿Su sexo o género? </string>
+    <string name="campoena01b_cap_10p221_10">¿Su orientación sexual? </string>
+    <string name="campoena01b_cap_10p221_11">¿Tener alguna discapacidad? </string>
+    <string name="campoena01b_cap_10p221_12">¿Otro? </string>
+    
+    <string name="campoena01b_cap_10p22a1">22A.1. El/los lugar(es) donde se siente o se ha sentido discriminado/a fue en: \n(Seleccione una o más alternativas)\n(USE TARJETA N° 6)</string>
+<!--     <string name="campoena01b_cap_10p22a1_esp">(Especifique una o más alternativas)</string> -->
+    <string name="campoena01b_cap_10p22a1_1">Un centro educativo (colegio, universidad, instituto)?</string>
+    <string name="campoena01b_cap_10p22a1_2">Un establecimiento de salud (centro de salud, hospital, etc.)?</string>
+    <string name="campoena01b_cap_10p22a1_3">Una comisaría o por un policía en la calle?</string>
+    <string name="campoena01b_cap_10p22a1_4">Una institución pública (municipalidad, gobierno regional, ministerios, etc.)?</string>
+    <string name="campoena01b_cap_10p22a1_5">Su centro de trabajo?</string>
+    <string name="campoena01b_cap_10p22a1_6">Un establecimiento comercial (supermercado, discoteca, restaurante, tienda, bancos, etc.)?</string>
+    <string name="campoena01b_cap_10p22a1_7">Un espacio público (parque, playa, plaza, etc.)?</string>
+    <string name="campoena01b_cap_10p22a1_8">El transporte público (bus, tren, etc.)?</string>
+    <string name="campoena01b_cap_10p22a1_9">Un evento deportivo?</string>
+    <string name="campoena01b_cap_10p22a1_10">Internet (email, redes sociales, etc.)?</string>
+    <string name="campoena01b_cap_10p22a1_11">Otros?</string>
+    
+    <string name="campoena01b_cap_10p2b_sub">CORRUPCIÓN</string>
+    <string name="campoena01b_cap_10p2b_hint">A continuación le haré preguntas para saber si usted fue víctima de corrupción por parte de algún trabajador o funcionario del estado como: Personal de salud de los hospitales o centros de salud, Policías, profesores y personal administrativo de escuelas, institutos y universidades estatales, trabajadores y funcionarios de los Ministerios, Fiscalías, Poder Judicial, es decir, aquellas personas que trabajan en una institución pública. </string>
+    <string name="campoena01b_cap_10p2b">2B. En los últimos 12 meses, ¿Ud. ha realizado:</string>
+    
+    <string name="campoena01b_cap_10p2b_1">La Municipalidad Distrital, para obtener licencia de: apertura de negocio, construcción, solicitud de pavimentación de calles, parques, instalación de agua potable, etc.)?</string> 
+    <string name="campoena01b_cap_10p2b_2">La Municipalidad Provincial, para obtener licencias de: apertura de negocio, construcción, ejecución de obras públicas a nivel distrito o centro poblado, etc.?</string> 
+    <string name="campoena01b_cap_10p2b_3">El Poder Judicial, Juzgado de Paz por conflictos legales de tipo familiar, laboral, penal, etc.)? </string>
+    <string name="campoena01b_cap_10p2b_4">El Registro Nacional de Identificación y Estado Civil- RENIEC para obtener DNI, Actas de nacimiento, certificados de defunción, etc.? </string>
+    <string name="campoena01b_cap_10p2b_5">La Superintendencia Nacional de Aduanas y  Administración Tributaria-SUNAT (RUC, RUS, etc.)? </string>
+    <string name="campoena01b_cap_10p2b_6">La Policía Nacional del Perú (infracciones de tránsito, denuncias de hechos delictivos, riñas, faltas a la moral, etc.?</string>
+    <string name="campoena01b_cap_10p2b_7">La Defensoría del Pueblo (Para realizar quejas, denunciar algún caso de violación de derechos, reclamos sobre privación de la libertad, etc.?</string>
+    <string name="campoena01b_cap_10p2b_8">El Gobierno Regional para ejecución de proyectos de su comunidad, apoyo o algún otro beneficio para su hogar o para la localidad?</string>
+    <string name="campoena01b_cap_10p2b_9">El Ministerio de Agricultura (Comité de regantes, titulación de tierras, asistencia técnica agrícola y pecuaria, asistencia tecnológica  agraria  etc.)?</string>
+    <string name="campoena01b_cap_10p2b_10">El Ministerio Público/Fiscalía de la Nación, para averiguar o hacer seguimiento a un caso judicial?</string>
+    <string name="campoena01b_cap_10p2b_11">El Jurado Nacional de Elecciones–JNE como: dispensa por no votar, revocatoria de autoridades, inscripción de organización política, etc.? </string>
+    <string name="campoena01b_cap_10p2b_12">La Oficina de Procesos Electorales –ONPE como consultas de lugares de votación, miembro de mesa, etc.? </string>
+    <string name="campoena01b_cap_10p2b_13">El Ministerio de Educación (Instituciones educativas estatales de inicial, primaria, secundaria, superior, tales como matrículas, certificados, traslados, libreta de notas, etc.)?</string>
+    <string name="campoena01b_cap_10p2b_14">Bancos del estado (Banco de la Nación, Agrobanco para obtención de créditos, realizar pagos, etc.)?</string>
+    <string name="campoena01b_cap_10p2b_15">Hospitales, centros de salud, postas médicas o cualquier establecimiento de salud del MINSA (consultas, citas, etc.)?</string>
+    <string name="campoena01b_cap_10p2b_16">Hospitales, centros de salud, policlínicos, etc. de EsSalud (consultas, citas, referencias)?</string>
+    <string name="campoena01b_cap_10p2b_17">Otros? (especifique)</string>
+    
+    <string name="campoena01b_cap_10p2c">2C. ¿Le solicitaron, se sintió obligado(a) a dar, o dio voluntariamente retribuciones como: regalos, propinas, sobornos, coimas, etc</string>
+    <string name="campoena01b_cap_10p2d">2D. Cuando le solicitaron o dio voluntariamente los regalos, propinas, coimas, etc., ¿Denunció el hecho ante alguna autoridad?</string>
+    <string name="campoena01b_cap_10p2e">2E. ¿Cuál fue la razón principal por la que no denunció ante alguna autoridad?</string>
+    <string name="campoena01b_cap_10p2f">2F. ¿Cómo calificaría la atención recibida en la(el) :</string>
+    
+    <string name="campoena01b_cap_10p2c_1">Sí, le solicitaron dar y dio</string> 
+    <string name="campoena01b_cap_10p2c_2">Sí, le solicitaron dar y no dio</string> 
+    <string name="campoena01b_cap_10p2c_3">No, pero dio voluntariamente</string>    
+    <string name="campoena01b_cap_10p2c_4">No le solicitaron </string>
+    
+    <string name="campoena01b_cap_10p2d_1">Sí</string> 
+    <string name="campoena01b_cap_10p2d_2">No</string>
+    
+    <string name="campoena01b_cap_10p2e_1">Por temor a represalias</string> 
+    <string name="campoena01b_cap_10p2e_2">Porque las autoridades no hacen caso </string> 
+    <string name="campoena01b_cap_10p2e_3">Por falta de tiempo</string>    
+    <string name="campoena01b_cap_10p2e_4">Por no saber ante quienes tendría que denunciar</string>
+    <string name="campoena01b_cap_10p2e_5">Porque obtuvo un beneficio</string>
+    <string name="campoena01b_cap_10p2e_6">Porque dio dinero o regalos como agradecimiento</string>
+    <string name="campoena01b_cap_10p2e_7">Otro</string>
+    
+    <string name="campoena01b_cap_10p2f_1">Muy Bueno? </string> 
+    <string name="campoena01b_cap_10p2f_2">Bueno?</string> 
+    <string name="campoena01b_cap_10p2f_3">Malo?</string>    
+    <string name="campoena01b_cap_10p2f_4">Muy Malo? </string>
+    <string name="campoena01b_cap_10p2f_5">NO SABE</string>    
+    
+
+    
+    <string name="campoena01b_cap_10p22b_subtitulo">PERCEPCIÓN DE INSEGURIDAD (Persona de 18 años y más edad)</string>
+    <string name="campoena01b_cap_10p22b1">22B1. En los próximos 12 meses de {0} ¿Cree usted que podría ser víctima de algún hecho delictivo?</string>
+    <string name="campoena01b_cap_10p22b1_1">1. Si</string>
+    <string name="campoena01b_cap_10p22b1_2">2. No</string>
+    <string name="campoena01b_cap_10p22b1_3">3. No sabe</string>
+    <string name="campoena01b_cap_10p22b2_subtitulo">VICTIMIZACIÓN</string>
+    <string name="campoena01b_cap_10p22b2">22B2. En los últimos 12 meses de {0} ¿Usted ha sido victima de: </string>
+	<string name="campoena01b_cap_10p22b2_1">Robo de vehículo automotor (auto, camioneta, etc.)?</string> 
+    <string name="campoena01b_cap_10p22b2_2">Intento de robo vehículo automotor (auto, camioneta, etc.)?</string> 
+    <string name="campoena01b_cap_10p22b2_3">Robo de autopartes del vehículo automotor (faros, llantas, aros, etc.)?</string>
+    <string name="campoena01b_cap_10p22b2_4">Intento de robo de autopartes del vehículo automotor (faros, llantas, aros, etc.)?</string>
+    <string name="campoena01b_cap_10p22b2_5">Robo de motocicleta/moto taxi?</string>
+    <string name="campoena01b_cap_10p22b2_6">Intento de robo de motocicleta/moto taxi?</string>
+    <string name="campoena01b_cap_10p22b2_7">Robo de bicicleta?</string>
+    <string name="campoena01b_cap_10p22b2_8">Intento de robo de bicicleta?</string>        
+    <string name="campoena01b_cap_10p22b2_9">Robo de dinero, cartera, celular, etc.?</string>
+    <string name="campoena01b_cap_10p22b2_10">Intento de robo de dinero, cartera, celular, etc.?</string>
+    <string name="campoena01b_cap_10p22b2_11">Amenazas e intimidaciones?</string>
+    <string name="campoena01b_cap_10p22b2_12">Maltrato físico y/o psicológico de algún miembro de su hogar?</string>
+    <string name="campoena01b_cap_10p22b2_13">Ofensas sexuales (acoso, abuso, violación, etc.)?</string>
+    <string name="campoena01b_cap_10p22b2_14">Secuestro?</string>
+    <string name="campoena01b_cap_10p22b2_15">Intento de secuestro?</string>
+    <string name="campoena01b_cap_10p22b2_16">Extorsión?</string>
+    <string name="campoena01b_cap_10p22b2_17">Estafa?</string>
+    <string name="campoena01b_cap_10p22b2_18">Robo de negocio?</string>
+    <string name="campoena01b_cap_10p22b2_19">Otro?</string>
+    <string name="campoena01b_cap_10p22b2_20">Otro?</string>
+    
+    <string name="campoena01b_cap_10p24_1">Pensión de Alimentos?</string>
+    <string name="campoena01b_cap_10p24_2">Tenencia de Menor (patria potestad)?</string>
+    <string name="campoena01b_cap_10p24_3">Régimen de Visitas?</string>
+    <string name="campoena01b_cap_10p24_4">Desalojo?</string>
+    <string name="campoena01b_cap_10p24_5">Indemnización?</string>
+    <string name="campoena01b_cap_10p24_6">División y partición de Bienes?</string>
+    <string name="campoena01b_cap_10p24_7">Violencia Familiar?</string>
+    <string name="campoena01b_cap_10p24_8">Robo, hurto?</string>
+    <string name="campoena01b_cap_10p24_9">Violación sexual?</string>
+    <string name="campoena01b_cap_10p24_10">Otro? (especifique)</string>
+    <string name="campoena01b_cap_10p24_11">Otro? (especifique)</string>
+    
+    <string name="enaho01b_nro">N°</string>
+    <string name="enaho01b_nombres">Nombres</string>
+    <string name="enaho01b_apellidos">Apellidos</string>    
+    <string name="enaho01b_edad">Edad (Años)</string>
+    <string name="enaho01b_dia">Día</string>
+    <string name="enaho01b_mes">Mes</string>
+    <string name="enaho01b_seleccion">Selección</string>
+    <string name="enaho01b_dia_nac">Día de nacimiento</string>
+    <string name="enaho01b_mes_nac">Mes de nacimiento</string>
+    <string name="enaho01b_persona_seleccionada">Persona Seleccionada</string>
+    
+    <string name="campoena01b_cap_20">CORRUPCIÓN</string>
+    <string name="campoena01b_cap_20_hint">(Sólo para el Jefe/a de Hogar o Conyuge)</string>
+    
+    <string name="campoena01b_cap_20p23">23. En los últimos 12 meses, ¿A Ud. y/o a algún miembro de su hogar le solicitaron, se sintió obligado o dio voluntariamente regalos, propinas, sobornos, coimas a un trabajador o funcionario del estado?</string>
+	<string name="campoena01b_cap_20p23_1">1. Si</string> 
+    <string name="campoena01b_cap_20p23_2">2. No</string> 
+    <string name="campoena01b_cap_20p23_3">3. No hizo uso de los servicios del estado</string>
+    
+    <string name="campoena01b_acceso">ACCESO A LA JUSTICIA</string>
+    <string name="campoena01b_cap_20p24">24. En los últimos 12 meses, Ud. o algún miembro de su hogar, ¿Ha tenido algún desacuerdo o conflicto por:</string>
+    
+    <string name="campoena01b_cap_20p25">25. ¿Cuál fue el conflicto o desacuerdo de mayor gravedad?</string>
+    <string name="campoena01b_cap_20p26">26. ¿Por este desacuerdo o conflicto acudio Ud. a: \n (Acepte una o más alternativas)</string>
+    <string name="campoena01b_cap_20p27">27. ¿Porqué no acudió a la autoridad de justicia? \n (Acepte una o más alternativas)</string>
+    <string name="campoena01b_cap_20p28">28. ¿El proceso: </string>
+    <string name="campoena01b_cap_20p29">29. ¿El grado de satisfacción respecto a:</string>
+    
+    <string name="campoena01b_cap_20p29_1">La atención oportuna que le dieron las autoridades de justicia fue</string>
+    <string name="campoena01b_cap_20p29_2">La solución de su caso que le dieron las autoridades de justicia fue</string>
+    <string name="campoena01b_cap_20p29_3">La orientación en el trámite que le dieron las autoridades de justicia fue</string>
+    <string name="campoena01b_cap_20p29_4">El trato del personal administrativo de las autoridades de justicia fue</string>
+    <string name="campoena01b_cap_20p29_5">El trato del juez, Fiscal, Policía u otra autoridad fue</string>
+    <string name="campoena01b_cap_20p29_6">La información sobre el estado del proceso fue</string>
+    
+    <string name="campoena01b_cap_title_susalud">SUSALUD</string>
+    <string name="campoena01b_cap_title_susalud_hint">........</string>
+    <string name="campoena01b_cap_22s1">22S1. ¿USTED CONOCE O HA ESCUCHADO HABLAR DE LA SUPERINTENDENCIA NACIONAL DE SALUD (SUSALUD)?</string>
+    <string name="campoena01b_cap_22s1_1">1. Si</string>
+    <string name="campoena01b_cap_22s1_2">2. No</string>
+    
+    <string name="campoena01b_cap_22s2">22S2. DE ACUERDO CON LO QUE USTED CONOCE, HA ESCUCHADO O LEÍDO SOBRE LA SUPERINTENDENCIA NACIONAL DE SALUD (SUSALUD), ¿CUÁL CREE QUE ES SU FUNCIÓN PRINCIPAL?</string>
+    <string name="campoena01b_cap_22s2_1">1. Proteger los derechos en salud de las personas</string>
+    <string name="campoena01b_cap_22s2_2">2. Promover los deberes y derechos en salud a las personas</string>
+    <string name="campoena01b_cap_22s2_3">3. Supervisar la adecuada atención de los establecimientos de salud y de las aseguradoras</string>
+    <string name="campoena01b_cap_22s2_4">4. Restituir/Corregir/Devolver el derecho a la salud que se haya vulnerado</string>
+    <string name="campoena01b_cap_22s2_5">5. Otro: Especificar</string>
+    <string name="campoena01b_cap_22s2_6">6. NO SABE</string>
+    
+    <string name="campoena01b_cap_22s3">22S3. EN SU OPINIÓN, ¿CUÁLES CONSIDERA QUE SON LOS DERECHOS DE LAS PERSONAS EN RELACIÓN A LOS SERVICIOS DE SALUD EN EL PERÚ?</string>
+    <string name="campoena01b_cap_22s3_1">1. Derecho al acceso a los servicios de salud.</string>
+    <string name="campoena01b_cap_22s3_2">2. Derecho al acceso a la información de salud.</string>
+    <string name="campoena01b_cap_22s3_3">3. Derecho a la Atención y Recuperación en Salud.</string>
+    <string name="campoena01b_cap_22s3_4">4. Derecho a que le expliquen y le pidan autorización antes que le hagan un procedimiento u operación.</string>
+    <string name="campoena01b_cap_22s3_5">5. ¿Subprefecto/Tnte. Gobernador?</string>
+    <string name="campoena01b_cap_22s3_6">6. Otro (especifique)</string>
+    <string name="campoena01b_cap_22s3_7">7. NO SABE</string>
+    
+    
+    <string name="campoena01b_cap_30">PERCEPCIÓN DEL HOGAR</string>
+    <string name="campoena01b_cap_30_hint">(Sólo para el Jefe/a de Hogar o Conyuge)</string>
+    <string name="campoena01b_cap_30p32">32. ¿En la actual situación económica de su hogar:</string>
+	<string name="campoena01b_cap_30p32_1">1. Logra ahorrar dinero?</string> 
+    <string name="campoena01b_cap_30p32_2">2. Apenas logra equilibrar sus ingresos y gastos?</string> 
+    <string name="campoena01b_cap_30p32_3">3. Se ve obligado a gastar sus ahorros?</string>
+    <string name="campoena01b_cap_30p32_4">4. Se ve obligado a endeudarse?</string>
+    
+    <string name="campoena01b_cap_30p33">33. En el último año, ¿El nivel de vida :</string>
+	<string name="campoena01b_cap_30p33_1">1. De los hogares de su localidad o comunidad</string> 
+    <string name="campoena01b_cap_30p33_2">2. En el último año, ¿El nivel de vida : De su hogar</string> 
+    <string name="campoena01a_cap_30p331">1. ¿Mejoró?</string>
+    <string name="campoena01a_cap_30p332">2. ¿Está igual?</string> 
+    <string name="campoena01a_cap_30p333">3. ¿Empeoró?</string>
+    
+    <string name="campoena01b_cap_30p34">34. ¿Por qué mejoró el nivel de vida de su hogar?</string>
+	<string name="campoena01b_cap_30p34_1">Encontró empleo estando sin trabajo</string> 
+    <string name="campoena01b_cap_30p34_2">Encontró mejor trabajo</string> 
+    <string name="campoena01b_cap_30p34_3">Trabajan más miembros del hogar</string>
+    <string name="campoena01b_cap_30p34_4">Instaló un negocio</string>
+    <string name="campoena01b_cap_30p34_5">Donaciones / Transferencias / Rentas</string> 
+    <string name="campoena01b_cap_30p34_6">Aumentó ingresos por trabajo independiente</string> 
+    <string name="campoena01b_cap_30p34_7">Aumentó ingresos por trabajo dependiente</string>
+    <string name="campoena01b_cap_30p34_8">Otro</string>
+    
+    <string name="campoena01b_cap_34">PERCEPCIÓN DE LOS PROGRAMAS NO ALIMENTARIOS</string>
+    <string name="campoena01b_cap_34_hint">Sólo si algún miembro del hogar fue beneficiado en los últimos 3 años</string>
+    <string name="campoena01b_cap_30p34a">34A. El grado de satisfacción de su hogar, respecto a los bienes y/o servicios recibidos del(os) Programa(s) .. , ha sido:</string>
+	<string name="campoena01b_cap_30p34a_1">1. Bastante?</string> 
+    <string name="campoena01b_cap_30p34a_2">2. Suficiente?</string> 
+    <string name="campoena01b_cap_30p34a_3">3. Poco?</string>
+    <string name="campoena01b_cap_30p34a_4">4. Nada?</string>
+    <string name="campoena01b_cap_30p34a_5">5. No sabe?</string>
+    <string name="campoena01b_cap_30p34b">34B. El(os) Programa(s) .. ha(n) contribuido a mejorar la calidad de vida de su hogar:</string>
+	
+    <string name="campoena01b_cap_34c">PERCEPCIÓN DE PROGRAMAS ALIMENTARIOS</string>
+    <string name="campoena01b_cap_34c_hint">Sólo si algún miembro del hogar fue beneficiado en los últimos 3 meses</string>
+    <string name="campoena01b_cap_30p34c">34C. El grado de satisfacción de su hogar, respecto a los alimentos recibidos del(os) Programa(s) .. , ha sido:</string>
+	<string name="campoena01b_cap_30p34d">34D. El(os) Programa(s) Social(es) Alimentario(s) .. ha(n) contribuido al bienestar de su hogar:</string>
+    
+    
+    <string name="campoena01b_cap_30p34_id">N°</string>
+    <string name="campoena01b_cap_30p34_programa">Programa Social</string>
+    
+    <string name="campoena01b_cap_37">NIVEL DE VIDA/SITUACIONES ADVERSAS</string>
+    <string name="campoena01b_cap_30p37">37. Con los ingresos de su hogar ¿Estima usted que viven:</string>
+	<string name="campoena01b_cap_30p37_1">4. Muy Bien?</string> 
+    <string name="campoena01b_cap_30p37_2">3. Bien?</string> 
+    <string name="campoena01b_cap_30p37_3">2. Mal?</string>
+    <string name="campoena01b_cap_30p37_4">1. Muy mal?</string>
+    
+    <string name="campoena01b_cap_30p38a1">38A1. ¿En cuánto estima Ud. el monto mínimo mensual necesario que requiere su hogar para vivir?</string>
+	<string name="campoena01b_cap_30p38a1_hint">(Considere alimentos, vestido, calzado, salud, educación, transporte, etc.)</string> 
+    
+	<string name="campoena01b_cap_30p38a">38A. ¿Los ingresos de su hogar son:</string>
+	<string name="campoena01b_cap_30p38a_1">1. Muy inestables?</string> 
+    <string name="campoena01b_cap_30p38a_2">2. Más o menos estables?</string> 
+    <string name="campoena01b_cap_30p38a_3">3. Estables?</string>
+    
+    <string name="campoena01b_cap_30p39b">39B. Si la condición económica de su hogar es medida en una escala del 1 al 10, donde en el primer escalón están las personas más pobres y en el último escalón las más ricas, ¿En qué escalón considera se encuentra la condición económica de su hogar?</string>
+	<string name="campoena01b_cap_30p39b_1">1. NO SABE/NO RESPONDE</string>
+	
+	<string name="campoena01b_cap_40p40a">40A. En los últimos 12 meses de {1} ¿Su hogar se vio afectado por alguno de los siguientes problemas :</string>
+	<string name="campoena01b_cap_40p40a_1">Pérdida de empleo de algún miembro del hogar?</string> 
+    <string name="campoena01b_cap_40p40a_2">Quiebra del negocio familiar?</string> 
+    <string name="campoena01b_cap_40p40a_3">Enfermedad o accidente grave de algún miembro del hogar?</string>
+    <string name="campoena01b_cap_40p40a_4">Abandono del jefe del hogar?</string>
+    <string name="campoena01b_cap_40p40a_5">Hecho delictivo (robo, asalto, etc.)?</string> 
+    <string name="campoena01b_cap_40p40a_6">Desastres naturales (sequía, tormenta, plaga, inundación, etc.)?</string> 
+    <string name="campoena01b_cap_40p40a_7">Otro?</string>
+    <string name="campoena01b_cap_40p40a_8">NINGUNO</string>
+    
+    <string name="campoena01b_cap_40p41">41. ¿Este(os) problema(s) ha(n) significado para el hogar:</string>
+	<string name="campoena01b_cap_40p41_1">1. Disminución de ingresos?</string> 
+    <string name="campoena01b_cap_40p41_2">2. Pérdida de bienes/patrimonio?</string> 
+    <string name="campoena01b_cap_40p41_3">3. Ambos?</string>
+    <string name="campoena01b_cap_40p41_4">4. NINGUNO</string>
+    
+    <string name="campoena01b_cap_40p42a">42A. ¿Qué hicieron para solucionar esta disminución o pérdida de ingresos/bienes/patrimonios?</string>
+	<string name="campoena01b_cap_40p42a_1">1. Gastaron sus ahorros o capital</string> 
+    <string name="campoena01b_cap_40p42a_2">2. Empeñaron o vendieron bienes (joyas, muebles, maquinarias, etc.)</string> 
+    <string name="campoena01b_cap_40p42a_3">3. Obtuvieron préstamos</string>
+    <string name="campoena01b_cap_40p42a_4">4. Consiguieron otros trabajos</string>
+    <string name="campoena01b_cap_40p42a_5">5. Recibieron ayuda del gobierno</string> 
+    <string name="campoena01b_cap_40p42a_6">6. Disminuyeron alimentación, consumo</string> 
+    <string name="campoena01b_cap_40p42a_7">9. Recibió apoyo de familiares</string>
+    <string name="campoena01b_cap_40p42a_8">7. Otro</string>    
+    <string name="campoena01b_cap_40p42a_9">8. NO HICIERON NADA</string>
+    
+    <string name="campoena01b_cap_40p43">43. ¿La disminución o pérdida de ingresos/ bienes/ patrimonio, se solucionó totalmente?</string>
+	<string name="campoena01b_cap_40p43_1">1. Si</string> 
+    <string name="campoena01b_cap_40p43_2">2. No</string> 
+    <string name="campoena01b_cap_40p43_3">3. Si, parcialmente</string>
+    
+    <string name="campoena01b_cap_40p44">44. ¿En cuánto tiempo cree que se solucionará?</string>
+	<string name="campoena01b_cap_40p44_1">1. Antes de 6 meses</string> 
+    <string name="campoena01b_cap_40p44_2">2. Entre 6 y 12 meses</string> 
+    <string name="campoena01b_cap_40p44_3">3. Más de un año</string>
+    <string name="campoena01b_cap_40p44_4">4. No tiene solución</string>
+    <string name="campoena01b_cap_40p44_5">5. NO SABE</string>
+    
+    <string name="campoena01b_cap_45">EDUCACIÓN DE LOS PADRES DEL JEFE/A DEL HOGAR</string>
+    <string name="campoena01b_cap_40p45">45. ¿Cuál fue el Nivel de Estudios alcanzado por sus padres?</string>	
+    <string name="campoena01b_cap_40p45_1">Sin nivel</string>
+    <string name="campoena01b_cap_40p45_2">Primaria incompleta</string>
+    <string name="campoena01b_cap_40p45_3">Primaria completa</string>
+    <string name="campoena01b_cap_40p45_4">Secundaria incompleta</string>
+    <string name="campoena01b_cap_40p45_5">Secundaria completa</string>
+    <string name="campoena01b_cap_40p45_6">Sup. No Univ. incompleta</string>
+    <string name="campoena01b_cap_40p45_7">Sup. No Univ. completa</string>
+    <string name="campoena01b_cap_40p45_8">Sup. Univ. incompleta</string>
+    <string name="campoena01b_cap_40p45_9">Sup. Univ. completa</string>
+    <string name="campoena01b_cap_40p45_10">NO SABE</string>
+    
+    <string name="campoena01b_cap_40p45a">Nivel del Padre</string>
+    <string name="campoena01b_cap_40p45b">Nivel de la Madre</string>
+    
+    <string name="campoena01b_cap_39_hint4">(USE TARJETA N° 4)</string>
+    
+    <string name="campoena01b_gobernabilidad">Gobernabilidad</string>
+    <string name="campoena01b_corrupcion">Corrupción - Percepción del hogar</string>
+    
+    <string name="campoena01b_caratula_titulo">(Miembros del hogar de 18 años y más edad)</string>
+    
+</resources>

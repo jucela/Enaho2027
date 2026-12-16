@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<util.android.widgets.LayoutPregunta xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"    
+    android:baselineAligned="false"
+    android:orientation="horizontal"
+    >
+
+   <LinearLayout
+       android:orientation="vertical"
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="@integer/weight_pregunta"
+       android:layout_gravity="center_vertical"
+       android:tag="lyPregunta"   
+       >
+       
+       <LinearLayout
+	       android:orientation="horizontal"
+	       android:layout_width="wrap_content"
+	       android:layout_height="wrap_content"
+	       android:layout_gravity="right"   
+	       android:tag="lyEtiqueta"   
+       		>
+        
+       <!--Para poder alinear a la derecha -->
+<!-- http://stackoverflow.com/questions/20728415/how-to-align-an-element-to-right-in-horizontal-linearlayout -->
+<!--         <View  -->
+<!--           android:layout_weight="1" -->
+<!--           android:layout_width="0dp" -->
+<!--           android:layout_height="match_parent" -->
+<!--           android:tag="view" -->
+<!--           /> -->
+               
+	    <TextView
+	        style="@style/pregunta"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/etiqueta" 
+	        android:tag="etiqueta"
+	        />	    	
+	    	    
+    	</LinearLayout>
+    	
+       <TextView
+	        style="@style/pregunta"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/indicacion" 
+	        android:tag="indicacion"
+	        />
+	    	    
+    </LinearLayout>
+    
+   <LinearLayout
+       android:orientation="vertical"
+       android:layout_width="0dp"
+       android:layout_height="wrap_content"
+       android:layout_weight="@integer/weight_respuesta"       
+       android:tag="lyRespuesta" 
+        >
+       
+       <!--  COMPONENTE RESPUESTA -->
+
+<!--        <LinearLayout -->
+<!-- 	       android:orientation="horizontal" -->
+<!-- 	       android:layout_width="wrap_content" -->
+<!-- 	       android:layout_height="wrap_content" -->
+<!-- 	       android:tag="lyView"    -->
+<!--        		>            -->
+           
+<!--        </LinearLayout>      -->
+	        	    
+    </LinearLayout>
+
+   
+
+</util.android.widgets.LayoutPregunta>

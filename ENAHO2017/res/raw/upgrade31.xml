@@ -1,0 +1,9 @@
+<SQL>
+
+  <SQLSTATEMENT>
+	update Diccionario_Seccion
+    set reglas='NA'
+    where id in (51,52,55,61,67)       
+  </SQLSTATEMENT>
+    
+</SQL>

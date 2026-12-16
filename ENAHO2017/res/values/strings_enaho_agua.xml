@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agua_titulo">PREGUNTAS COMPLEMENTARIAS PARA LA EVALUACIÓN DEL NIVEL DE CLORO RESIDUAL LIBRE EN LA MUESTRA DE AGUA DEL HOGAR</string>
+    <string name="agua_subtitulo">EVALUACIÓN DEL NIVEL DE CLORO RESIDUAL LIBRE EN LA MUESTRA DE AGUA DEL HOGAR</string>    
+    <string name="agua_p1">1. ¿El hogar tiene acceso al servicio de agua todos los días de la semana?</string>
+    <string name="agua_p2">2. ¿Cuántas horas del día?</string>    
+    <string name="agua_p3">3. Su hogar, ¿Cuenta con servicio de agua los días:</string>    
+    <string name="agua_p3_a">(3A) ¿Cuántas horas Recibe el servicio?</string>
+    <string name="agua_p3_b">(3B) ¿En qué momento del día cuenta con el servicio?</string>
+    <string name="agua_p3_c">Mañana</string>
+    <string name="agua_p3_d">Tarde</string>
+    <string name="agua_p3_e">Noche</string>
+    <string name="agua_p4">4. ¿Frecuentemente almacena el agua para consumo?</string>
+    <string name="agua_p5">5. La muestra de agua fue extraída por:</string>
+    <string name="agua_p6">6. La muestra del agua se extrajo del:</string>
+    <string name="agua_p3_1">Lunes?</string>
+    <string name="agua_p3_2">Martes?</string>
+    <string name="agua_p3_3">Miércoles?</string>
+    <string name="agua_p3_4">Jueves?</string>
+    <string name="agua_p3_5">Viernes?</string>
+    <string name="agua_p3_6">Sabado?</string>    
+    <string name="agua_p3_7">Domingo?</string>	
+</resources>

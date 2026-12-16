@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campoena02_cap_2500">2500. PRODUCCIÓN PECUARIA</string>
+    <string name="campoena02_cap_2500_hint">INDIQUE EL NOMBRE DE LAS ESPECIES DE ANIMALES QUE HA CRIADO EN LOS ÚLTIMOS 12 MESES</string>
+    <string name="campoena02_cap_2500p1_a">1A. ¿QUÉ CANTIDAD DE ANIMALES TUVO EL MES ANTERIOR?</string>
+    <string name="campoena02_cap_2500p2_b">1B. ¿QUÉ CANTIDAD DE ANIMALES TENÍA HACE 12 MESES EN EL MES DE {0}</string>
+    
+    <string name="campoena02_cap_2500c1">Producto pecuario</string>
+    <string name="campoena02_cap_2500c2">Ingresos S/.</string>
+    
+     <string name="campoena02_cap_2500b">Especie Animal</string>
+    
+    <string name="campoena02_cap_2500p2">2. EN LOS ÚLTIMOS 12 MESES DE {1},¿QUÉ CANTIDAD DE ANIMALES ..</string>
+    <string name="campoena02_cap_2500p2a">(+) Nacieron?</string>
+    <string name="campoena02_cap_2500p2b">(+) Compró?</string>
+    <string name="campoena02_cap_2500p2c">(+) Le regalaron?</string>
+    <string name="campoena02_cap_2500p2d">(+) Recibió en trueque?</string>
+    <string name="campoena02_cap_2500p2e">(+) Otros incrementos de stock?</string>
+    <string name="campoena02_cap_2500p2f">TOTAL</string>
+    
+    <string name="campoena02_cap_2500p2g">(-) Vendió?</string>
+    <string name="campoena02_cap_2500p2h">(-) Consumió en el hogar?</string>
+    <string name="campoena02_cap_2500p2i">(-) Dió un trueque?</string>
+    <string name="campoena02_cap_2500p2j">(-) Destinó a la elaboración de subproductos?</string>
+    <string name="campoena02_cap_2500p2k">(-) Murieron?</string>
+    <string name="campoena02_cap_2500p2l">(-) Fueron robados?</string>
+    <string name="campoena02_cap_2500p2m">(-) Otros reducciones de stock?</string>
+    <string name="campoena02_cap_2500p2n">TOTAL</string>
+    
+    <string name="campoena02_cap_2500_total">TOTAL S/. Ingresos</string>
+    
+    <string name="campoena02_cap_2500p3">Para obtener Ingresos: (A - B)</string>
+    
+</resources>

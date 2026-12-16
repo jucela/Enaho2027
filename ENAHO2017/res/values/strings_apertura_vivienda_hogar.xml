@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+<!--     VIVIENDA 1 -->    
+    <string name="vivienda">Vivienda</string>
+    <string name="Pconglomerado">Cong. Nº</string>
+    <string name="Pvivienda">Viv. Nº</string>
+    <string name="Pseleccion">Sel. Nº</string>
+    <string name="Ptipo">Tipo de selección</string>
+    <string name="Pdireccion">Dirección</string>
+    <string name="Pviv_reemp">¿Esta es una vivienda de reemplazo?</string>
+    <string name="Pnsel_viv_reemp">Anote el Nº de Selección de la vivienda que reemplaza</string>
+    
+<!--     VIVIENDA 2 -->     
+	<string name="coordenadas_gps">Capturar Coordenadas GPS</string>
+	<string name="ubicacion_geografica">Ubicación Geográfica</string>
+	<string name="Pdepartamento">1. Departamento</string>
+	<string name="Pprovincia">2. Provincia</string>
+	<string name="Pdistrito">3. Distrito</string>
+	<string name="Pccpp">4. Centro Poblado</string>
+	<string name="ubicacion_muestral">Ubicación Muestral</string>
+	<string name="Pzona">5. Zona Nº</string>
+	<string name="Pmanzana">6. Manzana Nº</string>
+	<string name="Paer">7. AER Nº</string>
+	<string name="Pvivienda1">8. Vivienda Nº</string>
+	
+<!-- 	Vivienda3 -->	
+	<string name="P9">9. Dirección de la Vivienda</string>
+	<string name="P9_via">Vía</string>
+	<string name="P9_nombre">Nombre</string>
+	<string name="P9_puerta">Nº</string>
+	<string name="P9_int">Interior</string>
+	<string name="P9_mz">Manzana</string>
+	<string name="P9_km">Kilómetro</string>
+	<string name="P9_block">Block</string>
+	<string name="P9_piso">Piso</string>
+	<string name="P9_lote">Lote</string>
+	<string name="P9_telef">Teléfono</string>
+	
+	<string name="P10">10. ¿Cuantos hogares ocupan esta vivienda?</string>	
+	<string name="P10_hint">Sr(a).: Si HOGAR es la persona o grupo de personas que se alimentan de una misma olla y atienden en común otras necesidades básicas.</string>
+	<string name="P10A">¿Cuántos hogares ocupan esta vivienda?</string>
+
+<!-- 	Vivienda4 -->
+	<string name="Pdireccion_vivienda">9. Dirección de la Vivienda</string>
+	<string name="jefeHogar">Jefe Hogar</string>
+	<string name="entrevistas">Entrevistas</string>
+		
+<!-- 	Hogar1 -->
+	<string name="P11">11. Hogar</string>
+	<string name="P12">12. Nombres y apellidos del Jefe(a) del Hogar</string>
+	<string name="P12_codpanel">Código panel</string>
+	<string name="P12_nom">Nombres</string>
+	<string name="P12_ape1">Apellido P.</string>
+	<string name="P12_ape2">Apellido M.</string>
+	<string name="P12_jefe_panel">Buscar Jefe Hogar</string>	
+	<string name="P13a">13-A. Entrevista</string>
+	<string name="P13ar">13-A. Reentrevista</string>
+	<string name="P13b">13-B. Supervisión</string>
+	<string name="P13b_supervisor">DNI Supervisor</string>
+	<string name="P13b_tarea">Tarea de Supervisión (Tipo)</string>
+	<string name="P13b_subtarea">Subtarea de Supervisión (Modalidad)</string>
+	<string name="P13b_subtarea2">Subtarea2 de supervisión (Subtipo)</string>
+	<string name="P13b_permanencia">Permanencia del encuestador</string>
+	
+	<string name="P15">15. Personal de la encuesta</string>
+	<string name="P15r">15. Personal de la reentrevista</string>
+	<string name="P15_enc">DNI Encuestador</string>
+	<string name="P15_ver">DNI Verificador</string>
+	<string name="P15_sup_loc">DNI Supervisor Local</string>
+	<string name="P15_coord_dep">DNI Coordinador Departamental</string>
+	<string name="P15_sup_nac">DNI Supervisor Nacional</string>
+	
+	<string name="P_sup_realizo"> ¿ Se realizó supervisión en este módulo ?</string>		
+	
+	<string name="P_sup_ubic_pres">UBICACIÓN DE LA MUESTRA – PRESENTACIÓN EN LA VIVIENDA   (Estas preguntas deben realizarse si el supervisor está desde el inicio de la entrevista con el encuestador)  La finalidad es conocer las oportunidades de mejora para reforzar </string>
+	<string name="P_sup_obs1">OBS1. Ubicación de la muestra (Marque 1 o más opciones, según lo observado)</string>
+	<string name="P_sup_obs2">OBS2. Presentación del encuestador (Marque 1 o más opciones, según lo observado)</string>
+	<string name="P_sup_obs3">OBS3. Explicación de los objetivos (Marque 1 o más opciones, según lo observado)</string>
+	<string name="P_sup_obs4">OBS4. Manejo y diligenciamiento del cuestionario</string>
+	<string name="P_sup_obs5">OBS5. Dominio de conceptos</string>
+	<string name="P_sup_obs6">OBS6. Criterio técnico</string>
+	<string name="P_sup_obs7">OBS4. Equipos, documentos y materiales del encuestador (Marque 1 o más opciones, según lo observado)</string>
+	
+	<string name="P_sup_obs1_1">Verifico y Utilizo los documentos auxiliares de muestreo DOC. ENAHO 03.01A, 03.05, 03.10, 03.11, 03.01C, 03.05A, 03.01D, 03.06.</string>
+	<string name="P_sup_obs1_2">Identifico las viviendas contiguas según el listado de viviendas.</string>
+	<string name="P_sup_obs1_3">Identifico correctamente la vivienda.</string>
+	<string name="P_sup_obs1_4">No logra ubicar la vivienda, se tuvo que ayudar.</string>
+	<string name="P_sup_obs1_5">Identificó incorrectamente la vivienda, se tuvo que corregir.</string>
+	
+	<string name="P_sup_obs2_1">No tiene alguna indumentaria identificada del INEI (chaleco, gorra, polo, casaca, etc.), según la zona.</string>	
+	<string name="P_sup_obs2_2">No mostró su credencial de identificación o está vencida</string>
+	<string name="P_sup_obs2_3">No entregó carta de presentación o no mencionó la confidencialidad de los datos.</string>
+	<string name="P_sup_obs2_4">No explicó correctamente al informante porque fue seleccionada su vivienda como muestra del año actual.</string>
+	<string name="P_sup_obs2_5">El encuestador muestra seguridad y carisma al comunicarse con el informante.</string>
+	
+	<string name="P_sup_obs3_1">No dio a conocer al informante de manera clara los objetivos de la encuesta.</string>
+	<string name="P_sup_obs3_2">No tiene fluidez para dar a conocer la importancia de la encuesta</string>
+	<string name="P_sup_obs3_3">No responde de forma clara ni rápida las dudas del informante.</string>
+	<string name="P_sup_obs3_4">No es persistente ante el rechazo, no es convincente al explicar la importancia de la información que se pretende obtener.</string>
+	
+	<string name="P_sup_obs4_1">No tiene tablet en buen estado.</string>
+	<string name="P_sup_obs4_2">No tiene comparador de agua</string>
+	<string name="P_sup_obs4_3">No tiene cartilla de lectura,calendario,anexo,etc. necesarios para la encuesta.</string>
+	<string name="P_sup_obs4_4">Tiene cuaderno de apuntes.</string>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	<string name="P_sup_observaciones">Observación de entrevistas</string>
+	<string name="P_sup_visita">Visita de observación</string>
+	<string name="P_sup_preguntas">Preguntas del capítulo</string>
+	<string name="P_sup_tipo_error">Tipo de error:</string>
+	<string name="P_sup_ubicacion_error">Ubicación del error:</string>
+	<string name="P_sup_obs_tipo_error">Observaciones:</string>
+	<string name="P_sup_110d1_obs">110D1_OBS Sr(a), ¿El(la) Sr(ta) Encuestador(a) hizo la evaluación de los niveles de cloro en la muestra de agua que consume el hogar, con usted o algún miembro de su hogar</string>
+	<string name="P_sup_110t1">El/La Encuestador(a):¿Solicito permiso para tomar una muestra del agua que consumen en el hogar?</string>
+	<string name="P_sup_110t2">El/La Encuestador(a):¿Extrajo correctamente la muestra del grifo(caño), deposito y/o recipiente del cual el hogar consume directamente?</string>
+	<string name="P_sup_110t3">El/La Encuestador(a):¿Aplico correctamente el procedimiento para obtener el resultado?</string>
+	<string name="P_sup_110t4">El/La Encuestador(a):¿Guardo el kit comparador dándole la limpieza respectiva?</string>
+	
+	
+	<string name="P_sup_dni">DNI</string>
+	<string name="P_sup_nombre">Nombre</string>
+	<string name="P_sup_cargo">Cargo</string>
+
+	<string name="P16">16. ¿ El hogar fue entrevistado el año pasado ?</string>		
+	<string name="P22">22. Además de esta vivienda, ¿existe otra vivienda en la que usted o  algún miembro de su hogar viven regularmente? </string>
+	
+	<string name="p22_ubigeo">Ubigeo</string>
+	<string name="p22_departamento">Departamento</string>
+	<string name="p22_provincia">Provincia</string>
+	<string name="p22_distrito">Distrito</string>
+	<string name="P23">23. ¿En qué distrito, provincia y departamento está ubicada dicha vivienda?</string>
+	
+	<string name="P24_hint">POR OBSERVACIÓN DIRECTA</string>
+	<string name="P24">24. Las paredes exteriores de la vivienda tienen fachada:</string>
+	<string name="P24a">a) Con tarrajeo</string>
+	<string name="P24b">b) Pintada</string>
+	<string name="P25">25. La calle, Av., Jr., Carretera, donde se ubica la vivienda tiene: \n (Marque una o más alternativas) </string>
+	
+	
+	
+</resources>

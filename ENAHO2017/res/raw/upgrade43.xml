@@ -1,0 +1,10 @@
+<SQL>
+
+<SQLSTATEMENT>
+update 
+Diccionario_Item 
+set etiqueta='Programa de Empleo Temporal - Lurawi Perú (antes Trabaja Perú)?'
+where ID=255
+</SQLSTATEMENT>
+
+</SQL>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campoena02_cap_2700">2700. GASTOS DE ACTIVIDADES PECUARIOS</string>
+    <string name="campoena02_cap_2700p0">Durante los últimos 12 meses ¿cuánto gasto en:</string>    
+    <string name="campoena02_cap_2700p0_a">a. Alimentos para animales?</string>
+    <string name="campoena02_cap_2700p0_b">b. Servicios veterinarios?</string>
+    <string name="campoena02_cap_2700p0_c">c. Productos veterinarios?</string>
+    <string name="campoena02_cap_2700p0_d">d. Pago a jornaleros o peones?</string>
+    <string name="campoena02_cap_2700p0_e">e. elaboración de subproductos (insumos)?</string>
+    <string name="campoena02_cap_2700p0_e1">Subproductos (2500)</string>
+    <string name="campoena02_cap_2700p0_e2">Materia Prima</string>
+    <string name="campoena02_cap_2700t">TOTAL</string>
+    <string name="campoena02_cap_2700p0_f">f. Otros?</string>      
+	<string name="campoena02_cap_2700p0_total">Total de gastos en actividades pecuarias</string> 
+	<string name="campoena02_cap_2700p0_comprado">Comprado</string>
+	<string name="campoena02_cap_2700p0_total_2100">Total Alimento para animales 2100</string>
+	<string name="campoena02_cap_2700p0_total_semilla">Total</string>
+	    
+
+</resources>

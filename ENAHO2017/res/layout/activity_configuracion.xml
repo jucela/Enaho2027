@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/scrollView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
+
+<HorizontalScrollView
+    android:id="@+id/horizontalScrollView1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+        
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="10dp" >
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Configuración"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textAppearance="?android:attr/textAppearanceLarge" />
+
+    <TableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" >
+        
+<!--         <TableRow -->
+<!--             android:layout_width="wrap_content" -->
+<!--             android:layout_height="wrap_content" > -->
+
+<!--             <CheckBox -->
+<!--                 android:id="@+id/chkCuestionarioReentrevista" -->
+<!--                 android:layout_width="wrap_content" -->
+<!--                 android:layout_height="wrap_content" -->
+<!--                 android:text="Activar Reentrevista" /> -->
+
+<!--         </TableRow>     -->
+
+
+        <TableRow
+            android:id="@+id/tableRow1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" >
+
+            <CheckBox
+                android:id="@+id/chkDetectarAPK"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Detectar nueva versión al ingresar" />
+
+        </TableRow>
+
+    </TableLayout>
+    
+    <Button
+        android:id="@+id/correccion_cv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="correccion_cv" />
+
+<!--     <Button -->
+<!--         android:id="@+id/correccion_up2_12" -->
+<!--         android:layout_width="wrap_content" -->
+<!--         android:layout_height="wrap_content" -->
+<!--         android:text="correccion_up2_12" /> -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" >
+
+        <EditText
+            android:id="@+id/etDesde"
+            android:layout_width="102dp"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="DESDE"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etHasta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="10"
+            android:hint="HASTA"
+            android:inputType="number" />
+    </LinearLayout>
+    
+    <Button
+        android:id="@+id/correccion_upgrade"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="corrección_upgrade" />
+
+</LinearLayout>
+
+</HorizontalScrollView>
+
+</ScrollView>

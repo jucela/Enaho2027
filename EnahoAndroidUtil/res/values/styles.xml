@@ -1,0 +1,59 @@
+<resources>
+
+    <!--
+        Base application theme, dependent on API level. This theme is replaced
+        by AppBaseTheme from res/values-vXX/styles.xml on newer devices.
+    -->
+
+<!-- COMENTADO sin appcompact_v7 -->
+<!--     <style name="AppBaseTheme" parent="Theme.AppCompat.Light"> -->
+
+<!--     <style name="AppBaseTheme" parent="android:Theme.Light"> -->
+        <!--
+            Theme customizations available in newer API levels can go in
+            res/values-vXX/styles.xml, while customizations related to
+            backward-compatibility can go here.
+        -->
+<!--     </style> -->
+
+    <!-- Application theme. -->
+<!--     COMENTADO sin appcompact_v7 -->
+<!--     <style name="AppTheme" parent="AppBaseTheme"> -->
+        <!-- All customizations that are NOT specific to a particular API-level can go here. -->
+<!--     </style> -->
+    
+<!--     <style name="pregunta_background"> -->
+<!--         <item name="android:background">@color/rojo_ladrillo_oscuro</item> -->
+<!--     </style>     -->
+    
+    <style name="pregunta">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor"> @color/negro </item>
+<!--         <item name="android:textStyle">bold</item>          -->
+    </style>
+    
+    <style name="subpregunta" parent="pregunta" >
+        <item name="android:textSize">16sp</item>
+    </style>
+    
+    <style name="respuesta" parent="pregunta">
+        
+    </style>
+
+<!--     <style name="preguntaEtiqueta" parent="pregunta"> -->
+<!--         <item name="android:layout_weight">1</item>         -->
+<!--     </style> -->
+
+	<style name="styleHeaderRed" parent="@android:style/Widget.TextView">
+	        <item name="android:textSize">17sp</item>
+	        <item name="android:textStyle">bold</item>
+	        <item name="android:textColor">@color/blanco</item>
+	        <item name="android:shadowColor">#000000</item>
+	        <item name="android:shadowDx">2</item>
+	        <item name="android:shadowDy">1</item>
+	        <item name="android:shadowRadius">0.7</item>
+	   		<item name="android:background">@drawable/dw_header_red</item>
+	        <item name="android:padding">8dip</item>
+	</style>
+
+</resources>

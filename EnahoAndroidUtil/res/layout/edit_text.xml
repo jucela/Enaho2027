@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--     No usar ID para construir un componente porque sino, al cambiar de orientación el dispositivo
+		 Android serializa automaticamente el valor con el ID designado, y si todos los componentes 
+		 tienen el mismo ID entonces a todos les pone el mismo valor-->
+	<EditText xmlns:android="http://schemas.android.com/apk/res/android"
+	     style="@style/respuesta"
+	     android:layout_width="match_parent"
+	     android:layout_height="wrap_content"
+	     android:inputType="text"	       
+	     >
+	<!--        android:ems="10" -->
+	<!--         <requestFocus /> -->
+<!-- 	android:text="@string/valor"  -->
+	</EditText>

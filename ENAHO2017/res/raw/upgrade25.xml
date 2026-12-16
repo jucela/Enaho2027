@@ -1,0 +1,86 @@
+<SQL>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Cuando el material es 50% no registró el código menor'
+where id in (81,93,105)    
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='No aplicó sondeo para determinar el número de habitaciones'
+where id in (113)  
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='No aplicó sondeo para determinar el número de habitaciones exclusivo para dormir'
+where id in (125)
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Registró habitaciones que no son exclusivos para dormir'
+where id in (129) 
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Faltó centrar el período de referencia'
+where id in (207)
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Registró un sólo nombre'
+where id in (361);
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Registró en abreviaturas'
+where id in (362);
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Registro personas que viven en el extranjero'
+where id in (373);
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Registro personas que se encuentran en reclusorios penitenciarios'
+where id in (374);
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='No aplicó sondeo para captar la permanencia en el hogar'
+where id in (382)
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Confundió residente habitual con persona en tránsito'
+where id in (386)
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+delete from supervision_parametros_evaluacion
+where id in (441,442)
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Realizó registro incorrecto'
+where id in (511)
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update supervision_parametros_evaluacion
+set descripcion='Literal otro anotó en abreviaturas'
+where id in (512)
+</SQLSTATEMENT>
+
+</SQL>

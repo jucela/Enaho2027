@@ -1,0 +1,35 @@
+Para cambiar de año modificar, colocar el nuevo año en:
+
+Siendo 	NNNN=Año nuevo
+ 		AAAA=Año anterior
+
+1. En el repo GIT crear rama "enahoAAAA" para guardar la version del año pasado
+
+2. En gob.inei.enaho.context.Configuracion
+nANHO=NNNN
+
+3. En res/values/strings.xml
+<string name="app_name">ENAHONNNN</string>
+<string name="app_fullname">Encuesta Nacional de Hogares NNNN</string>
+
+4. En AndroidManifest.xml
+package="gob.inei.enahoNNNN
+
+5. Cambiar el Paquete Java
+gob.inei.enahoNNNN.activity
+
+6. Buscar y reemplazar todas las ocurrencias de:
+import gob.inei.enahoAAAA;
+por
+import gob.inei.enahoNNNN;
+(Menú Search > File > Escribir el texto a reemplazar > File name patterns: *.java > Botón Replace...)
+
+7. Cambiar el nombre del proyecto
+De ENAHOAAAA a ENAHONNNN
+
+8. Opcionalmente:
+8.1 Resetear a 1 (uno) la variable DATABASE_VERSION de gob.inei.enaho.dao.MyDatabaseHelper
+public static final int DATABASE_VERSION = 1;
+
+8.2 Pasar el contenido de cada upgrade de /res/raw al resto xmls, y una vez pasado comentar el updgrade
+(desde upgrade02.xml hasta el último upgrade, upgrade80.xml)

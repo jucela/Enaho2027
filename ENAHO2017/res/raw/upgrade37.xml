@@ -1,0 +1,9 @@
+<SQL>
+    
+	<SQLSTATEMENT>
+		update diccionario_item
+		set activo=0
+		where id in (423,424,425)
+	</SQLSTATEMENT>
+	
+</SQL>

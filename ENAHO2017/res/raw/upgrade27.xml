@@ -1,0 +1,26 @@
+<SQL>
+<SQLSTATEMENT>
+    update Diccionario_Item
+    set reglas='H1'
+    where id in (16,289)    
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+    update Diccionario_Item
+    set reglas='O_SH_DESC,NA'
+    where id in (17)    
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+    update Diccionario_Item
+    set reglas='NA'
+    where id in (21,23,25,26)    
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+    update Diccionario_Item
+    set reglas='O_SH,NA'
+    where id in (32)    
+</SQLSTATEMENT>
+
+</SQL>

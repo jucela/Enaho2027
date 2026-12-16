@@ -1,0 +1,14 @@
+<SQL>
+
+    <SQLSTATEMENT>  
+		INSERT INTO Diccionario_Seccion(ID,SECCION_PADRE,ORDEN,NOMBRE,ETIQUETA,REGLAS) VALUES (128, 58, 1,'400','Salud',null)
+	</SQLSTATEMENT>	
+    
+    <SQLSTATEMENT>UPDATE Diccionario_Item set seccion=128 where seccion=58</SQLSTATEMENT>
+	<SQLSTATEMENT>UPDATE Diccionario_Seccion set orden=2 where id=59</SQLSTATEMENT>
+	<SQLSTATEMENT>UPDATE Diccionario_Seccion set orden=3 where id=60</SQLSTATEMENT>
+	<SQLSTATEMENT>UPDATE Diccionario_Seccion set orden=4 where id=62</SQLSTATEMENT>
+	<SQLSTATEMENT>UPDATE Diccionario_Seccion set orden=5 where id=66</SQLSTATEMENT>
+
+		
+</SQL>

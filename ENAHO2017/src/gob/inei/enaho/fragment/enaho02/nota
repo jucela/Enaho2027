@@ -1,0 +1,12 @@
+PASOS PARA VER EL FILTRO DE PERSONAS
+
+1. Abrir C:\EnahoPDA2015\Enaho04.sln
+2. Abrir Modulo_04_Personas.vb
+3. Ver Private Sub Modulo_04_Personas_Load()
+
+StrBuscar = "Select A.Conglome,A.Vivienda,A.Hogar,p201,p202a,p202b,B.p507,B.p510a,B.p5116,B.p5117,B.p510b,B.p517,B.p517b,B.p517c,C.p5376,C.p5377 From Modulo_200 A, Modulo_500 B, Modulo_500A C " & _
+                    "Where (A.Conglome=B.Conglome) And (A.Vivienda=B.Vivienda) And (A.Hogar=B.hogar) And (A.p201=B.Codperso) And " & _
+                    "(B.Conglome=C.Conglome) And (B.Vivienda=C.Vivienda) And (B.Hogar=C.Hogar) And (B.Codperso=C.Codperso) And " & _
+                    "( ((B.p507='1' Or B.p507='2') And (B.P510a='2' Or B.p510b='2') And B.P5117='7') Or ((B.p517='1' Or B.p517='2') And (B.P517b='2' Or B.p517c='2')) )" & _
+                    "And A.Conglome = '" & Conglome & "' And A.Vivienda= '" & Vivienda & "' And A.Hogar = '" & Hogar & "' " & _
+                    "Order By A.Conglome, A.Vivienda, A.Hogar, A.P201"

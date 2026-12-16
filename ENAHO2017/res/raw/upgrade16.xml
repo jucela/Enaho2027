@@ -1,0 +1,5 @@
+<SQL>
+
+<SQLSTATEMENT> UPDATE diccionario_item set reglas='O_SH' where id=32; </SQLSTATEMENT>
+
+</SQL>

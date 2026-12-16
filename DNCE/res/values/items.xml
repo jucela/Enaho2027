@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="key" />
+<!--     <item type="id" name="item" /> -->
+    <item type="id" name="padre" />
+<!--     <item type="id" name="otro" /> -->
+<!--     <item type="id" name="valor" /> -->
+<!--     <item type="id" name="relevancia" />     -->
+    <item type="id" name="onClickListener" />
+    <item type="id" name="onItemSelectedListener" />
+    <item type="id" name="onFocusChangeListenerInicio" />
+    <item type="id" name="onFocusChangeListenerFin" />
+</resources>

@@ -1,0 +1,66 @@
+<SQL>
+
+<!-- <SQLSTATEMENT>ALTER TABLE supervision_hogar_producto ADD COLUMN PRODUC61 CHAR(6);</SQLSTATEMENT> -->
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+<SQLSTATEMENT>
+update CampoEna01_Otros_Producto
+set Nombre_Otro=substr(Nombre_Otro,7,length(Nombre_Otro)-6)
+where Nombre_Otro like '____.%'
+</SQLSTATEMENT>
+
+
+</SQL>

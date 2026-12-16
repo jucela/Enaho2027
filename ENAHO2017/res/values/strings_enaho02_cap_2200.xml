@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campoena02_cap_2200">2200. SUBPRODUCTOS AGRÍCOLAS</string>
+    <string name="campoena02_cap_2200p0">En los últimos 12 meses, de su producción, \u00BFelaboró subproductos transformados tales como: chuño, morón, chochoca, jora, etc. o subproductos no transformados como: cascarilla de arroz, panca de choclo, pepa de algodón, etc.?</string>
+
+    <string name="campoena02_cap_2200p0a">Agregar SubProducto Agrícola.</string>
+    <string name="campoena02_cap_2200p0b">Nombre del SubProducto</string>
+    <string name="campoena02_cap_2200p01">Nombre del Subproducto:</string>
+    <string name="campoena02_cap_2200p1">1.\u00BFCuál fue la producción total?</string>
+    <string name="campoena02_cap_2200p1a">Cantidad</string>
+    <string name="campoena02_cap_2200p1b">Unidad de Medida</string>
+    <string name="campoena02_cap_2200p1c">Equivalencia en KG</string>
+    <string name="campoena02_cap_2200p1_especifique">(Espec. Unid. Med.)</string>
+    <string name="campoena02_cap_2200p2">2.De dicha producción \u00BFCuánto se destinó a:</string>
+    <string name="campoena02_cap_2200p2a0">Destino</string>
+    <string name="campoena02_cap_2200p2b0">Cantidad</string>
+    <string name="campoena02_cap_2200p2c0">Precio Unitario</string>
+    <string name="campoena02_cap_2200p2d0">Valor S/.</string>
+    <string name="campoena02_cap_2200p2a1">Venta?</string>
+    <string name="campoena02_cap_2200p2a3">Consumo del hogar?</string>
+    <string name="campoena02_cap_2200p2a6">Otros?</string>
+    <string name="campoena02_cap_2200p2a7">Total</string>
+</resources>

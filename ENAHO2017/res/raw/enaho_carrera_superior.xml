@@ -1,0 +1,1805 @@
+<SQL> 
+    
+<!--     <SQLSTATEMENT>  -->
+        --drop table CARRERASUPERIOR
+<!--     </SQLSTATEMENT>     -->
+    
+    <SQLSTATEMENT> 
+    	CREATE TABLE IF NOT EXISTS CARRERASUPERIOR( 
+			CODCARRERA CHAR(6) NOT NULL,
+		  	NOMCARRERA CHAR(75) NOT NULL,
+		  	NIVEL CHAR(1) NOT NULL,
+		  	USUCRE VARCHAR(35) NULL,
+			FECCRE VARCHAR(35) NULL,
+			USUREG VARCHAR(35) NULL,
+			FECREG VARCHAR(35) NULL,
+			FECENV VARCHAR(35) NULL,
+        	PRIMARY KEY(CODCARRERA)        	
+        )
+    </SQLSTATEMENT> 
+    
+    
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011015','Armas Submarinas                                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011016','Ciencias de la Administracion Aeroespacial (Aviacion)                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011025','Artilleria                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011026','Ciencias Militares (Ejercito)                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011035','Capitania y Guardacostas                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011036','Ciencias Administrativas Maritimas (Marina)                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011045','Defensa Aerea                                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011055','Fuerzas Especiales                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011065','Infanteria de Marina                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011075','Inteligencia                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011085','Maniobras                                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011095','Operaciones Especiales                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011105','Policia Naval                                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011115','Seguridad e Instruccion Militar                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('011125','Sensores                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('021015','Administracion y Ciencias Policiales                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('021016','Administracion y Ciencias Policiales (oficiales)                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111015','Educacion Inicial                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111016','Educacion Basica, Inicial y Primaria                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111025','Educacion Inicial (Intercultural y Bilingüe)                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111026','Educacion Inicial                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111036','Educacion Inicial -  Niñez Temprana                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111046','Educacion Inicial -  Retardo Mental                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111056','Educacion Inicial Bilingüe                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111066','Educacion Inicial y Arte                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('111076','Educacion Intercultural Bilingüe: Nivel Inicial y Nivel Primaria           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112015','Educacion Primaria                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112016','Educacion Primaria                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112025','Educacion Primaria (Intercultural y Bilingüe)                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112026','Educacion Primaria -  Educacion Basica Alternativa                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112036','Educacion Primaria - Ingles                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112046','Educacion Primaria Intercultural                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112056','Educacion Primaria y Bilingüe                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112066','Educacion Primaria y Bilingüe Intercultural                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('112076','Educacion Primaria y Problemas de Aprendizaje                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121015','Educacion en Computacion e Informatica                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121016','Educacion Secundaria                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121025','Educacion en Idiomas - Ingles                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121026','Educacion Secundaria - Antropologia Social                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121035','Educacion para el Trabajo                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121036','Educacion Secundaria - Arte                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121045','Educacion Religiosa                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121046','Educacion Secundaria Bilingüe                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121055','Educacion Secundaria - Ciencia, Tecnologia y Ambiente                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121056','Educacion Secundaria - Biologia, Quimica y Tecnologia de los Alimentos     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121065','Educacion Secundaria - Ciencias Sociales                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121066','Educacion Secundaria - Biologia y Quimica                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121075','Educacion Secundaria - Comunicacion                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121076','Educacion Secundaria - Ciencia Tecnologia y Ambiente                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121085','Educacion Secundaria - Matematica                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121086','Educacion Secundaria - Ciencia Tecnologia de la Comunicacion               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121095','Educacion Secundaria Tecnica                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121096','Educacion Secundaria - Ciencias Biologicas y Quimica                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121106','Educacion Secundaria - Ciencias Historico Sociales                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121116','Educacion Secundaria - Ciencias Matematicas, Fisicas e Informatica         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121126','Educacion Secundaria - Ciencias Naturales                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121136','Educacion Secundaria - Ciencias Naturales Tecnologia y Ambiente            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121146','Educacion Secundaria - Ciencias Naturales y Ecologia                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121156','Educacion Secundaria - Ciencias Sociales                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121166','Educacion Secundaria - Ciencias Sociales - Filosofia                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121176','Educacion Secundaria - Ciencias Sociales - Geografia                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121186','Educacion Secundaria - Ciencias Sociales - Historia                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121196','Educacion Secundaria - Ciencias Sociales - Psicologia                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121206','Educacion Secundaria - Ciencias Sociales y Bioetica                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121216','Educacion Secundaria - Ciencias Sociales y Desarrollo Rural                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121226','Educacion Secundaria - Ciencias Sociales y Promocion Socio Cultural        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121236','Educacion Secundaria - Ciencias Sociales y Turismo                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121246','Educacion Secundaria - Computacion e Informatica                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121256','Educacion Secundaria - Comunicacion                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121266','Educacion Secundaria - Filosofia, Psicologia y Ciencias Sociales           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121276','Educacion Secundaria - Filosofia y Ciencias Sociales                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121286','Educacion Secundaria - Filosofia y Psicopedagia                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121296','Educacion Secundaria - Filosofia y Religion                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121306','Educacion Secundaria - Historia, Geografia y Ecologia                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121316','Educacion Secundaria - Historia, Geografia y Ciencias Sociales             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121326','Educacion Secundaria - Historia y Ciencias Sociales                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121336','Educacion Secundaria - Historia y Geografia                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121346','Educacion Secundaria - Idioma Extranjero Traduccion e Interpretacion       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121356','Educacion Secundaria - Idioma Extranjero/Originario                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121366','Educacion Secundaria - Ingles                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121376','Educacion Secundaria - Ingles e Italiano                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121386','Educacion Secundaria - Ingles y Aleman                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121396','Educacion Secundaria - Ingles y Frances                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121406','Educacion Secundaria - Lengua, Comunicacion e Idioma Ingles                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121416','Educacion Secundaria - Lengua Literatura y Gestion Educativa               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121426','Educacion Secundaria - Lengua y Literatura                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121436','Educacion Secundaria - Lenguaje, Literatura e Idiomas                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121446','Educacion Secundaria - Lingüistica y Literatura                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121456','Educacion Secundaria - Matematica                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121466','Educacion Secundaria - Matematica, Computacion e Informatica               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121476','Educacion Secundaria - Matematica, Computacion y Fisica                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121486','Educacion Secundaria - Matematica e Informatica                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121496','Educacion Secundaria - Matematica, Fisica e Informatica                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121506','Educacion Secundaria - Matematica y Fisica                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121516','Educacion Secundaria - Para el trabajo                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121526','Educacion Secundaria - Persona, Familia y Relaciones Humanas               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121536','Educacion Secundaria - Quimica, Fisica y Biologia                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121546','Educacion Secundaria - Religion                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121556','Educacion Secundaria - Religiosa y Ciencias Sociales                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('121996','Otras Carreras de Educacion Secundaria                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('131015','Educacion Fisica                                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('131016','Educacion Fisica                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('131026','Educacion Fisica en Edades Tempranas                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('131036','Educacion Fisica en Poblaciones Especiales                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('131046','Educacion Fisica y Danzas                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('131056','Educacion Fisica y Deportes                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('141015','Educacion Especial Audicion                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('141016','Audicion, Lenguaje y Aprendizaje                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('141025','Educacion Especial Retardo                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('141026','Discapacidad Intelectual y Multidiscapacidad                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151015','Educacion Artistica                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151016','Educacion Artistica                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151025','Educacion Danza                                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151026','Educacion Artistica - Arte Dramatico                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151035','Educacion en Danza Clasica                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151036','Educacion Artistica - Artes Plasticas                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151045','Educacion Musical                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151046','Educacion Artistica - Danza Folklorica                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151055','Pedagia de la Interpretacion Musical                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151056','Educacion Artistica - Musica                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('151996','Otras Carreras de Educacion Artisticas                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161016','Artes Industriales                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161026','Automatizacion Industrial                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161036','Construccion Civil                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161046','Construcciones Metalicas - Soldadura Industrial                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161056','Diseño Industrial y Arquitectonico                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161066','Ebanisteria y Decoracion                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161076','Electricidad                                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161086','Electronica                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161096','Electronica e Informatica                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161106','Fuerza Motriz                                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161116','Mecanica Automotriz                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161126','Mecanica de Produccion                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161136','Metalurgia y Joyeria                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161146','Tecnologia Textil                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161156','Tecnologia del Vestido                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161166','Telecomunicaciones e Informatica                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('161996','Otras Carreras de Educacion Tecnologica                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('199015','Educacion Basica Alternativa                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('199016','Educacion                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('199025','Otras Carreras de Educacion                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('199996','Otras Carreras de Educacion                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('211016','Antropologia                                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('211026','Antropologia Social                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('211036','Arqueologia                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('211046','Arqueologia e Historia                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('212016','Historia                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('212026','Historia y Gestion Cultural                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('213016','Comunicacion Lingüistica y Literatura                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('213026','Lingüistica                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('213036','Literatura                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('213046','Literatura y Lingüistica                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('214015','Interpretacion de Idiomas                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('214016','Idiomas                                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('214025','Traduccion de Idiomas                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('214026','Lengua, Traduccion e Interpretacion                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('214035','Traduccion e Interpretacion                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('214036','Traduccion e Interpretacion                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('215015','Archivos                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('215016','Archivo  y Gestion Documental                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('215026','Bibliotecologia y Ciencias de la Informacion                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('216015','Religion y Educacion para el Trabajo                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('216016','Filosofia                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('216025','Teologia - Catolica                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('216026','Teologia                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('216035','Teologia - Evangelica                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('216045','Teologia - Formacion Religiosa                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('217016','Estudios Latinoamericanos                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('217026','Estudios de Lenguaje y Cultura                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('217036','Mencion en Estudios Peruanos                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('217046','Estudios Teoricos y Criticos                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221015','Artes Plasticas y Visuales                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221016','Artes                                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221025','Construccion de Arte en Madera                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221026','Arte y Humanidades                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221035','Restauracion y Conservacion de Obras de Arte                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221036','Artes  Escenicas                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221046','Artes  Escenicas y Literatura                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221056','Conservacion y Restauracion                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221066','Escultura                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221076','Grabado                                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221086','Pintura                                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('221996','Otras Carreras de Arte                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222015','Animacion Digital                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222016','Arte y Diseño Grafico Empresarial                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222025','Artes Graficas                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222026','Arte y Diseño Empresarial                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222035','Artes Graficas y Publicitarias                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222036','Direccion de Artes Graficas y Publicitarias                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222045','Artes y Ciencias Publicitarias                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222046','Diseño Digital Publicitario                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222055','Ciencias Publicitarias                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222056','Diseño Grafico                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222065','Direccion de Artes Graficos y Publicitarias                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222066','Diseño Grafico Publicitario                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222075','Direccion y Diseño Grafico                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222076','Diseño Industrial                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222085','Direccion y Diseño Publicitario                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222086','Diseño Industrial y Arquitectonico                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222095','Diseño de Interiores                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222096','Diseño Profesional de Interiores                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222105','Diseño de Producto                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222106','Diseño Profesional Grafico                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222115','Diseño Escenografico                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222116','Diseño y Gestion en Moda                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222125','Diseño Grafico                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222135','Diseño Grafico y Publicidad Digital                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222145','Diseño Grafico y Publicitario                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222155','Diseño Industrial                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222165','Diseño Publicitario                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222175','Diseño Tecnico                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222185','Diseño Web y Multimedia                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222195','Produccion de Impresos                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222205','Publicidad                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('222996','Otras Carreras de Diseño                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('223015','Danza                                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('223016','Danza                                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('223025','Interprete en Danza Clasica                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224015','Composicion                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224016','Artista Musico                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224025','Direccion Musical                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224026','Interpretacion Musical                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224035','Interpretacion Musical                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224036','Musica                                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224045','Musica                                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224046','Musica con Mencion en Canto                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224055','Musica y Tecnologia de Sonido                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224056','Musica con Mencion en Composicion Musical                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224065','Musicologia                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224066','Musica con Mencion en Composicion y Etnomusicolo                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224075','Produccion Musical                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224076','Musica con Mencion en Interprete, Productor y Director                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224086','Musica con Mencion en Musicologia                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224096','Musica y Tecnologia de Sonido                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('224106','Produccion Musical                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('225015','Actuacion                                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('225016','Teatro con Mencion en Actuacion                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('225025','Arte Dramatico                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('225026','Teatro con Mencion en Diseño Escenografico                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('225035','Teatro y Television                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('311015','Promocion Comunal                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('311016','Sociologia                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('311025','Relaciones Institucionales                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('311035','Relaciones Publicas                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('311045','Tecnologia Penitenciaria                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('312016','Gerontologia Social                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('312026','Servicio Social                                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('312036','Trabajo Social                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('313015','Terapia Psicoanalitica                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('313016','Psicologia                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('313026','Psicologia del Consumidor                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('313036','Psicologia Humana                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('313046','Psicologia Organizacional                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321015','Ciencias de la Comunicacion                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321016','Ciencia y Tecnologia de la Comunicacion                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321025','Comunicacion Audiovisual                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321026','Ciencias de la Comunicacion                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321035','Comunicacion Audiovisual Multimedia                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321036','Ciencias de la Comunicacion Social                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321045','Comunicacion Escenica                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321046','Ciencias de la Comunicacion y Publicidad                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321055','Comunicacion Integral                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321056','Comunicacion Audiovisual                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321065','Comunicacion Social                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321066','Comunicacion Audiovisual y Medios Interactivos                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321075','Direccion y Guionizacion                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321076','Comunicacion e Idioma Ingles                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321085','Direccion y Produccion en Radio                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321086','Comunicacion e Imagen Empresarial                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321095','Direccion, Realizacion de Cine y TV                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321096','Comunicacion Para el Desarrollo                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321105','Produccion de Espectaculos                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321106','Comunicacion y Marketing                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321115','Produccion de Programas de Television                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321116','Comunicacion y Periodismo                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321125','Produccion de Radio y Television                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321126','Comunicacion y Publicidad                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('321136','Comunicaciones                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322015','Locucion,  Comunicacion Radial y Televisiva                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322016','Multimedia y Fotografia Publicitaria                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322025','Operaciones de Comunicaciones                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322026','Periodismo                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322035','Periodismo                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322036','Periodismo Escrito                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322045','Periodismo Audiovisual                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322046','Periodismo Radial                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322055','Periodismo Deportivo                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322056','Periodismo Televisivo                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322065','Periodismo Radial y Televisivo                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322066','Produccion de Radio, Cine y Television                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322075','Reporterismo                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322076','Publicidad                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('322086','Publicidad y Multimedia                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('323015','Audiovisual Multimedia                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('323025','Camara y Edicion Creativa                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('323035','Fotografia                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331015','Abastecimiento                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331016','Administracion                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331025','Administracion                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331026','Administracion de Banca y Finanzas                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331035','Administracion Bancaria                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331036','Administracion de Empresas                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331045','Administracion Bancaria por Competencias                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331046','Administracion de Negocios                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331055','Administracion Bancaria y Financiera                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331056','Administracion de Negocios Turisticos                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331065','Administracion de Aeropuertos                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331066','Administracion de Servicios                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331075','Administracion de Agencia de Viajes                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331076','Administracion en Salud                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331085','Administracion de Banca y Finanzas                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331086','Administracion y Emprendimiento                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331095','Administracion de Empresas                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331096','Administracion y Finanzas                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331105','Administracion de Empresas de Transportes                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331106','Administracion y Gerencia                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331115','Administracion de Negocios                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331116','Administracion y Gestion Empresarial                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331125','Administracion de Negocios y Ventas                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331126','Administracion y Recursos Humanos                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331135','Administracion de Seguros                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331136','Administracion y Sistemas                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331145','Administracion Ejecutiva                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331146','Ciencias Administrativas                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331155','Administracion Industrial                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331156','Ciencias Empresariales                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331165','Administracion Logistica                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331166','Ingenieria Administrativa                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331175','Administracion Municipal                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331176','Ingenieria Comercial                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331185','Administracion y Gestion Comercial                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331186','Ingenieria Comercial y Financiera                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331195','Administracion y Gestion Empresarial                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331196','Ingenieria de Negocios                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331205','Administracion y Finanzas                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331206','Ingenieria Empresarial                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331215','Direccion de Empresas                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331216','Ingenieria Empresarial y de Sistemas                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331225','Direccion de Empresas y Finanzas                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331226','Ingenieria en Gestion Empresarial                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331235','Gerencia                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331245','Gestion Comercial                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331255','Gestion del Emprendimiento                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331265','Gestion y Administracion de Negocios                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('331275','Organizacion y Administracion de Empresas                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332015','Administracion de Empresas Turisticas                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332016','Administracion de Empresas Turisticas                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332025','Administracion de Empresas Turisticas y Hoteleras                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332026','Administracion de Negocios Turisticos                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332035','Administracion de Hosteleria                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332036','Administracion de Negocios Turisticos y Hoteleros                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332045','Administracion de Hoteles y Restaurantes                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332046','Administracion de Servicios Turisticos                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332055','Administracion de Hoteles, Restaurantes y Afines                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332056','Administracion de Turismo Sostenible y Hoteleria                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332065','Administracion de Servicios de Hosteleria                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332066','Administracion en Turismo                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332075','Administracion de Negocios Internacionales de Turismo                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332076','Administracion en Turismo y Hoteleria                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332085','Administracion Hotelera                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332086','Administracion en Turismo y Negocios                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332095','Administracion y Gerencia en Hoteleria Internacional                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332096','Administracion en Turismo, Hoteleria y Gastronomia                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332105','Cocina                                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332106','Administracion Hotelera                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332115','Ecoturismo y Gestion Ambiental                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332116','Administracion Hotelera y de Servicios                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332125','Gastronomia y Arte Culinario                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332126','Administracion Hotelera y Ecoturismo                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332135','Hosteleria                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332136','Administracion Turistica                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332145','Hoteles y Restaurantes                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332146','Administracion Turistica Hotelera                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332155','Pasteleria                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332156','Administracion Turistica, Hotelera y Gastronomica                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332165','Servicios Hoteleros y Cocina                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332166','Arte Culinario                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332175','Turismo y Hoteleria                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332176','Ecoturismo                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332186','Gastronomia                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332196','Gastronomia y Arte Culinario                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332206','Gastronomia y Gestion de Restaurantes                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332216','Gastronomia,  Arte Culinario y Gestion de Restaurantes                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332226','Gerencia en Hoteleria, Turismo y Gastronomia                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332236','Gerencia en Servicios Turisticos y Hoteleros                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332246','Gestion en Hoteleria y Turismo                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332256','Hoteleria y Administracion                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332266','Ingenieria Ecoturismo                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332276','Turismo                                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332286','Turismo - Conduccion de Grupos                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332296','Turismo - Gestion Turistica y Medio Ambiente                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332306','Turismo Sostenible                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332316','Turismo Sostenible y Hoteleria                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332326','Turismo y Administracion                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332336','Turismo y Hoteleria                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332346','Turismo y Negocios                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332356','Turismo, Hoteleria y Gastronomia                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('332366','Turismo, Hoteleria y Gestion Cultural                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333015','Marketing                                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333016','Administracion y Marketing                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333025','Marketing Empresarial                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333026','Administracion y Marketing Estrategico                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333035','Marketing Integral                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333036','Marketing                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333045','Marketing Visual                                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333046','Marketing Empresarial                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333055','Marketing y Publicidad                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333056','Marketing y Administracion                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333065','Marketing y Ventas                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333066','Marketing y Direccion de Empresas                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333075','Mercadotecnia                                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333076','Marketing y Gestion Comercial                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333085','Ventas                                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333086','Marketing y Negocios Globales                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333096','Marketing y Negocios Internacionales                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('333106','Marketing y Publicidad                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('334016','Administracion y Agronegocios                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('334026','Ingenieria de Negocios Agroforestales                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('334036','Ingenieria en Agronegocios                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335015','Administracion de Negocios Internacionales                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335016','Administracion de Negocios Globales                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335025','Comercio Exterior                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335026','Administracion de Negocios Internacionales                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335035','Comercio Exterior Área Artesania del Vestir                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335036','Comercio Exterior                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335045','Comercio Exterior Área Finanzas                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335046','Comercio Exterior y Marketing Internacional                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335055','Comercio Exterior Área Marketing                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335056','Comercio y Negocios Internacionales                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335065','Logistica del Comercio Internacional                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335066','Gestion                                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335076','Gestion de Puertos y Aduanas                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335086','Ingenieria Comercial y Negocios Internacionales                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335096','Logistica Internacional                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335106','Negocios Globales                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335116','Negocios Internacionales                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335126','Negocios Internacionales y Turismo                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335136','Relaciones Internacionales                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('335146','Relaciones Internacionales y Neciaciones                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('336016','Administracion Publica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('336026','Administracion Publica y Gestion Social                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('336036','Gestion de Negocios                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('336046','Gestion Publica y Desarrollo Social                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('337015','Asistente Ejecutivo                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('337025','Secretariado Ejecutivo                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('337035','Secretariado Ejecutivo Bilingüe                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('337045','Secretariado Ejecutivo Computarizado                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('337055','Secretariado Ejecutivo y Gerencial                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('337065','Secretariado Internacional Ejecutivo                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339015','Administracion de Recursos Humanos                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339016','Administracion y Gestion Deportiva                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339025','Administracion de Servicios de Postales                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339026','Administracion y Negocios del Deporte                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339035','Administrativo                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339036','Cooperativismo                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339045','Agencia de Desarrollo Integral                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339046','Gestion de Negocios                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339055','Comercio                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339056','Gestion de Recursos Humanos                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339065','Moneda Extranjera                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339066','Gestion y Alta Direccion                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339075','Planificacion Empresarial                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339076','Relaciones Industriales                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339085','Planificacion y Gestion de Desarrollo                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339095','Supervision de Operaciones                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('339996','Otras Carreras de Administracion                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341015','Analisis Economico                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341016','Ciencias Economicas                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341025','Economia Empresarial                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341026','Economia                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341035','Elaboracion y Evaluacion de Proyecto                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341036','Economia Agraria                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341046','Economia Gerencial                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341056','Economia Internacional                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341066','Economia Publica                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341076','Economia y Finanzas                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341086','Economia y Gestion Ambiental                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341096','Economia y Microfinanzas                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341106','Economia y Negocios Internacionales                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341116','Ingenieria Economica                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('341126','Ingenieria Economica y de Negocios                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342015','Banca y Finanzas                                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342016','Auditoria Empresarial y del Sector Publico                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342025','Contabilidad                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342026','Banca y Seguros                                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342035','Contabilidad Computarizada                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342036','Ciencias Contables                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342045','Contabilidad y Finanzas                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342046','Ciencias Contables y Financieras                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342055','Credito Sectorial                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342056','Contabilidad                                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342065','Creditos                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342066','Contabilidad Administrativa y Auditoria                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342075','Finanzas                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342076','Contabilidad Auditoria y Finanzas                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342085','Operaciones Bancarias y Financieras                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342086','Contabilidad y Administracion                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342096','Contabilidad y Auditoria                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342106','Contabilidad y Finanzas                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342116','Contabilidad y Tributacion                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342126','Finanzas                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('342136','Gestion Tributaria                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('351016','Derecho                                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('351026','Derecho Corporativo                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('351036','Derecho Empresarial                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('351046','Derecho del Mar y Servicios Aduaneros                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('351056','Derecho y Ciencias Politicas                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('352015','Analisis Politico                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('352016','Ciencia Politica                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('352026','Ciencia Politica y Gobierno                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411016','Biologia                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411026','Biologia en Acuicultura                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411036','Biologia Marina y EcoNegocios                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411046','Biologia y Microbiologia                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411056','Biotecnologia                                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411066','Botanica                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411076','Ciencias Biologicas                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411086','Genetica y Biotecnologia                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411096','Ingenieria Biotecnologica                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411106','Microbiologia                                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('411116','Microbiologia y Parasitologia                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('412015','Zootecnia                                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('412016','Ingenieria Zootecnia                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('412026','Zootecnia                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('413015','Hidrografia y Navegacion                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('414015','Meteorologia                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('421016','Ciencias Fisico Matematica                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('421026','Fisica                                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('421036','Fisica Aplicada                                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('421046','Ingenieria Fisica                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('422015','Analisis Quimico                                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('422016','Ingenieria de Procesos Quimicos y Metalurgicos                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('422025','Quimica Industrial                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('422026','Ingenieria Quimica                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('422035','Tecnologia de Analisis Quimico                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('422036','Quimica                                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('423016','Geologia                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('423026','Geologia Geotecnia                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('423036','Ingenieria de Geologia - Geotecnia                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('423046','Ingenieria Geofisica                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('423056','Ingenieria Geologica                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('431016','Matematica                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('431026','Matematica Aplicada                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('431036','Matematica e Informatica                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('432016','Estadistica                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('432026','Estadistica e Informatica                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('432036','Ingenieria Estadistica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('432046','Ingenieria Estadistica e Informatica                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('433016','Investigacion Operativa                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441015','Administracion de Centro de Computo                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441016','Ciencias de la Computacion                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441025','Administracion Informatica de Empresas                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441026','Ciencias de la Informacion                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441035','Administracion y Sistemas                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441036','Computacion Cientifica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441045','Analisis de Sistemas                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441046','Computacion e Informatica                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441055','Analisis de Sistemas y Modelacion de Base de Datos                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441056','Informatica                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441065','Analista                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441075','Analista Programador                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441085','Computacion                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441095','Computacion e Informatica                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441105','Computacion y Administracion de Sistemas                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441115','Computacion y Sistemas                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441125','Informatica                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441135','Microcomputacion e Informatica                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441145','Procesamiento de Datos                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441155','Programacion                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441165','Redes y Comunicacion de Datos                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441175','Redes y Comunicaciones                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441185','Redes y Seguridad Informatica                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441195','Reparacion de Computadoras                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441205','Reparacion de Computadoras y Redes                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441215','Seguridad Informatica                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441225','Sistemas de Informacion                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441235','Sistemas Informaticos para la Productividad                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441245','Software y Sistemas                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('441255','Soporte de Sistemas y Redes                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511016','Ingenieria de Seguridad y Auditoria Informatica                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511026','Ingenieria de Sistemas                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511036','Ingenieria de Sistemas de Informacion                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511046','Ingenieria de Sistemas de Informacion y Gestion                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511056','Ingenieria de Sistemas e Informatica                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511066','Ingenieria de Sistemas Empresariales                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511076','Ingenieria de Sistemas y Computacion                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511086','Ingenieria de Sistemas y Gestion de Tecnologias de la Informacion          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511096','Ingenieria de Sistemas y Seguridad Informatica                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511106','Ingenieria de Sistemas y Telematica                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511116','Ingenieria de Sistemas y Tecnologicas                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511126','Ingenieria de Software                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511136','Ingenieria de Tecnologias de la Informacion y Sistemas                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511146','Ingenieria en Tecnologias y Sistemas de Informacion                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511156','Ingenieria Informatica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('511166','Ingenieria Informatica y Estadistica                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512015','Control de Transito Aereo                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512016','Ingenieria de Redes y Comunicaciones                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512025','Sistemas de Telecomunicaciones                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512026','Ingenieria de Tecnologias de Informacion y Comunicacion                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512035','Tecnica en Ingenieria de Sonidos                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512036','Ingenieria de Tecnologias de Informacion y Sistemas                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512045','Tecnica en Ingenieria de Telecomunicaciones                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512046','Ingenieria de Telecomunicaciones                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512055','Tecnica en Ingenieria de Telematica                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512056','Ingenieria en Telecomunicaciones y Redes                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512065','Telecomunicaciones                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512066','Ingenieria en Telecomunicaciones y Telematica                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512075','Telematica                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('512076','Ingenieria en Teleinformatica                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521015','Procesos Industriales y de Sistemas                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521016','Ingenieria Ambiental y de Prevencion de Riess                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521025','Salud y Seguridad Ocupacional                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521026','Ingenieria de Higiene y Seguridad Industrial                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521035','Tecnologia de la Produccion                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521036','Ingenieria de la Produccion y Administracion                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521046','Ingenieria Industrial                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521056','Ingenieria Industrial y Comercial                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521066','Ingenieria Industrial y de Gestion Empresarial                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('521076','Ingenieria Industrial y Sistemas                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('522015','Gastronomia Industrial                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('522016','Industrias Alimentarias                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('522025','Industrias Alimentarias                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('522026','Ingenieria Alimentaria                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('522035','Industrias Alimentarias lacteas                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('522036','Ingenieria de Industrias Alimentarias                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523015','Agroindustrias                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523016','Agroindustrias                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523025','Olivicultura y Elaiotecnia                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523026','Ingenieria Agroindustrial                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523035','Viticultura y Enologia                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523036','Ingenieria Agroindustrial y Agronegocios                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523046','Ingenieria Agroindustrial y Comercio Exterior                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('523056','Ingenieria Agroindustrial y de Biocomercio                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524015','Electricidad                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524016','Ingenieria de Sistemas de Energia                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524025','Electricidad Industrial                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524026','Ingenieria Electrica                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524035','Electrotecnia Industrial                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524036','Ingenieria Electrica y de Potencia                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524045','Tecnicas de Ingenieria Electrica                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524046','Ingenieria Electrica y Electronica                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524056','Ingenieria en Energia                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524066','Ingenieria en Energia Renovable y Gestion Ambiental                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('524076','Ingenieria Energetica                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525015','Electronica                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525016','Ingenieria Electronica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525025','Electronica Aeronautica                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525026','Ingenieria Electronica - Biomedica                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525035','Electronica de Microcomputadoras                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525036','Ingenieria Electronica - Mecatronica                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525045','Electronica de Sistemas Industriales                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525046','Ingenieria Electronica - Telecomunicaciones                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525055','Electronica Digital                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525056','Ingenieria Electronica y Automatizacion                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525065','Electronica Industrial                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525066','Ingenieria Electronica y Telecomunicaciones                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525075','Electronica y Automatizacion Industrial                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525085','Electronica de Sistemas Computarizados                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525095','Sistemas Automaticos Programables                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('525105','Tecnicas de Ingenieria Electronica                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526015','Aeronautica                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526016','Ingenieria de Materiales                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526025','Autotronica                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526026','Ingenieria Electromecanica                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526035','Avionica                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526036','Ingenieria Mecanica                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526045','Mantenimiento de Aeronaves                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526046','Ingenieria Mecanica de Fluidos                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526055','Mantenimiento de Estructuras                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526056','Ingenieria Mecanica Electrica                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526065','Mantenimiento de Maquinaria                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526066','Ingenieria Mecanica Electrica y Mecatronica                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526075','Mantenimiento de Maquinaria de Planta                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526076','Ingenieria Mecatronica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526085','Mantenimiento de Maquinaria Pesada                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526095','Mantenimiento de Motores, Helices y Unidad de Potencia Auxiliar            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526105','Mantenimiento de Vehiculos Motorizados y Equipos Contra   Incendio         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526115','Mantenimiento y Operacion de Armamento y Equipos Auxiliares                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526125','Maquinas Navales                                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526135','Mecanica Aeronautica                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526145','Mecanica Aeronaval                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526155','Mecanica Agricola                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526165','Mecanica Automotriz                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526175','Mecanica de Mantenimiento                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526185','Mecanica de Produccion                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526195','Mecanica Hidraulica                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526205','Motores                                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526215','Operacion de Maquinas, Herramientas y Control Numerico                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526225','Tecnica en Ingenieria Mecanica de Mantenimiento                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526235','Tecnica en Ingenieria Mecanica de Produccion                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('526245','Tecnologia Mecanica Electrica                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527015','Concentracion de Minerales                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527016','Ingenieria de Minas                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527025','Explotacion Minera                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527026','Ingenieria de Minas y Maquinaria Pesada                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527035','Geologia de Minas                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527036','Ingenieria de Petroleo                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527045','Laboratorio Quimico y Metalurgico                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527046','Ingenieria de Petroleo y Gas Natural                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527055','Metalurgia                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527056','Ingenieria Metalurgica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527065','Modeleria y Fundicion                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527066','Ingenieria Metalurgica y de Materiales                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527075','Procesos Quimicos y Metalurgicos                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('527076','Ingenieria Petroquimica                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528015','Diseño de Modas                                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528016','Ingenieria Textil                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528025','Diseño de Modas y Modisteria Industrial                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528026','Ingenieria Textil y Confecciones                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528035','Diseño Textil                                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528045','Diseño y Produccion de Textiles                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528055','Gestion de Modas y Confecciones                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528065','Gestion de la Produccion en la Industria de las Confecciones               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528075','Gestion Textil                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528085','Industria del Cuero                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528095','Industria del Vestido                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('528105','Produccion Textil                                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531015','Aerofotografia                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531016','Ingenieria Civil                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531025','Construccion Civil                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531026','Ingenieria Civil y Ambiental                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531035','Dibujo en Construccion Civil                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531036','Ingenieria Civil y Desarrollo Inmobiliario                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531045','Edificaciones                                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531046','Ingenieria Civil y Diseño Arquitectonico                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531055','Geomatica                                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531056','Ingenieria Topografica y Agrimensura                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531065','Gestion de la Produccion en la Industria de la Construccion                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531075','Laboratorio de Suelos, Concreto y Asfalto                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531085','Suelos, Concreto y Asfalto                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531095','Topografia                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('531105','Topografia Superficial y Minera                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('532016','Ingenieria Sanitaria                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('532026','Ingenieria Sanitaria y Ambiental                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533015','Arquitectura de Interiores                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533016','Arqueoarquitectura y Gestion Turistica                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533026','Arquitectura                                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533036','Arquitectura de Interiores                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533046','Arquitectura del Paisaje                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533056','Arquitectura y Diseño de Interiores                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533066','Arquitectura y Gestion de Proyectos                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533076','Arquitectura y Gestion de Territorios                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533086','Arquitectura y Territorio                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533096','Arquitectura y Urbanismo                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533106','Arquitectura y Urbanismo Ambiental                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533116','Arquitectura, Urbanismo y Artes                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533126','Arquitectura, Urbanismo y Territorio                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('533136','Urbanismo                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('534015','Conservacion de Bienes Arqueologicos                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('534025','Conservacion y Restauracion                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('534035','Restauracion de Monumentos Historicos y Bienes inmuebles                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('591015','Conduccion de Embarcaciones de Pesca                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('591016','Ingenieria de la Produccion e Industrializacion de Recursos Hidrobiologicos','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('591025','Produccion en Pesqueria                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('591026','Ingenieria Pesquera                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('591035','Tecnologia Pesquera                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('591036','Pesqueria                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592016','Ciencias Aeronauticas                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592026','Ciencias Navales                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592036','Ingenieria Aeronautica                                                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592046','Ingenieria de Navegacion y Marina Mercante                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592056','Ingenieria del Transporte Maritimo y Gestion Logistica Portuaria           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592066','Ingenieria Hidraulica                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592076','Ingenieria Maritima                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('592086','Ingenieria Naval                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('593016','Geografia                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('593026','Geografia y Medio Ambiente                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('593036','Ingenieria Geografica                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('593046','Ingenieria Geografica y Ecologica                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594015','Manejo de Cuencas y Gestion Ambiental                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594016','Ciencia Tecnologia y Ambiente                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594025','Medio Ambiente                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594026','Desarrollo Ambiental                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594035','Medio Ambiente y Recursos Naturales                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594036','Ecologia                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594046','Gestion Ambiental Empresarial                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594056','Ingenieria Ambiental                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594066','Ingenieria Ambiental y Recursos Naturales                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594076','Ingenieria de Recursos Naturales y Energias Renovables                     ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594086','Ingenieria de Medio Ambiente                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594096','Ingenieria en Ecologia de Bosques Tropicales                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594106','Ingenieria en Ecoturismo                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594116','Ingenieria en Gestion Ambiental                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('594126','Meteorologia                                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('599016','Ingenieria Automotriz                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('599026','Ingenieria Biomedica                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('599036','Ingenieria de Diseño Grafico                                               ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('599046','Ingenieria de Transportes                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611015','Administracion de Negocios Agropecuarios                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611016','Agronomia                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611025','Administracion Rural                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611026','Agronomia Tropical                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611035','Agropecuaria                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611036','Ciencias Agrarias                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611045','Fruticultura                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611046','Ciencias Pecuarias                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611055','Fruticultura y Olivicultura                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611056','Conservacion de Suelos y Agua                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611065','Gestion de Recursos Hidricos                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611066','Ingenieria Agraria                                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611075','Horticultura                                                               ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611076','Ingenieria Agricola                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611085','Jardineria y Paisajismo                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611086','Ingenieria Agricola y Forestal                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611095','Produccion Agraria                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611096','Ingenieria Agroecologica y Desarrollo Rural                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611105','Produccion Agricola                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611106','Ingenieria Agronoma                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611115','Produccion Agropecuaria                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611116','Ingenieria Agronomica                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611125','Produccion Pecuaria                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611126','Ingenieria Agronomica Tropical                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611135','Produccion y Gestion Pecuaria                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611136','Ingenieria Agropecuaria                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611145','Rie Drenaje                                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611146','Ingenieria de Negocios Agronomicos y Forestales                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611155','Tecnologia Agricola                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('611156','Ingenieria en Ciencias Agrarias                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612015','Administracion de Recursos Forestales                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612016','Ciencias Forestales                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612025','Forestal                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612026','Ciencias Forestales y del Ambiente                                         ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612035','Forestal (para zona de selva)                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612036','Ingenieria Agroforestal                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612046','Ingenieria Agroforestal Acuicola                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612056','Ingenieria Forestal                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('612066','Ingenieria Forestal y del Medio Ambiente                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('613015','Acuicultura                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('613016','Acuicultura                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('613026','Ingenieria en Acuicultura                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('621016','Medicina Veterinaria                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('621026','Veterinaria y Zootecnia                                                    ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('621036','Medicina Veterinaria y Zootecnia                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('711015','Anestesiologia                                                             ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('711016','Medicina                                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('711025','Paramedico                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('711026','Medicina Humana                                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712015','Nutricion y Dietetica                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712016','Bromatologia y Nutricion                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712025','Nutricion y Tecnologia de los Alimentos                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712026','Ciencias de la Nutricion                                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712036','Ciencias de los Alimentos                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712046','Nutricion                                                                  ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712056','Nutricion Humana                                                           ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712066','Nutricion, Salud y Tecnicas Alimentarias                                   ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('712076','Nutricion y Dietetica                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('713015','Protesis Dental                                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('713016','Estomatologia                                                              ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('713026','Odontologia                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('714015','Auxiliar de Enfermeria                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('714016','Enfermeria                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('714025','Cuidados Auxiliares de Enfermeria                                          ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('714035','Enfermeria Tecnica                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('714045','Inyectables y Primeros Auxilios                                            ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715015','Fisioterapia y Rehabilitacion                                              ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715016','Laboratorio Clinico                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715025','Laboratorio Clinico                                                        ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715026','Laboratorio y Anatomia Patologica                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715035','Mantenimiento de Establecimientos de Salud                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715036','Optometria                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715045','Óptica                                                                     ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715046','Radiologia                                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715055','Optometria                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715056','Tecnologia Medica                                                          ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715065','Ortopedia                                                                  ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715066','Terapia de Lenguaje                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715075','Radiologia                                                                 ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715076','Terapia Fisica                                                             ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715086','Terapia Fisica y Rehabilitacion                                            ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('715096','Terapia Ocupacional                                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('716015','Farmacia                                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('716016','Ciencias Farmaceuticas y Bioquimica                                        ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('716026','Farmacia y Bioquimica                                                      ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('716036','Toxicologia                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('717015','Obstetricia                                                                ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('717016','Obstetricia                                                                ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('717026','Obstetricia y Puericultura                                                 ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('719016','Ciencias del Deporte                                                       ','1'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811015','Conduccion en Turismo                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811025','Ecologia Turistica                                                         ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811035','Guia Oficial de Caminata                                                   ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811045','Guia Oficial de Montaña                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811055','Guia Oficial de Turismo                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811065','Informacion Turistica                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811075','Operaciones de Viajes                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811085','Operaciones Hoteleras                                                      ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811095','Promocion de Turismo                                                       ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811105','Turismo                                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('811115','Viajes y Turismo                                                           ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('812015','Cosmetica Dermatologica                                                    ','2'); </SQLSTATEMENT>
+
+<SQLSTATEMENT> INSERT INTO [CarreraSuperior] ([CodCarrera],[NomCarrera],[Nivel]) VALUES ('999999','NO ESPECIFICADO                                                            ','1'); </SQLSTATEMENT>
+    
+    
+</SQL> 

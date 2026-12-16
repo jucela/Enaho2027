@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--  
+Los atributos que se pueden usar son los miembros de:
+
+public final class R {
+	...
+	public static final class attr {
+		//atributos
+	}
+	...
+}
+-->
+
+<resources>
+        
+ 	<declare-styleable name="AbstractView">
+ 	    
+        <attr name="etiqueta" format="string"/> <!-- label -->
+        <attr name="indicacion" format="string"/> <!-- hint -->        
+        <attr name="texto" format="string"/>
+        
+        <attr name="subetiqueta1" format="string"/>
+        <attr name="subetiqueta2" format="string"/>
+        
+    </declare-styleable>
+    
+ 	<declare-styleable name="TableLayoutCustom">
+        <attr name="pesos" format="string"/>
+    </declare-styleable>
+        
+</resources>

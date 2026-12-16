@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="I1">1. ¿Hizo entrega de algún bien de promoción Institucional (incentivo)?</string>
+    <string name="I1A">N° de Bienes</string>
+	<string name="I2">2. El tipo de bien entregado fue:</string>
+	<string name="I3">3. El motivo por el cual hizo entrega del bien fue:</string>
+	
+</resources>

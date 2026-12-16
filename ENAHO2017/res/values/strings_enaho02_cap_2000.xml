@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campoena02_caratula_titulo">Personas que se declararon como productores Agropecuarios</string>
+    <string name="campoena02_cap_2000">2000. ACTIVIDAD AGROPECUARIA (POR TRABAJO INDEPENDIENTE)</string>
+    <string name="campoena02_cap_2000p1n">Persona Nº</string>
+    <string name="campoena02_cap_2000p1i">N\u00FAmero de la persona informante</string>
+    <string name="campoena02_cap_2000p1">1. \u00BF Qu\u00E9 tipo de actividad realiz\u00F3 en su explotaci\u00F3n agropecuaria en los \u00FAltimos 12 meses ? \n (Si es mixta seleccione m\u00E1s de un c\u00F3digo)</string>
+    <string name="campoena02_cap_2000p1_1">Agr\u00EDcola?</string>
+    <string name="campoena02_cap_2000p1_2">Pecuaria?</string>
+    <string name="campoena02_cap_2000p1_3">Forestal?</string>
+    <string name="campoena02_cap_2000p2">2. \u00BF Su actividad agropecuaria la realiza en forma:</string>
+    <string name="campoena02_cap_2000p2_1">1. Permanente?</string>
+    <string name="campoena02_cap_2000p2_2">2. Eventual?</string>
+    <string name="campoena02_cap_2000p2b">2B. \u00BF Cu\u00e1l es el \u00e1rea total de la explotaci\u00f3n agropecuaria (incluye barbecho, descanso, montes y bosques, etc.)?</string>
+    <string name="campoena02_cap_2000p2b_1">Propia que trabaja actualmente.\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020</string>
+    <string name="campoena02_cap_2000p2b_2">Propia que alquila, presta, cede a otros.</string>
+    <string name="campoena02_cap_2000p2b_3">Que alquila, recibe o trabaja de otros.\u0020\u0020\u0020\u0020</string>
+    <string name="campoena02_cap_2000p2c">2C. \u00BF Cu\u00e1ntas parcelas trabaja o tiene en su poder actualmente?</string>
+    <string name="campoena02_cap_2000p5_msj">Las preguntas 5A hasta 5F se formular\u00e1n, si marc\u00F3 c\u00F3digo 1 y/o 3 en pregunta 2B.</string>
+    <string name="campoena02_cap_2000p5">5.</string>
+    
+    <string name="campoena02a_cap_2000p5_1">\u0020Valor de P2B.1(Propia):\u0020\u0020\u0020\u0020\u0020\u0020\u0020</string>
+    <string name="campoena02a_cap_2000p5_2">\u0020Valor de P2B.3(No Propia):\u0020</string>
+    
+    <string name="campoena02a_cap_2000p5_3">\u0020Suma de 5B (Propia):\u0020\u0020\u0020\u0020\u0020\u0020\u0020</string>
+    <string name="campoena02a_cap_2000p5_4">\u0020Suma de 5B (No Propia):\u0020</string>
+    
+    <string name="campoena02a_cap_2000p5b">5B. Extensión de la parcela (Hectáreas)</string>
+    <string name="campoena02a_cap_2000p5c">5C. En los últimos 12 meses, \u00BF Esta parcela se usó para: (Acepte una ó más alternativas)</string>
+    <string name="campoena02a_cap_2000p5c_1">Cultivos de campaña (transitorios)?</string>
+    <string name="campoena02a_cap_2000p5c_2">Cultivos permanentes?</string>
+    <string name="campoena02a_cap_2000p5c_3">Pastos naturales?</string>
+    <string name="campoena02a_cap_2000p5c_4">Montes y bosques?</string>
+    <string name="campoena02a_cap_2000p5c_5">Barbecho?</string>
+    <string name="campoena02a_cap_2000p5c_6">Descanso?</string>
+    <string name="campoena02a_cap_2000p5c_7">Otro?</string>
+    <string name="campoena02a_cap_2000p5d">5D. \u00BFEl régimen de tenencia es:</string>
+    <string name="campoena02a_cap_2000p5d0">5D. Régimen de tenencia:</string>
+    <string name="campoena02a_cap_2000p5e">5E. \u00BFEsta parcela cuenta con:</string>
+    <string name="campoena02a_cap_2000p5f">5F. \u00BFEl tipo de riego es: (Acepte una ó más alternativas)</string>
+    <string name="campoena02a_cap_2000p5f_1">Tecnificado?</string>
+    <string name="campoena02a_cap_2000p5f_2">Por gravedad?</string>
+    <string name="campoena02a_cap_2000p5f_3">Secano?</string>
+    <string name="campoena02a_cap_2000p5f_4">Pozo/Agua subterránea?</string>
+    
+    <string name="campoena02_cap_control">Hoja de Control</string>
+    
+</resources>

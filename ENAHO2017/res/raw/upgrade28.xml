@@ -1,0 +1,27 @@
+<SQL>
+    
+  <SQLSTATEMENT>
+	update Diccionario_Item
+    set reglas='NA'
+    where id in (361,369,370,371,372,376,377)       
+  </SQLSTATEMENT>
+  
+  <SQLSTATEMENT>
+	update Diccionario_Item
+    set orden=3
+    where id in (124)       
+  </SQLSTATEMENT>
+  
+  <SQLSTATEMENT>
+	update Diccionario_Item
+    set orden=4
+    where id in (122)       
+  </SQLSTATEMENT>  
+    
+  <SQLSTATEMENT>
+	update Diccionario_Item
+    set orden=5
+    where id in (123)       
+  </SQLSTATEMENT>
+
+</SQL>

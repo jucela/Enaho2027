@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  
+    
+    <string name="app_name">AndroidUtil</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+    
+    
+    <string name="etiqueta">Etiqueta</string>    
+    <string name="indicacion">Indicación</string>
+        
+    <string name="valor">Valor</string>    
+    
+    <string name="capturar_gps">Capturar coordenadas GPS</string>
+    <string name="latitud">Latitud</string>
+    <string name="longitud">Longitud</string>
+    
+    <string name="guion">-</string>
+    
+    <string name="buscar">Buscar</string>
+    
+    <string name="aceptar">Aceptar</string>
+    <string name="cancelar">Cancelar</string>
+    
+    <string name="entrar">Entrar</string>
+    
+    <string name="codigo">Código</string>
+    <string name="descripcion">Descripción</string>
+        
+</resources>

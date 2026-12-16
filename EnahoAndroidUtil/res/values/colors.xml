@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blanco">#ffffff</color>
+    <color name="negro">#000000</color>    
+    <color name="gris">#DBDAD5</color>
+    <color name="cajaweb">#FFFFB0</color>
+    <color name="verdeagua">#33FF00</color>
+    <color name="verde">#138900</color>
+    <color name="plomo">#DBDAD5</color>
+    
+    <color name="dark_red">#3b0000</color>
+	<color name="light_red">#9d0000</color>
+	<color name="super_light_red">#ff3b3b</color>
+	
+	<color name="celeste_claro">#D5EAFF</color>
+	<color name="celeste">#3C9DFF</color>
+    <color name="celeste_oscuro1">#0066CC</color>
+    <color name="celeste_oscuro2">#003366</color>
+    
+<!--     http://coolors.co/f3b3a6-b98b82-3b0000-e4959e-37515f -->
+    <color name="azul_oscuro">#37515F</color>
+    <color name="rojo_ladrillo">#F3B3A6</color>
+    <color name="rojo_ladrillo_oscuro">#B98B82</color>
+    <color name="rosado">#E4959E</color>
+    
+    <color name="WhiteSmoke">#F5F5F5</color>
+
+<!--     <color name="red">#ff0000</color> -->
+<!--     <color name="green">#00ff00</color> -->
+<!--     <color name="blue">#0000ff</color> -->
+<!--     <color name="orange">#FF6600</color>     -->
+<!--     <color name="micolor">#3366CC</color> -->
+<!--     <color name="mitextcolor">#FFFFFF</color> -->
+<!--     <color name="verde">#A5DF89</color> -->
+    
+    
+	
+<!--     <color name="marron">#5c3f1f</color> -->
+<!--     <color name="marronclaro">#d0a477</color> -->
+
+
+    
+
+    
+<!-- 	<color name="verde_oscuro">#20503b</color> -->
+<!--     <color name="verde_claro">#44ab7d</color> -->
+<!--     <color name="lila_claro">#6B47B2</color> -->
+<!--     <color name="lila_oscuro">#3D2E4C</color> -->
+<!--     <color name="lila_celda">#EBD6FF</color> -->
+<!--     <color name="azulmarino_claro">#66C2E0</color> -->
+<!--     <color name="azulmarino_oscuro">#003D52</color> -->
+<!--     <color name="tono_gris2">#484848</color> -->
+<!--     <color name="login_color">#3d9970</color> -->
+<!--     <color name="login_color_body">#eaeaec</color> -->
+<!--     <color name="seal_brown">#321414</color> -->
+	
+	
+<!-- 	<color name="dark_orange">#AB5308</color> -->
+<!-- 	<color name="light_orange">#F69037</color> -->
+<!-- 	<color name="super_light_orange">#FFE5CC</color>     -->
+    
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="drawer_array">
+        <item>Información</item>
+        <item>Marco</item> 
+        <item>Cobertura</item>
+        <item>Exportar</item>
+        <item>Importar</item>
+        <item>Cargar muestra</item>
+        <item>Reemplazo</item>
+        <item>Importar carga compartida</item>               
+		<item>Verificar literales</item>
+		<item>Copia BD</item>
+<!-- 		<item>Buzón</item> -->
+<!--         <item>Evaluaciones</item> -->
+    </string-array>
+</resources>

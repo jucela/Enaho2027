@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="pfc_titulo">ENCUESTA DE PERCEPCIÓN DEL PERSONAL DE CAMPO SOBRE LA ENTREVISTA APLICADA POR TELÉFONO</string>
+    
+    <string name="pfc_seccion1">I. PERCEPCIÓN SOBRE LA APERTURA DE LA VIVIENDA</string>        
+    <string name="pfc_P1">1. ¿CUÁL FUE EL GRADO DE DIFICULTAD QUE TUVO PARA REALIZAR LA APERTURA DE LA VIVIENDA (PRIMER CONTACTO)?</string>
+	<string name="pfc_P1A">1A. Dificultades Presentadas\n(marque una o más alternativas)</string>
+	
+	<string name="pfc_mensaje1">Encuestador/a: 	Realice la evaluación en base al informante que PROPORCIONÓ EL MAYOR NÚMERO DE CAPÍTULOS.</string>
+	<string name="pfc_inf">Informante Nº</string>
+	
+	<string name="pfc_seccion2">II. PERCEPCIÓN SOBRE LA APLICACIÓN DEL CUESTIONARIO</string>
+	<string name="pfc_P2">2. SELECCIONE LOS CAPÍTULOS APLICADOS AL INFORMANTE\n(marque una o más alternativas)</string>	
+	<string name="pfc_P3">3. SEGÚN SU PERCEPCIÓN, REGISTRE LAS PREGUNTAS QUE GENERARON MAYOR INCOMODIDAD O MALESTAR AL ENTREVISTADO</string>
+	<string name="pfc_P3A">3A. Registre el/los N°´s de pregunta/s</string>
+	<string name="pfc_P3B">3B. DIFICULTAD PRESENTADA\n(marque una o más alternativas)</string>
+	<string name="pfc_P4">4. AL APLICAR LAS PREGUNTAS DE PROGRAMAS SOCIALES ALIMENTARIOS Y NO ALIMENTARIOS ¿HUBO ALGUNA DIFICULTAD DEL INFORMANTE PARA RESPONDER ESTAS PREGUNTAS?</string>
+	<string name="pfc_P4A">4A. CUÁL FUE LA DIFICULTAD PRESENTADA:\n(marque una o más alternativas)</string>
+	<string name="pfc_P5">5. SEGÚN SU OPINIÓN, ¿USTED PERCIBIÓ A TRAVÉS DE LA LLAMADA QUE EL ENTREVISTADO NO ESTABA ATENTO PARA RESPONDER A LAS PREGUNTAS QUE SE LE FORMULABA?</string>
+	<string name="pfc_P5A">5A. USTED PUDO PERCIBIR QUE ESTABA DESCONCENTRADO PORQUE:\n(marque una o más alternativas)</string>	
+	<string name="pfc_P6">6. ¿A PARTIR DE QUÉ CAPÍTULO, NOTÓ USTED QUE EL INFORMANTE SE SINTIÓ ANCIOSO POR TERMINAR LA ENTREVISTA?</string>
+	
+	<string name="pfc_seccion3">III. OPINIÓN DEL PERSONAL DE CAMPO SOBRE LA ENCUESTA APLICADA</string>
+	<string name="pfc_P7">7. EN SU OPINIÓN, EN LA ENTREVISTA REALIZADA AL INFORMANTE USTED SE SINTIÓ: </string>
+	
+	<string name="pfc_seccion4">IV.PERCEPCIÓN SOBRE LA INFORMACIÓN RECOLECTADA DE LA VIVIENDA</string>
+	<string name="pfc_P8">8. EN LA ENCUESTA POR TELÉFONO, ¿QUÉ DIFICULTAD HA TENIDO PARA COMPLETAR LA INFORMACIÓN DE LOS DIFERENTES CAPÍTULOS DE LA ENCUESTA?\n(marque una o más alternativas)</string>
+	
+	<string name="pfc_seccion5">V. PERCEPCIÓN SOBRE LA APLICACIÓN DE LA ENTREVISTA POR TELÉFONO</string>
+	<string name="pfc_P9">9. EN SU OPINIÓN ¿CONSIDERA USTED QUE AL REALIZAR LA ENCUESTA POR TELÉFONO EXISTEN LIMITACIONES PARA REALIZAR LA ENTREVISTA?</string>
+	<string name="pfc_P9A">9A. Por qué:\n(marque una o más alternativas)</string>
+	
+	<string name="pfc_seccion6">VI. SUGERENCIAS Y/O RECOMENDACIONES</string>
+	<string name="pfc_P10">10. REGISTRE SUS SUGERENCIAS Y/O RECOMENDACIONES:</string>
+	<string name="pfc_P10A">10A.  SUGERENCIAS/RECOMENDACIONES OPERATIVAS (Utilice una fila para cada sugerencia o recomendación)</string>
+	<string name="pfc_P10B">10B. SUGERENCIAS/RECOMENDACIONES PARA CUESTIONARIO (Utilice una fila para cada sugerencia o recomendación)</string>
+	<string name="pfc_P10N">NINGUNO</string>
+</resources>

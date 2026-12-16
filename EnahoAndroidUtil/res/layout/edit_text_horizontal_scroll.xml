@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- http://stackoverflow.com/questions/14097440/horizontal-scroll-on-textview-on-android -->
+<HorizontalScrollView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="wrap_content"
+	android:layout_height="match_parent">
+
+    	<EditText                        	    
+         	android:layout_width="wrap_content"
+         	android:layout_height="wrap_content"								
+			android:scrollHorizontally="true"
+         	android:inputType="text"
+         	android:tag="edit_text"
+          />
+</HorizontalScrollView>

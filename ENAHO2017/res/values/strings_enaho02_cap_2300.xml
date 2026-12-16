@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="campoena02_cap_2300">2300. PRODUCCIÓN FORESTAL</string>
+    <string name="campoena02_cap_2300_subtit">INDIQUE EL NOMBRE DE LOS ÁRBOLES QUE COSECHÓ EN LOS ÚLTIMOS 12 MESES</string>
+    <string name="campoena02_cap_2300p1">1.\u00BFCUÁL ES EL VALOR TOTAL DE LA PRODUCCIÓN COSECHADA?</string>
+    <string name="campoena02_cap_2300p2">2.DE DICHA PRODUCCIÓN \u00BFCUÁNTO SE DESTINÓ A:</string>
+    
+    <string name="campoena02_cap_2300_orden">N°</string>
+    <string name="campoena02_cap_2300_arbol">Producto Forestal</string>
+    <string name="campoena02_cap_2300_venta">Destino Venta</string>
+    <string name="campoena02_cap_2300_consumo">Consumo del hogar</string>
+    <string name="campoena02_cap_2300_total">TOTAL S/.</string>
+    <string name="campoena02_cap_2300b_codigo">Codigo</string>
+    <string name="campoena02_cap_2300b_descripcion">Descripción</string>
+    <string name="campoena02_cap_2300b_nombre_arbol">Nombre Arbol</string>
+    <string name="campoena02_cap_2300_agregar">Agregar</string>
+    <string name="campoena02_cap_2300_eliminar">Eliminar</string>    
+    
+    <string name="campoena02_cap_23002_destino">DESTINO</string>
+    <string name="campoena02_cap_23002_valor">VALOR S/. (Enteros)</string>
+    <string name="campoena02_cap_23002a_venta">Venta?</string>
+    <string name="campoena02_cap_23002b_consumo">Consumo del hogar?</string>
+    <string name="campoena02_cap_23002c_total">TOTAL</string>
+</resources>

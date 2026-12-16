@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campoena02_cap_2100">2100. PRODUCCIÓN AGRÍCOLA</string>
+    <string name="campoena02_cap_2100_subtit">INDIQUE EL NOMBRE DE LOS CULTIVOS QUE COSECHÓ EN LOS ÚLTIMOS 12 MESES</string>
+    <string name="campoena02_cap_rep_subtit">Reporte de Control en ENAHO.02 y recuperación de información en P601</string>
+    <string name="campoena02_cap_2100p0">Agregar producto Agrícola.</string>
+    
+    
+    <string name="campoena02_cap_2100p01">Nombre del producto:</string>
+    <string name="campoena02_cap_2100p0a">Cultivo</string>
+    <string name="campoena02_cap_2100p1">1.\u00BFCuál fue la producción total?</string>
+    <string name="campoena02_cap_2100p1a">Cantidad</string>
+    <string name="campoena02_cap_2100p1b">Unidad de Medida</string>
+    <string name="campoena02_cap_2100p1c">Equivalencia en KG</string>
+    <string name="campoena02_cap_2100p1_especifique">(Espec. Unid. Med.)</string>    
+    <string name="campoena02_cap_2100p2">2.De dicha producción \u00BFCuánto se destinó a:</string>
+    <string name="campoena02_cap_2100p2_otros">Detallar Otros:</string>
+    <string name="campoena02_cap_2100p2_otros_1">Alimento para animales?</string>
+    <string name="campoena02_cap_2100p2_otros_2">Pago en especie a peones?</string>
+    <string name="campoena02_cap_2100p2_otros_3">Pago en especie arrendamiento de tierras?</string>
+    <string name="campoena02_cap_2100p2_otros_4">Regalo para otro hogar?</string>
+    <string name="campoena02_cap_2100p2_otros_5">Otro?</string>
+    <string name="campoena02_cap_2100p2a0">Destino</string>
+    <string name="campoena02_cap_2100p2b0">Cantidad</string>
+    <string name="campoena02_cap_2100p2c0">Precio Unitario</string>
+    <string name="campoena02_cap_2100p2d0">Valor S/.</string>
+    <string name="campoena02_cap_2100p2a1">Venta?</string>
+    <string name="campoena02_cap_2100p2a2">Semilla?</string>
+    <string name="campoena02_cap_2100p2a3">Consumo del hogar?</string>
+    <string name="campoena02_cap_2100p2a4">Trueque?</string>
+    <string name="campoena02_cap_2100p2a5">Subproducto?</string>
+    <string name="campoena02_cap_2100p2a6">Otros?</string>
+    <string name="campoena02_cap_2100p2a7">Total</string>
+    
+    <string name="campoena02_cap_rep_titulo">REPORTE DE AUTOCONSUMO</string>
+    <string name="campoena02_cap_rep_01">Capitulo</string>
+    <string name="campoena02_cap_rep_02">Producto</string>
+    <string name="campoena02_cap_rep_03">Cod Prod</string>
+    <string name="campoena02_cap_rep_04">Autoconsumo</string>
+    <string name="campoena02_cap_rep_05">Unidad de medida</string>
+    
+    <string name="campoena02_cap_2100p0ax">SubProducto</string>
+    
+</resources>

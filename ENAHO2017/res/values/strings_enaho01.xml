@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- telefonos -->
+	<string name="t_tel">Teléfono</string>
+    <string name="t_tel1">Teléfono celular</string>
+    <string name="t_tel2">Teléfono fijo</string>
+<!--  ********************** -->
+    <string name="h_jefe">Jefe del Hogar</string>
+    
+    <string name="ve_N">N°</string>    
+    <string name="ve_fecha">Fecha</string>    
+    <string name="fecha_entrevista">Fecha de Entrevista</string>
+    <string name="ve_hini">Hora inicial</string>    
+    <string name="ve_hfin">Hora fin</string>    
+    <string name="ve_res">Resultado</string>    
+    <string name="ve_proxVisita">Prox. Visita</string>    
+    <string name="ve_latitud">Latitud</string>    
+    <string name="ve_longitud">Longitud</string>
+        
+    <string name="vs_tarea">Tarea</string>    
+    <string name="vs_subtarea">Subtarea</string>
+    <string name="vs_usuario">DNI Sup</string> 
+    <string name="vs_enc">DNI Enc</string>
+    
+    <string name="fecha_referencia">Fecha de referencia: $</string>
+
+    <string name="acepte_alternativas">(Acepte una o más alternativas)</string>
+      				
+<!-- 	CAPITULO 100 -->
+	<string name="c100">100. CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR</string>	
+	<string name="datos_vivienda">DATOS DE LA VIVIENDA</string>	
+	<string name="P101">101. Tipo de Vivienda Particular:</string>
+	<string name="P102A">102A. En la vivienda,el material de construcción predominante en las paredes exteriores es:</string>
+	<string name="P103">103. En la vivienda,el material de construcción predominante en los pisos es:</string>
+	<string name="P103A">103A. En la vivienda,el material de construcción predominante en los techos es:</string>
+	<string name="P104">104. ¿Cuántas habitaciones en total tiene la vivienda, sin contar el baño, la cocina, los pasadizos, ni el garage?</string>
+	<string name="P104A">104A. ¿Cuántas habitaciones se usan exclusivamente para dormir?</string>	
+	<string name="n_habitaciones">Nº de habitaciones</string>
+	
+	<string name="p104b">104B. ¿La vivienda:</string>
+	<string name="p104b1">1. Cuenta con licencia de construcción?</string>
+	<string name="p104b2">2. Fue construida con asistencia técnica de un ing. civil o arquitecto?</string>
+	
+	<string name="datos_hogar">DATOS DEL HOGAR</string>
+	<string name="p105">105. La vivienda que ocupa su hogar es:</string>
+	<string name="p105b">¿Cuál es el monto mensual? S/.</string>
+	<string name="p106">106. Si Ud. alquilara esta vivienda, ¿Cuánto cree que le pagarían de alquiler mensual?</string>
+	<string name="p106a">106A. ¿Esta vivienda tiene título de propiedad?</string>
+	<string name="p106b">106B. ¿El título de la vivienda está registrado en la SUNARP?</string>
+	<string name="p107b">107B. En los últimos 12 meses, de {0} a {1} ¿Ud. o algún miembro de su hogar ha obtenido algún crédito o préstamo destinado a:</string>
+	<string name="p107b_1">Comprar casa, departamento?</string>
+	<string name="p107b_2">Comprar terreno para vivienda?</string>
+	<string name="p107b_3">Mejoramiento y/o ampliación de la vivienda?</string>
+	<string name="p107b_4">Construcción de vivienda nueva?</string>
+	<string name="p107c">107C. ¿El crédito fue otorgado por:</string>
+	<string name="p107c_1">1. Banco privado?</string>
+	<string name="p107c_2">2. Banco de la Nación?</string>
+	<string name="p107c_3">3. Caja Municipal?</string>
+	<string name="p107c_4">4. Persona Particular?</string>
+	<string name="p107c_5">5. Banco de Materiales?</string>
+	<string name="p107c_6">6. Techo Propio?</string>
+	<string name="p107c_7">7. Financiera de Ahorro y Crédito?</string>
+	<string name="p107c_8">8. Otro? (Especifique)</string>
+	<string name="p107c_9">9. Cooperativa de Ahorro y Crédito?</string>
+	<string name="p107d">107D. ¿Cuál fue el monto total del crédito recibido?</string>
+	<string name="p107e">107E. ¿Ha tenido dificultades que le han impedido cumplir con el cronograma de pagos del crédito o préstamo obtenido?</string>
+	<string name="c130">INSEGURIDAD ALIMENTARIA</string>
+	<string name="campoena01_cap_100p130i">N\u00FAmero de la persona informante</string>
+	<string name="campoena01_cap_100p130">130.	Periodo de referencia de $</string>
+	<string name="campoena01_cap_100p130_sub">Sr(a): # , Ahora me gustaría hacerle algunas preguntas relacionadas a la alimentación de los miembros de su hogar.</string>
+	<string name="campoena01_cap_100p130_1"> #, del $, ¿hubo algún momento en el que usted (o algún otro miembro del hogar) estuvo preocupado por no tener suficiente comida para comer debido a la falta de dinero u otros recursos?</string>
+	<string name="campoena01_cap_100p130_2"> Pensando aún #, del $. ¿hubo algún momento en el que usted (o algún otro miembro del hogar) no pudo comer alimentos saludables y nutritivos debido a la falta de dinero u otros recursos?</string>
+	<string name="campoena01_cap_100p130_3"> #, del $, ¿Y hubo un momento en el que usted (o algún otro miembro del hogar) comió solo unos pocos tipos de alimentos debido a la falta de dinero u otros recursos?</string>
+	<string name="campoena01_cap_100p130_4"> #, del $, ¿Hubo un momento en que usted (o algún otro miembro del hogar) no desayunó, no almorzó o no cenó porque no había suficiente dinero u otros recursos para conseguir comida?</string>
+	<string name="campoena01_cap_100p130_5"> Pensando aún #, del $, ¿hubo un momento en que usted (o algún otro miembro del hogar) comió menos (cantidad) de lo que pensaba que debería, debido a la falta de dinero u otros recursos?</string>
+	<string name="campoena01_cap_100p130_6"> #, del $, ¿Y hubo un momento en que su hogar se quedó sin alimentos debido a la falta de dinero u otros recursos?</string>
+	<string name="campoena01_cap_100p130_7"> #, del $, ¿Hubo un momento en que usted (o algún otro miembro del hogar) tuvo hambre, pero no comió porque no había suficiente dinero u otros recursos para la comida?</string>
+	<string name="campoena01_cap_100p130_8"> #, del $, ¿hubo un momento en que usted (o algún otro miembro del hogar) estuvo sin comer durante un día entero debido a la falta de dinero u otros recursos?</string>
+	
+	<string name="campoena01_cap_100p130_1t">1. En #, $, ¿Hubo un momento en el que usted o algún otro miembro del hogar estuvo preocupado por no tener suficiente comida para comer por falta de dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_2t">2. Pensando aún en #, $, ¿Hubo un momento en el que usted o algún otro miembro del hogar no pudo comer alimentos saludables y nutritivos debido a la falta de dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_3t">3. En #, $, ¿Hubo un momento en el que usted o algún otro miembro del hogar no comió alimentos variados debido a la falta de dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_4t">4. En #, $, ¿Hubo un momento en el que usted o algún otro miembro del hogar tuvo que dejar de desayunar,almorzar o cenar porque no había suficiente dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_5t">5. Pensando aún en #, $, ¿Hubo un momento en el que usted o algún otro miembro del hogar comió menor cantidad de lo normal, debido a la falta de dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_6t">6. En #, $, ¿Hubo un momento en el que su hogar se quedó sin alimentos por la falta de dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_7t">7. En #, $, ¿Hubo un momento en el que usted o algún otro miembro del hogar tuvo hambre, pero no comió porque no había suficiente dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_8t">8. En #, $, ¿Hubo un momento en el que usted o algún otro miembro del hogar estuvo sin comer durante un día entero debido a la falta de dinero u otras formas de conseguir los alimentos?</string>
+	<string name="campoena01_cap_100p130_6at">6A. ¿Cuántas veces sucedió esto en #?</string>
+    <string name="campoena01_cap_100p130_7at">7A. ¿Cuántas veces sucedió esto en #?</string>
+    <string name="campoena01_cap_100p130_8at">8A. ¿Cuántas veces sucedió esto en #?</string>
+	
+	
+	<string name="p110">110. El agua que utilizan en el hogar ¿Procede principalmente de:</string>
+	<string name="p110b">110B. ¿El agua es potable?</string>
+	<string name="p110c">110C. ¿El hogar tiene el servicio de agua todos los días de la semana?</string>
+	<string name="p110c1">110C1. ¿Cuántas horas al día?</string>
+	<string name="p110c2">110C2. ¿Cuántos días a la semana tiene este servicio?</string>
+	<string name="p110c3">110C3. ¿Cuántas horas al día?</string>
+	
+	<string name="p110f">110F. ¿Pagan por el servicio de agua?</string>
+	<string name="p110g">110G. ¿A qué empresa o entidad se paga por el servicio de agua?  \n(Acepte sólo una alternativa)</string>
+	
+	<string name="p111">111. El baño o servicio higiénico que tiene su hogar está conectado a:</string>
+	<string name="p112">112. ¿Cuál es el tipo de alumbrado que tiene su hogar?  \n(Acepte una o más alternativas)</string>
+	<string name="p112a">112A. ¿El servicio eléctrico de su hogar es:</string>
+	<string name="p113">113. En su hogar ¿La energía o combustible que utiliza para cocinar los alimentos es: \n(Acepte una o más alternativas)</string>
+	<string name="p114">114. Su hogar tiene: \n(Acepte una o más alternativas)</string>	
+	<string name="p114a">114A. Su hogar tiene:</string>
+	<string name="p114b_old">114B. Conexión a internet</string>
+	<string name="p114b">114B. Conexión a internet a través de:\n(Acepte una o más alternativas)</string>
+	<string name="p117">117. El último gasto mensual por consumo de &#8230; fue:</string>
+	<string name="p117a">¿Pagado por algún miembro de este hogar?</string>
+	<string name="p117b">¿Donado o regalado por algún miembro de otro hogar?</string>
+	<string name="p117c">¿Autoconsumo o suministro?</string>	
+	<string name="p118">118. Usted o algún miembro del hogar tiene como mascota a:</string>
+	<string name="p119">119. ¿CUÁNTOS SON:</string>
+	<string name="p119T"> Total </string>
+	<string name="p119M"> Machos </string>
+	<string name="p119H"> Hembras</string>
+	<string name="p119A1">119A1. DE ELLOS, ¿CUÁNTOS TIENEN DE 3 MESES A MÁS DE EDAD?</string>
+	<string name="p119A1N">N°</string>
+	<string name="p120">120. ¿CUÁNTOS $(S) ESTÁN:</string>
+	<string name="p120E"> Esterilizados(s)?</string>
+	<string name="p120V"> Vacunados?</string>
+	<string name="p120D"> Desparasitado(s)?</string>
+	<string name="p121">121. ¿Cuántos fueron vacunados contra la rabia en:</string>
+	<string name="p121A">Los últimos 12 meses?</string>
+	<string name="p121B">Hace más de un año?</string>
+	<string name="p121A1">121A1. UD., ¿VACUNA ANUALMENTE CONTRA LA RABIA A SU(S) $(S)?</string>
+	<string name="p122">122. ¿Dónde pasa la mayor parte del tiempo su(s) $ </string>
+	<string name="p123">123. ¿CUÁL ES EL PRINCIPAL MOTIVO POR EL QUE TIENE SU $ ?</string>
+
+<!-- 	AGUA SEGURA -->
+	<string name="p_agua_segura">Evaluación del nivel de cloro residual libre en la muestra de agua del hogar</string>
+	<string name="p_agua_segura_hint1">(Para el Jefe(a) de hogar, cónyuge o persona responsable del hogar)</string>
+	<string name="p_agua_segura_hint2">ENCUESTADOR(A):</string>
+	<string name="p_agua_segura_hint3">A continuación, solicite al jefe de hogar, cónyuge o persona responsable del hogar, permiso para tomar una muestra del agua que se consume en el hogar con la finalidad de realizar la evaluación del Nivel de Cloro Residual Libre en la Muestra de Agua del Hogar.</string>
+	<string name="p_agua_segura_hint4">Para realizar la prueba tenga cuidado de obtener AGUA REPRESENTATIVA del lugar donde el hogar acumula o se suministra el agua. Por lo tanto, procederá a:</string>
+	<string name="p_agua_segura_hint4_1">Tomar la muestra del grifo o caño en caso que el hogar cuente con servicio de red pública y consuma directamente del lugar de suministro.</string>
+	<string name="p_agua_segura_hint4_2">Tomar la muestra del DEPÓSITO Y/O RECIPIENTE DEL CUAL EL HOGAR CONSUME EL AGUA, en los hogares que no cuenten con red pública o aquellos que a pesar de tener red pública; por algún motivo acumulen el agua que va a consumir el hogar.</string>
+	<string name="p_agua_segura_hint5">Encuestador: El resultado indicado por la muesca al hacer coincidir los colores en ambas aberturas del disco, debe ser transcrito en los recuadros correspondientes. Ejemplo: 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, etc. </string>
+	<string name="p_agua_segura_hint6">Esta alternativa esta disponible hasta el tercer periodo de Febrero 2016.</string>
+	<string name="p110a">110A. Resultado obtenido en la evaluación de los niveles de Cloro Residual Libre en la muestra de agua del Hogar</string>
+	<string name="p110a1">Valor de Medición del Cloro Residual Libre (mg/Lt)</string>
+	<string name="p110a2">Lectura de la calidad del Agua</string>
+	<string name="p110a3">Código</string>
+	
+	<string name="extraccion_agua">EXTRACCIÓN DE LA MUESTRA DE AGUA</string>
+	<string name="extraccion_agua_hint">Para ser diligenciado por el personal de la encuesta</string>
+	<string name="p110d">110D. La muestra de agua fue extraída por:</string>
+	<string name="p110e">110E. La muestra de agua se extrajo del:</string>
+<!-- 	REENTREVISTA -->
+	<string name="procedimiento_agua">PROCEDIMIENTO PARA LA TOMA DE MUESTRA DE AGUA</string>
+	<string name="p110d1">110D1. EL ENCUESTADOR LE EXPLICÓ EL PROCEDIMIENTO PARA TOMAR LA MUESTRA:</string>
+
+<!-- 	MASCOTA -->	
+	<string name="Title_mascota">CRIANZA DE MASCOTAS EN EL HOGAR</string>
+	<string name="Subtitle_mascota">Ingrese para registrar su Mascota</string>
+<!-- MORTALIDAD GENERAL -->	
+	<string name="C900">Mortalidad General y Materna</string>
+	<string name="p901_hint">ENCUESTADOR(A): No considere a la(s) empleada(s) doméstica(s) ya sea(n) que hayan trabajado con cama adentro o afuera</string>
+	<string name="p901">901. Desde enero del $ hasta la fecha, ¿ Alguna persona que habitualmente vivía en este hogar, falleció?</string>
+	<string name="p902">902. ¿Cuántas personas fallecieron?</string>
+	<string name="p903">903. N° de orden de fallecimiento</string>
+	<string name="p904">904. ¿Cuál fue el nombre de cada una de las personas que habitualmente vivían en este hogar y que fallecieron?</string>
+	<string name="p904_hint">(No olvide registrar desde el primer hasta el último fallecimiento, sucedido desde el 2013)</string>
+	<string name="p905">905. ¿Fue hombre o mujer?</string>
+	<string name="p906">906. ¿A qué edad murió?</string>
+	<string name="p906_hint">(Recuerde que si tenía menos de 1 año de edad anote "0")</string>
+	<string name="p907">907. ¿En que mes y año murió?</string>
+	<string name="p908">908. ¿Murió por alguna causa relacionada con el: </string>
+	<string name="p908_hint">Sólo si es mujer de 12 a 49 años de edad</string>
+	<string name="p908a">1. Embarazo?</string>
+	<string name="p908b">2. Parto?</string>
+	<string name="p908c">3. Sobreparto?</string>
+	<string name="p908d">4. Otra causa?</string>
+	<string name="p900_hint1">ENCUESTADOR(A), Lea textualmente al informante:</string>
+	<string name="p900_hint2">"Ahora me gustaría conversar con usted acerca de todas las personas que habitualmente vivían en este hogar y que fallecieron en los últimos 5 años".</string>
+	<string name="p900_hint3">Anote el nombre desde la primera hasta la última persona que habitualmente vivía en este hogar y que falleció en los últimos 5 años.</string>
+	<string name="p900_orden">N°</string>
+	<string name="p900_904">Nombre</string>
+	<string name="p900_905">905</string>
+	<string name="p900_906">906</string>
+	<string name="p900_907m">907a</string>
+	<string name="p900_907a">907b</string>
+	<string name="p900_908">908</string>	
+	<string name="p900_nuevo">Nuevo</string>
+	
+	<string name="p900_mes">Mes</string>
+	<string name="p900_year">Año</string>
+	
+	
+<!-- 	CAPITULO 200 -->	
+	<string name="c200">200. CARACTERISTICAS DE LOS MIEMBROS DEL HOGAR</string>
+	<string name="btn_cap200b">Ir al Capítulo 200.B.</string>
+	<string name="tit_miembros">Listado de Miembros del Hogar</string>
+	<string name="m_n_orden">Nº de Orden</string>
+	<string name="m_codigo">Código</string>
+	<string name="m_apellidos">Apellidos</string>
+	<string name="m_nombres">Nombres</string>
+	<string name="m_203">203</string>
+	<string name="m_203a">203-A</string>
+	<string name="m_203b">203-B</string>
+	<string name="m_204">204</string>
+	<string name="m_205">205</string>
+	<string name="m_206">206</string>
+	<string name="m_207">207</string>
+	<string name="m_208a">208-A</string>
+	<string name="m_208b">208-B</string>
+	<string name="m_208a1">208-A1</string>
+	<string name="m_208a2">208-A2</string>
+	<string name="m_209">209</string>
+	<string name="m_210">210</string>
+	<string name="m_211a">211-A</string>
+	<string name="m_211c">211-C</string>
+	<string name="m_211d">211-D</string>
+	<string name="m_212">212</string>
+	<string name="m_213">213</string>
+	<string name="m_214">214</string>
+	<string name="m_215">215</string>
+	<string name="m_216">216</string>
+	<string name="m_217">217</string>
+	
+	<string name="p201">(201) Nº de Orden</string>
+	<string name="p202">(202) ¿Cuál es el nombre y apellidos de cada una de las personas que viven permanentemente en este hogar y las que están alojadas aquí?</string>
+	<string name="p202_nom">Nombre</string>
+	<string name="p202_ape">Apellidos</string>
+	<string name="p202a_codigo">N°</string>
+	<string name="p202a_nombre">Nombres</string>
+	<string name="p202a_apellido">Apellidos</string>
+	<string name="p202a_edad">Edad</string>
+	<string name="p202a_sexo">Sexo</string>
+	<string name="p202a_parentesco">Parantesco</string>
+	<string name="p202a_codigo_panel">P201P</string>
+	
+	
+	<string name="p202_persona_panel">Buscar Personas Panel</string>
+	<string name="p202_hint">( NO OLVIDE REGISTRAR A LOS MIEMBROS DEL HOGAR AUSENTES Y RECIEN NACIDOS )</string>
+	<string name="p200_informante">Es Informante del Módulo 200</string>
+	
+	<string name="p200_numActual">N° Actual</string>	
+	<string name="p200_numNuevo">N° Nuevo</string>	
+	
+	
+<!-- 	<string name="p_persona_nueva">¿ Es persona nueva ?</string> -->
+	<string name="p_vive_hogar">¿ Actualmente vive en el hogar ?</string>
+	<string name="p203">(203) ¿ Cuál es la relación de Parentesco con el jefe(a) del hogar ?</string>
+	<string name="p203a">( 203-A ) Nº de núcleo familiar</string>
+	<string name="p203b">( 203-B ) Relación de Parentesco con el Jefe(a) del Núcleo Familiar</string>
+	
+	<string name="p204">(204) ¿Es Miembro del Hogar?</string>
+	<string name="p205">(205) ¿Se encuentra ausente del hogar 30 días o más?</string>
+	<string name="p206">(206) ¿Está presente en el hogar 30 días o más?</string>
+	<string name="p207">(207) Sexo</string>
+	<string name="p208">(208) ¿Qué edad tiene en años cumplidos?</string>
+	<string name="p208a">(208-A) Cuándo usted nació, ¿Vivía su madre en este distrito?</string>
+	<string name="p208a1">¿Vivía en este distrito?</string>
+	<string name="p308c">1. Aquí en este distrito?</string>
+	<string name="p420">1. Aquí en este distrito?</string>
+	<string name="p208a_extranjero">¿Nació en el extranjero?</string>
+	<string name="p209">(209) ¿Cuál es su estado civil o conyugal?</string>
+	<string name="p210">(210) La semana pasada, del $, # ¿Estuvo trabajando o realizando alguna tarea en el hogar o fuera de él para obtener algún ingreso?</string>	
+	<string name="p211a">(211-A) La semana pasada, del $, ¿La tarea que realizó # en el hogar o fuera de él fue: </string>
+	<string name="p211c">(211-C) La semana pasada, del $, ¿Qué tareas realizó # ? </string>
+	<string name="p211c_hint1">(Especifique las tareas de la(s) ocupación(es) que realizó la semana pasada detallando la actividad y lugar donde la realizó)</string>
+	<string name="p211c_hint2">Tareas de la ocupación</string>
+	<string name="p211d">(211-D) La semana pasada, del $, # ¿Cuántas horas en total realizó esta(s) tarea(s): </string>
+	<string name="p211d_hint">(Considere el total de horas de todas las tareas realizadas la semana pasada)</string>
+	<string name="p212">(212) Le corresponde Cap.300 Educación</string>
+	<string name="p213">(213) Le corresponde Cap.400 Salud</string>
+	<string name="p214">(214) Le corresponde Cap.500 Empleo</string>
+	<string name="p215">(215) Nº de orden en cap.200 de la ENAHO $</string>
+	<string name="p216">(216) Persona nueva (No estaba registrada en el Cap. 200 de la ENAHO $ )</string>
+	<string name="p217">(217) ¿Por qué motivo $ ya no vive en este hogar?</string>
+	<string name="p200t">(200T) ¿Cuál es el número de celular de $?</string>
+	<string name="p200t_nota">(Nota: $)</string>
+	<string name="p200t_agregar">Agregar</string>	
+	<string name="TELEFONO">TELEFONO</string>	
+<!-- 	CAPITULO 600 -->	
+	<string name="c600">600. GASTOS DEL HOGAR</string>
+	<string name="c600_hint1">( Sólo para el(a) Jefe(a) del hogar o Cónyuge o persona responsable del hogar )</string>
+	<string name="c600_hint2">A continuación le voy a formular algunas preguntas sobre los alimentos y bebidas adquiridas en los últimos 15 días para ser consumidos dentro del hogar</string>
+	<string name="p600_fecha">Fecha de Entrevista Cap 600:</string>
+
+<!-- 	CAPITULO 601 -->	
+	<string name="p601_prodrec">RECUPERACION</string>
+	<string name="p601_periodo_referencia">1. ¿Producto fué adquirido en el periodo de referencia?</string>
+	<string name="p601_rec">(601_REC) REGISTRE LOS ALIMENTOS Y BEBIDAS CONSUMIDAS DENTRO DEL HOGAR EN LOS ÚLTIMOS 15 DÍAS, DEL $, PERO QUE NO FUERON REGISTRADOS EN LA PREGUNTA 601 POR QUE FUERON ADQUIRIDOS ANTES DEL PERIODO DE REFERENCIA</string>
+	
+	<string name="p601_cod_enaprom">Código ENAPROM</string>
+	<string name="p601">(601) En los últimos 15 días, del $ Ud., y/o algún miembro de este hogar obtuvieron, consumieron, compraron o le regalaron alguno de los siguientes productos:</string>
+	<string name="p601a">(601-A) ¿Cómo obtuvieron el (la) $ ?</string>
+	<string name="p601a1t">601-A1</string>
+	<string name="p601a2t">601-A2</string>
+	<string name="p601a3t">601-A3</string>
+	<string name="p601a4t">601-A4</string>
+	<string name="p601a5t">601-A5</string>
+	<string name="p601a6t">601-A6</string>
+	<string name="p601a7t">601-A7</string>
+	<string name="p601b">(601-B) ¿Con qué frecuencia compró el (la) $ ?</string>
+	<string name="p601b1">¿Cuál fue la cantidad comprada?</string>
+	<string name="unidad_medida">Unidad de medida</string>
+	<string name="p601b2">¿Y dónde lo compró en ese período?</string>
+	<string name="p601b3">(601 B3)</string>
+	<string name="p601b4">(601 B4)</string>
+	<string name="p601c">(601-C) ¿Cuánto fue el monto total de la compra?</string>
+	<string name="monto_soles">Monto S/.</string>
+	<string name="acepte_decimal">(Acepte una cifra decimal)</string>
+	<string name="p601d">(601-D) ¿Con qué frecuencia obtuvo el (la) $ ?</string>
+	<string name="p601d1">¿Cuál fue la cantidad consumida en ese período?</string>
+	<string name="p601d1t">(601 D1)</string>
+	<string name="p601d2t">(601 D2)</string>
+	<string name="p601d3t">(601 D3)</string>
+	<string name="precio">Precio Kg.</string>
+	
+	
+	<string name="rp601a">Producto</string>
+	<string name="rp601b">Frecuencia</string>
+	<string name="rp601b1">Cantidad</string>
+	<string name="rp601b2">Unid. Medida</string>
+	<string name="rp601b3">Lugar Compra</string>
+	<string name="rp601c">Monto Total</string>
+<!-- ITEMS: Ver "C:\Enaho2015\PBasico\Tab\PRODU034.DAT" -->
+
+<!-- 	CAPITULO 601 - RECUPERACION -->	
+	<string name="p601rec_tit">RECUPERACIÓN DE  LA PREGUNTA 601 - GASTOS EN ALIMENTOS Y BEBIDAS</string>
+	<string name="p601rec_a">a) Viviendas a recuperar por cambio de frecuencia de adquisición de los alimentos</string>
+	<string name="p601_R1">601_R1) Señor/señora, este año comparado con el año anterior, ¿Su hogar, cambió la frecuencia de compra de los alimentos consumidos dentro del hogar?</string>
+	<string name="p601_R1A">601_R1A) Actualmente, Ud. Mantiene este cambio de frecuencia (mensual, bimestral, etc.)</string>
+	<string name="p601_R2">601_R2) Mencione los alimentos que usted cambió la frecuencia de compra de: diario, interdiario, semanal o quincenal a frecuencia de adquisición mensual, bimestral, etc.</string>
+	<string name="p601rec_b">b) Viviendas a recuperar por insuficiencia de información en consumo de alimentos en la P601.</string>
+	<string name="p601rec_b_agregar">Agregar Alimento</string>
+	    	
+<!-- 	CAPITULO 602 -->	
+	<string name="p602_tit">602. Alimentos para consumir dentro del hogar obtenidos de instituciones benéficas</string>
+	<string name="p602">(602) En los últimos 15 días, del $ Ud., y/o algún miembro de este hogar obtuvieron, compraron o le regalaron alimentos para consumir en el hogar de:</string>
+	<string name="p602a">(602-A) Generalmente, ¿cuántas veces por semana?</string>
+	<string name="p602b">(602-B) Generalmente, ¿cuántas raciones obtuvo cada vez?</string>
+	<string name="p602c">(602-C) Generalmente, ¿cuántos miembros de su hogar consumieron cada vez?</string>
+	<string name="p602d1">(602-D1) ¿Pagó:</string>
+	<string name="p602e1">(602-E1) ¿Cuánto pagó cada vez por el alimento recibido?</string>
+	<string name="p602e2">(602-E2) ¿Cuánto pagó en el mes anterior por otros conceptos?</string>	
+	<string name="p602d1_3">(602-D1_3) NO REALIZÓ NINGÚN PAGO PORQUE:</string>
+	
+	<string name="p602oc_tit">Encuestador/a: Formule pregunta 602-OC y 602-E9, si en la pregunta 602 marcó Si (1) en alguna alternativa de C3 (olla común)</string>
+	<string name="p602oc">602-OC. ¿Cuál es el nombre de la olla común del cual obtiene/obtuvo los alimentos?</string>
+	<string name="p602e9">602-E9. ¿Cuál es la razón por la que su hogar obtiene/obtuvo alimentos de la olla común?\n(Acepte una o más alternativas)</string>
+	
+	<string name="p602a1_tit">602A1. Alimentos consumidos fuera del hogar obtenidos de instituciones benéficas (Para menores de 14 años)</string>
+	<string name="p602a1">(602-A1) En los últimos 15 días, del $ , algún miembro de este hogar menor de 14 años obtuvieron, compraron o le regalaron alimentos para consumir fuera del hogar de:</string>	
+	<string name="p602a2">(602-A2) Generalmente, ¿cuántas veces por semana?</string>	
+	<string name="p602b2">(602-B2) Generalmente, ¿cuántas raciones recibieron cada vez?</string>	
+	<string name="p602c2">(602-C2) Generalmente, ¿cuántos miembros de su hogar consumieron cada vez?</string>	
+	<string name="p602d2">(602-D2) ¿Pagó:</string>	
+	<string name="p602e3">(602-E3) ¿Cuánto pagó cada vez por el alimento recibido?</string>	
+	<string name="p602e4">(602-E4) ¿Cuánto pagó en el mes anterior por otros conceptos?</string>	
+
+<!-- 	CAPITULO 603 -->	
+	<!-- 	CAPITULO 603 - Otros -->
+	
+	<string name="p300_otros_1">Artículo</string>	
+	<string name="p300_otros_2">Comprado?</string>	
+	<string name="p300_otros_3">Auto consumo?</string>	
+	<string name="p300_otros_4">Auto suministro?</string>	
+	<string name="p300_otros_5">Pago en especie?</string>
+	<string name="p300_otros_6">Otros hogares?</string>	
+	<string name="p300_otros_7">Programa social?</string>	
+	<string name="p300_otros_8">Otro?</string>
+	
+	<string name="p600_otros_1">Artículo</string>	
+	<string name="p600_otros_2">Comprado?</string>	
+	<string name="p600_otros_3">Auto consumo?</string>	
+	<string name="p600_otros_4">Auto suministro?</string>	
+	<string name="p600_otros_5">Parte de pago?</string>
+	<string name="p600_otros_6">Regalado?</string>	
+	<string name="p600_otros_7">Donado?</string>	
+	<string name="p600_otros_8">Otro?</string>	
+	<string name="p600_otros_9">---</string>
+	
+	<string name="p605_otros_1">Gasto</string>	
+	<string name="p605_otros_2">Pagado</string>	
+	<string name="p605_otros_3">Regalado</string>	
+	<string name="p605_otros_4">No gasto</string>	 
+	<string name="p605_otros_5">Incluido Alquiler</string>
+	<string name="p605_otros_6">Otro</string>
+	
+	<string name="p609_otros_1">Transferencia</string>	
+	<string name="p609_otros_2">Cuanto gastó?</string>
+	
+	<string name="p611_otros_1">Bien o Servicio</string>
+	<string name="p611_otros_2">Pagado</string>	
+	<string name="p611_otros_3">Autoconsumo</string>	
+	<string name="p611_otros_4">Autosuministro</string>	
+	<string name="p611_otros_5">Regalado</string>	
+	<string name="p611_otros_6">No gastó</string>
+	<string name="p611_otros_7">Otro</string>
+	
+	<string name="p414_otros_1">Gasto</string>	
+	<string name="p414_otros_2">Pagado?</string>	
+	<string name="p414_otros_3">Auto consumo?</string>	
+	<string name="p414_otros_4">Auto suministro?</string>	
+	<string name="p414_otros_5">Regalado?</string>
+	<string name="p414_otros_6">Donado estado?</string>	
+	<string name="p414_otros_7">Donado privado?</string>	
+	<string name="p414_otros_8">Seguro?</string>	
+	<string name="p414_otros_9">Otro?</string>
+	<string name="p414_otros_10">Estado?</string>
+	<string name="p414_otros_11">Privado?</string>
+	
+	<string name="p23A_otros_1">Otros Gastos</string>	
+	<string name="p23A_otros_2">Cuanto gastó?</string>
+	
+
+	<string name="c_otros">OTROS GASTOS</string>
+	<string name="c603_tit">603. MANTENIMIENTO DE LA VIVIENDA</string>
+	<string name="p603">603. En el mes anterior, $ Ud. y/o algún miembro de este hogar obtuvieron, consiguieron, compraron o le regalaron:</string>
+	<string name="p603a">(603-A) ¿Cómo obtuvieron el (la) $:</string>	
+	<string name="p603a1">(603-A1) ¿Dónde lo compró?</string>	
+	<string name="p603b">(603-B) ¿Cuánto fue el monto total por la compra?</string>
+	<string name="p603c">(603-C) ¿Cuánto cree que le costaría si tuviera que pagar por este producto o servicio ?</string>	
+
+<!-- 	CAPITULO 604 -->	
+	<string name="c604_tit">604. TRANSPORTES Y COMUNICACIONES</string>
+	<string name="p604">604. En el mes anterior, $ Ud., y/o algún miembro de este hogar obtuvieron, consiguieron, compraron, le regalaron o hicieron uso de:</string>
+	<string name="p604a">(604-A) ¿Cómo obtuvieron el(la) $:</string>	
+	<string name="p604a1">(604-A1) ¿Dónde lo compró?</string>	
+	<string name="p604b">(604-B) ¿Cuánto fue el monto total por la compra o servicio?</string>
+	<string name="p604c">(604-C) ¿Cuánto cree que le costaria si tuviera que pagar por este producto o servicio?</string>	
+
+<!-- 	CAPITULO 605 -->	
+	<string name="c605_tit">605. SERVICIOS A LA VIVIENDA</string>
+	<string name="p605">605. En el mes anterior, $ Ud., y/o algún miembro de este hogar hicieron uso de:</string>
+	<string name="p605a">(605-A) ¿El gasto realizado por este servicio de $ fue:</string>	
+	<string name="p605b">(605-B) ¿Cuánto fue el monto mensual por el servicio? S/.</string>
+	<string name="p605c">(605-C) ¿Cuánto cree que le costaria si tuviera que pagar por este servicio?</string>	
+
+<!-- 	CAPITULO 606 -->	
+	<string name="c606_tit">606. ESPARCIMIENTO, DIVERSIÓN Y SERVICIOS DE CULTURA</string>
+	<string name="p606">606. En el mes anterior, $ Ud., y/o algún miembro de este hogar obtuvieron, consiguieron, compraron o le regalaron:</string>
+	<string name="p606a">(606-A) ¿Cómo obtuvieron el(la) $:</string>
+	<string name="p606a1">(606-A1) ¿Dónde lo compró?</string>
+	<string name="p606b">(606-B) ¿Cuánto fue el monto total por la compra o servicio?</string>
+	<string name="p606c">(606-C) ¿Cuánto cree que le costaria si tuviera que pagar por este producto o servicio?</string>	
+
+<!-- 	CAPITULO 606D -->	
+	<string name="c606d_tit">606D. BIENES Y SERVICIOS DE CUIDADOS PERSONALES</string>
+	<string name="p606d">606D. En el mes anterior, $ Ud., y/o algún miembro de este hogar obtuvieron, consiguieron, compraron o le regalaron:</string>
+	<string name="p606e">(606-E) ¿Cómo obtuvieron el(la) $:</string>
+	<string name="p606e1">(606-E1) ¿Dónde lo compró?</string>
+	<string name="p606f">(606-F) ¿Cuánto fue el monto total por la compra o servicio?</string>
+	<string name="p606g">(606-G) ¿Cuánto cree que le costaria si tuviera que pagar por este producto o servicio?</string>	
+
+<!-- 	CAPITULO 607 -->	
+	<string name="c607_tit">607. VESTIDO Y CALZADO</string>
+	<string name="p607">607. En los últimos 3 meses de $, Ud. y/o algún miembro de este hogar obtuvieron, consiguieron, compraron o le regalaron:</string>
+	<string name="p607a">(607-A) ¿Cómo obtuvieron el(la) $:</string>
+	<string name="p607a1">(607-A1) ¿Dónde lo compró?</string>
+	<string name="p607b">(607-B) ¿Cuánto fue el monto total por la compra o servicio? S/.</string>
+	<string name="p607c">(607-C) ¿Cuánto cree que le costaria si tuviera que pagar por este producto o servicio?</string>	
+		
+<!-- 	CAPITULO 609 -->	
+	<string name="c609_tit">609. GASTOS DE TRANSFERENCIAS</string>
+	<string name="p609">609. En los últimos 3 meses de $, Ud. y/o algún miembro de este hogar gastaron en:</string>
+	<string name="p609a">(609-A) ¿Cuánto gastó?</string>
+
+<!-- 	CAPITULO 610 -->	
+	<string name="c610_tit">610. MUEBLES Y ENSERES</string>
+	<string name="p610">610. En los últimos 12 meses de $, Ud. y/o algún miembro de este hogar obtuvieron, consiguieron, compraron o le regalaron:</string>
+	<string name="p610a">(610-A) ¿Cómo obtuvieron el(la) $:</string>
+	<string name="p610a1">(610-A1) ¿Dónde lo compró?</string>
+	<string name="p610b">(610-B) ¿Cuánto fue el monto total por la compra o servicio?</string>
+	<string name="p610c">(610-C) ¿Cuánto cree que le costaria si tuviera que pagar por este producto o servicio?</string>						
+
+<!-- 	CAPITULO 611 -->	
+	<string name="c611_tit">611. OTROS BIENES Y SERVICIOS</string>
+	<string name="p611">611. En los últimos 12 meses de $, Ud. y/o algún miembro de este hogar obtuvieron, consiguieron, compraron, le regalaron o hicieron uso de:</string>
+	<string name="p611a">(611-A) ¿Cómo obtuvieron el(la) $:</string>
+	<string name="p611a1">(611-A1) ¿Dónde lo compró?</string>
+	<string name="p611b">(611-B) ¿Cuánto fue el monto total por la compra o servicio?</string>
+	<string name="p611c">(611-C) ¿Cuánto cree que le costaria si tuviera que pagar por este producto o servicio?</string>						
+
+<!-- 	CAPITULO 612 -->	
+	<string name="c612_tit">612. EQUIPAMIENTO DEL HOGAR</string>
+	<string name="p612">612. ¿Su hogar tiene:</string>
+	<string name="p612a">(612-A) ¿Cuántos tiene?:</string>
+	<string name="p612b">(612-B) ¿Lo(s) usa(n) exclusivamente para el hogar, trabajo o ambos?</string>
+	<string name="p612c">(612-C) ¿En qué año lo adquirió?</string>
+	<string name="p612c_hint">(Referido al más nuevo)</string>
+	<string name="p612c1">(612-C1) ¿En qué mes lo adquirió?</string>
+	<string name="p612c1_hint">(Solo para los bienes adquiridos en el año $ o #)</string>
+	<string name="p612g_tit">Solo para los artículos que fueron adquiridos desde $ en adelante</string>
+	<string name="p612g">(612-G) ¿Cuánto costó el (la) $?</string>
+	<string name="p612g_hint">(Anote el precio de contado)</string>
+	<string name="p612h">(612-H) Si Ud. quisiera comprar el bien en las mismas condiciones que lo adquirió, ¿Cuánto le costaría?</string>
+
+<!-- 	CAPITULO 612-I -->	
+	<string name="c612i">612-I. En los últimos 12 meses, ¿El hogar ha vendido:</string>
+	
+<!-- 	CAPITULO 613 -->
+	<string name="c613tit">613. BENEFICIARIOS DE INSTITUCIONES SIN FINES DE LUCRO : OLLA COMÚN</string>
+	<string name="p613a">613A. En los últimos 3 meses de $, en la zona donde está ubicada su vivienda, ¿ha existido o existe una olla común?</string>
+	<string name="p613b">613B. En los últimos 3 meses de $, ¿Ud. y/o algún miembro de este hogar obtuvieron, compraron o le regalaron alimentos de la olla común?</string>
+	<string name="p613c">613C. Nombre de la olla común del cual obtiene/obtuvo los alimentos</string>
+	<string name="p613d">613D. ¿Por qué razón en su hogar no obtuvieron alimentos de la olla común? \n(Acepte una o más alternativas)</string>
+	<string name="p613e">613E. ¿Cuál es la razón por la que su hogar obtiene/obtenía alimentos de la olla común?\n(Acepte una o más alternativas)</string>
+	<string name="p613f">613F. En los últimos 3 meses de $, ¿en qué mes/meses su hogar obtuvo alimentos de la olla común?</string>
+	<string name="p613g">613G. Los alimentos obtenidos fueron:\n(Acepte una o más alternativas):</string>
+	<string name="p613h">613H. En $, los alimentos preparados obtenidos de la olla común, correspondían a:</string>
+	<string name="p613i">613I. ¿Por qué dejó de obtener los alimentos de la olla común?\n(Acepte una o más alternativas)</string>
+	
+<!-- 	CAPITULO 613H -->	
+	<string name="p613h1">613H1. ¿Con qué frecuencia obtuvo los alimentos de la OLLA COMÚN:</string>
+	<string name="p613h2">613H2. Generalmente, ¿Cuántas raciones de $ obtuvo cada vez?:</string>
+	<string name="p613h3">613H3. ¿Pagó:</string>
+	<string name="p613h4">613H4. Generalmente, ¿Cuánto pagó cada vez por el alimento obtenido:</string>
+	<string name="p613h5">613H5. No realizó ningún pago porque:</string>
+
+<!-- 	CAPITULO 700 -->	
+	<string name="c700">700. PROGRAMAS SOCIALES DE AYUDA ALIMENTARIA O NUTRICIONAL</string>
+	<string name="c700_hint1">(Sólo para el Jefe(a) del Hogar o Ama de Casa)</string>
+	<string name="p701">701. En los últimos 3 meses de $ ¿Ud. o algún miembro de su hogar ha recibido ayuda alimentaria o nutricional de algún programa social como:</string>
+	<string name="p702">(702) ¿Quiénes recibieron la ayuda alimentaria o nutricional?</string>
+	<string name="p702_hint">Encuestador : Si una misma persona recibió más de un tipo de ayuda, utilice un renglón para cada ayuda recibida</string>
+	<string name="p703">(703) ¿De qué programas sociales recibió la ayuda alimentaria o nutricional?</string>
+	<string name="persona">Persona:</string>
+	<string name="p704">(704) ¿Dónde lo recibió?</string>
+	<string name="p705">(705) ¿Con qué frecuencia lo recibió?</string>
+	<string name="p706">(706) ¿Ud. o algún miembro de su hogar tiene o tuvo que pagar o retribuir de alguna forma esta ayuda alimentaria o nutricional?</string>
+	<string name="p706a">(706A) ¿ Pagó :</string>
+	
+	<string name="NRO">Nº</string>
+	<string name="NOMBRE">NOMBRE</string>
+	<string name="PROGRAMA_SOCIAL">PROGRAMA SOCIAL</string>
+	<string name="GRUPO_ORGANIZACION">GRUPO, ORGANIZACION</string>
+	
+<!-- 	CAPITULO 700A -->	
+	<string name="c700a">700A. PROGRAMAS SOCIALES NO ALIMENTARIOS</string>
+	<string name="c700a_hint1">(Sólo para el Jefe(a) del Hogar o Ama de Casa)</string>
+	<string name="p710">710. En los últimos 3 años, de $, ¿Ud., o algún miembro de su hogar ha sido beneficiario de alguno de los programas siguientes:</string>
+	<string name="p711">(711) ¿Quiénes recibieron la ayuda no alimentaria?</string>	
+	<string name="p712">(712) ¿De qué programas sociales recibió la ayuda no alimentaria?</string>	
+	<string name="p713">(713) En los últimos 3 años, de $ ¿Durante qué período fue beneficiario del programa?</string>	
+	
+	<string name="c714">TRÁMITE PARA LA DETERMINACIÓN DE CLASIFICACIÓN SOCIOECONÓMICA (CSE-SISFOH)</string>
+	<string name="p714">714. En el presente año, ¿Ud. o algún miembro de su hogar ha realizado, trámites en la municipalidad de su distrito para solicitar la clasificación (CSE-SISFOH)?</string>
+	<string name="p715">715. Desde la primera vez que fue a la Municipalidad, ¿Cuántas veces fue y cuántas semanas pasaron, hasta obtener el resultado de su trámite?</string>
+	
+<!-- 	CAPITULO 800 -->	
+	<string name="c800">800. PARTICIPACION CIUDADANA</string>
+	<string name="c800_hint1">(Sólo para el Jefe(a) del Hogar o Ama de Casa)</string>	
+	<string name="p801">801. ¿Usted o algún miembro de su hogar pertenece o participa en algún grupo, organización y/o asociación:</string>
+	<string name="p802">(802) ¿ Quiénes pertenecen o participan en algún grupo, organización y/o asociación?</string>
+	<string name="p803">(803) ¿ El grupo, organización y/o asociación al cual pertenece es ?</string>
+	<string name="p804">(804) Participa ¿Cómo:</string>
+	<string name="p805">(805) ¿Cómo accedió al grupo, organización y/o asociación:</string>
+	<string name="p806">(806) ¿Por qué no han participado?</string>
+	
+<!-- 	MODULO DE MIGRACION -->
+	<string name="CMIGRACION">Módulo de Migración</string>
+	<string name="C200B">200.B CARACTERÍSTICAS EMIGRATORIAS Y REMESAS DEL HOGAR</string>
+	<string name="p200b1">1. DESDE ENERO DEL 2017 A LA FECHA, ¿ALGUNA/S PERSONA/S QUE FUE/RON MIEMBRO/S DE ESTE HOGAR SE FUE/RON A VIVIR PERMANENTEMENTE A OTRO DISTRITO DEL PAÍS, O AL EXTRANJERO Y NO HA/N VUELTO A VIVIR A ESTE HOGAR?</string>
+	<string name="p200b2">2. DE ESTA/S PERSONA/S DÍGAME:</string>
+	<string name="n">N</string>
+	<string name="nombres">Nombres y Apellidos</string>
+	<string name="mP4">4. SU/S NOMBRE/S Y APELLIDO/S:</string>
+	<string name="mP4_nom1">1er nombre</string>
+	<string name="mP4_nom2">2do nombre</string>
+	<string name="mP4_ape1">Apellido P.</string>
+	<string name="mP4_ape2">Apellido M.</string>
+	<string name="mP5">5. SEXO:</string>
+	<string name="mP6">6. ¿QUÉ EDAD TENÍA $ CUANDO SE FUE?</string>
+	<string name="mP6_anho">Año</string>
+	<string name="mP6_mes">Mes</string>
+	<string name="mP7">7. ¿EN QUÉ AÑO Y MES SE FUE $ LA PRIMERA VEZ?</string>
+	<string name="mP8">8. ¿A DÓNDE SE FUE $?</string>
+	<string name="mP9">9. ¿POR QUÉ RAZÓN SE FUE A VIVIR $ A ESE LUGAR LA PRIMERA VEZ?</string>
+	<string name="mP10">10. ¿QUÉ PIENSA HACER $ EN LOS PRÓXIMOS 12 MESES?</string>
+	<string name="mP11">11. ¿CUÁL ERA EL NIVEL DE EDUCACIÓN ALCANZADO DE $ CUANDO SE FUE LA PRIMERA VEZ?</string>
+	<string name="mP12">12. EN LOS ÚLTIMOS 12 MESES DE * ¿$ ENVIÓ DINERO A ESTE HOGAR?</string>
+	<string name="mP13">13. ¿CON QUÉ FRECUENCIA ENVÍO EL DINERO $?</string>
+	
+	<string name="C200C">200.C CARACTERÍSTICAS DE LOS INMIGRANTES</string>
+	<string name="p200c14">14. ¿DESDE ENERO DEL 2017 HASTA LA FECHA, ALGUNA/S PERSONA/S HA/N VENIDO DE OTRO LUGAR A VIVIR A ESTE HOGAR?</string>
+	<string name="p200c15">15. DE ESTA/S PERSONA/S DÍGAME:</string>
+	<string name="mP17">17. SU/S NOMBRE/S Y APELLIDO/S:</string>	
+	<string name="mP18">18. ¿EN QUÉ AÑO Y MES VINO $ LA PRIMERA VEZ?</string>
+	<string name="mP19">19. ¿DE DÓNDE VINO $?</string>
+	<string name="mP20">20. ¿CUÁL FUE EL MOTIVO DE $ PARA VENIRSE AQUÍ?</string>
+	<string name="mP21">21. ¿QUÉ PIENSA HACER $ EN LOS PRÓXIMOS 12 MESES?</string>
+	
+</resources>

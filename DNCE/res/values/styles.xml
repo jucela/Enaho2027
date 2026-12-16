@@ -1,0 +1,654 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Base application theme, dependent on API level. This theme is replaced
+        by AppBaseTheme from res/values-vXX/styles.xml on newer devices.
+    -->
+    <style name="AppBaseTheme" parent="android:Theme.Light">
+        <!--
+            Theme customizations available in newer API levels can go in
+            res/values-vXX/styles.xml, while customizations related to
+            backward-compatibility can go here.
+        -->
+    </style>
+
+    <!-- Application theme. -->
+    <style name="AppTheme" parent="AppBaseTheme">
+        <!-- All customizations that are NOT specific to a particular API-level can go here. -->
+    </style>
+
+    <style name="btnStyleBlackpearl" parent="@android:style/Widget.Button">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <!-- <item name="android:gravity">center</item> -->
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/customrural_agregarmarco</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleBlackpearlencred" parent="@android:style/Widget.Button">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <!-- <item name="android:gravity">center</item> -->
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/customencred_agregarmarco</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="styleBlackpearlHeader" parent="@android:style/Widget.Button">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#000000</item>
+        <!-- <item name="android:gravity">center</item> -->
+        <item name="android:clickable">false</item>
+        <item name="android:focusableInTouchMode">false</item>
+        <item name="android:focusable">false</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/customrural_agregarmarco</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="styleBlackpearlHeaderEncred" parent="@android:style/Widget.Button">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#000000</item>
+        <!-- <item name="android:gravity">center</item> -->
+        <item name="android:clickable">false</item>
+        <item name="android:focusableInTouchMode">false</item>
+        <item name="android:focusable">false</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/customencred_agregarmarco</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="dialog">
+        <item name="android:fullDark">@drawable/dialog_body</item>
+        <item name="android:topDark">@drawable/dialog_title</item>
+        <item name="android:centerDark">@drawable/dialog_body</item>
+        <item name="android:bottomDark">@drawable/dialog_footer</item>
+        <item name="android:fullBright">@drawable/dialog_body</item>
+        <item name="android:centerBright">@drawable/dialog_body</item>
+        <item name="android:bottomBright">@drawable/dialog_footer</item>
+        <item name="android:bottomMedium">@drawable/dialog_footer</item>
+        <item name="android:centerMedium">@drawable/dialog_body</item>
+    </style>
+
+    <style name="MyTheme" parent="@android:style/Theme">
+        <item name="android:alertDialogStyle">@style/dialog</item>
+    </style>
+
+    <style name="Theme.NoBackground" parent="android:Theme">
+        <item name="android:windowBackground">@null</item>
+    </style>
+
+    <style name="CustomButton">
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#ffffff</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_margin">2dp</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">2</item>
+    </style>
+
+    <!-- PARA ENEDU2014 -->
+    <style name="btnStyleHeaderEnedu2014" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_header_enedu2014</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="btnStyleLoginEnedu2014" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_login_button_enedu2014</item>
+        <item name="android:padding">0dip</item>
+    </style>
+    <!-- FIN ENEDU2014 -->
+    <style name="btnStyleHeaderGris" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_gris</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="btnStyleButtonGris" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_gris</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleHeaderAzul" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_azul</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="btnStyleButtonAzul" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_azul</item>
+        <item name="android:padding">0dip</item>
+    </style>
+    
+    <style name="btnStyleButtonSedapar2015" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_sedapar2015</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleHeaderGreen" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_green</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="btnStyleTableGreen" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@color/light_green</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="styleHeaderRed" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_red</item>
+        <item name="android:padding">8dip</item>
+    </style>
+    
+    <style name="styleHeaderRedUniforme" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_red_uniforme</item>
+        <item name="android:padding">8dip</item>
+    </style>
+    
+    <style name="styleHeaderAzulAceroOscuroUniforme" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_azul_acero_oscuro</item>
+        <item name="android:padding">8dip</item>
+    </style>
+    
+    <style name="styleHeaderRedBeca18" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_red_beca18</item>
+        <item name="android:padding">8dip</item>
+    </style>
+     <style name="btnStyleButtonRedBeca18" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_red_beca18</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="styleHeaderCeleste" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_celeste</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="styleHeaderAzul_acero" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_azul_acero</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="styleHeaderAzul_degradado" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.8</item>
+        <item name="android:background">@drawable/dw_header_azul_degradado</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="btnStyleButtonRed" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_red</item>
+        <item name="android:padding">0dip</item>
+    </style>
+    
+     
+
+    <style name="btnStyleButtonCeleste" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_celeste</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleButtonPurpura" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_purpura</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleButtonEsbam" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_esbam2015</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleButtonVerde" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_verde</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleButtonPink" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_pink</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleButtonAzulAcero" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_azul_acero</item>
+        <item name="android:padding">0dip</item>
+    </style>
+    
+      <style name="btnStyleButtonAzulAceroOscuro" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_azul_acero_oscuro</item>
+        <item name="android:padding">0dip</item>
+    </style>
+    
+      <style name="styleHeaderAzulAceroOscuro" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_azul_acero_oscuro</item>
+        <item name="android:padding">8dip</item>
+    </style>
+    
+
+    <style name="styleHeaderOrange" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_orange</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="styleHeaderGreen" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_green</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <style name="btnStyleButtonOrange" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_orange</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleButtonGreen" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_green</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="btnStyleButtonEna" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_button_ena2015</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="styleHeaderEna" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.8</item>
+        <item name="android:background">@drawable/dw_header_ena2015</item>
+        <item name="android:padding">8dip</item>
+    </style>
+    
+    <style name="styleHeaderEna2016" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_ena2015</item>
+        <item name="android:padding">8dip</item>
+    </style>
+     <style name="btnStyleButtonEna2016" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_header_ena2015</item>
+        <item name="android:padding">0dip</item>
+    </style>
+
+    <style name="styleHeaderAzulpurpura" parent="@android:style/Widget.TextView">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">2</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.7</item>
+        <item name="android:background">@drawable/dw_header_azul_purpura</item>
+        <item name="android:padding">8dip</item>
+    </style>
+
+    <declare-styleable name="MaskedEditText">
+        <attr name="mask" format="string" />
+        <attr name="char_representation" format="string" />
+        <attr name="mask_fill" format="string" />
+    </declare-styleable>
+
+    <style name="DashboardCategory">
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:textSize">@dimen/text_size_medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/foreground1</item>
+        <item name="android:background">@null</item>
+    </style>
+	<style name="styleHeaderBeige" parent="@android:style/Widget.TextView">
+	       <item name="android:textSize">17sp</item>
+	       <item name="android:textStyle">bold</item>
+	       <item name="android:textColor">@color/text_beige</item>
+	       <item name="android:shadowColor">#473426</item>
+	       <item name="android:shadowDx">1</item>
+	       <item name="android:shadowDy">1</item>
+	       <item name="android:shadowRadius">0.6</item>
+	       <item name="android:background">@drawable/dw_header_beige</item>
+	       <item name="android:padding">8dip</item>
+	</style>
+	<style name="styleButtonBeige" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_beige</item>
+        <item name="android:padding">0dip</item>
+    </style>
+<!--     <style name="styleHeaderBeige" parent="@android:style/Widget.TextView">
+	       <item name="android:textSize">17sp</item>
+	       <item name="android:textStyle">bold</item>
+	       <item name="android:textColor">@color/text_beige</item>
+	       <item name="android:shadowColor">#473426</item>
+	       <item name="android:shadowDx">1</item>
+	       <item name="android:shadowDy">1</item>
+	       <item name="android:shadowRadius">0.6</item>
+	       <item name="android:background">@drawable/dw_header_beige</item>
+	       <item name="android:padding">8dip</item>
+	</style>
+	<style name="styleButtonBeige" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_beige</item>
+        <item name="android:padding">0dip</item>
+    </style> -->
+        <style name="styleHeaderBlueViolet" parent="@android:style/Widget.TextView">
+	       <item name="android:textSize">17sp</item>
+	       <item name="android:textStyle">bold</item>
+	       <item name="android:textColor">@color/text_blueviolet</item>
+	       <item name="android:shadowColor">#473426</item>
+	       <item name="android:shadowDx">1</item>
+	       <item name="android:shadowDy">1</item>
+	       <item name="android:shadowRadius">0.6</item>
+	       <item name="android:background">@drawable/dw_header_blueviolet</item>
+	       <item name="android:padding">8dip</item>
+	</style>
+	<style name="styleButtonBlueViolet" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_blueviolet</item>
+        <item name="android:padding">0dip</item>
+    </style>
+    
+	<style name="styleHeaderskyblue" parent="@android:style/Widget.TextView">
+	       <item name="android:textSize">17sp</item>
+	       <item name="android:textStyle">bold</item>
+	       <item name="android:textColor">@color/text_blue</item>
+	       <item name="android:shadowColor">#174291</item>
+	       <item name="android:shadowDx">1</item>
+	       <item name="android:shadowDy">1</item>
+	       <item name="android:shadowRadius">0.6</item>
+	       <item name="android:background">@drawable/dw_header_skyblue</item>
+	       <item name="android:padding">8dip</item>
+	</style>
+	
+	<!-- ENCUCOM 2016 -->
+	   <style name="btnStyleButtonAzulClaro" parent="@android:style/Widget.Button">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/blanco</item>
+        <item name="android:shadowColor">#000000</item>
+        <item name="android:shadowDx">1</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">0.6</item>
+        <item name="android:background">@drawable/dw_button_azul_claro</item>
+        <item name="android:padding">0dip</item>
+    </style>
+    <style name="styleHeaderBeige_sub" parent="@android:style/Widget.TextView">
+	       <item name="android:textSize">18sp</item>
+	       <item name="android:textColor">@color/text_beige</item>
+	       <item name="android:shadowColor">#473426</item>
+	       <item name="android:shadowDx">1</item>
+	       <item name="android:shadowDy">1</item>
+	       <item name="android:shadowRadius">0.6</item>
+	       <item name="android:background">@drawable/dw_header_beige</item>
+	       <item name="android:padding">4dip</item>
+	</style>
+    
+</resources>

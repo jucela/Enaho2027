@@ -1,0 +1,79 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="gob.inei.registronacional2014.Principal" >
+
+    <item
+        android:id="@+id/action_grabar"
+        android:showAsAction="withText|ifRoom"
+        android:title="@string/action_grabar"
+        android:icon="@drawable/new_grabar24_4"
+        />
+    
+    <item
+        android:id="@+id/action_salir"
+        android:showAsAction="ifRoom"
+        android:title="@string/action_salir"
+        android:icon="@drawable/s"/>
+    
+    <item
+        android:id="@+id/action_configuracion"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/action_configuracion"/>
+    
+    <item
+        android:id="@+id/action_ir_marco"     
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/action_marco"/>
+    
+    <item
+        android:id="@+id/action_ir_visitas"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/action_visitas"/>
+        
+    <item
+        android:id="@+id/action_ir_observaciones"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/action_observaciones"/>
+    
+    <item
+        android:id="@+id/action_enaho01"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho01"/>
+
+    <item
+        android:id="@+id/action_enaho01A"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho01A"/>
+    
+    <item
+        android:id="@+id/action_enaho01B"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho01B"/>
+    
+    <item
+        android:id="@+id/action_enaho02"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho02"/>
+    
+    <item
+        android:id="@+id/action_enaho04"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho04"/>
+   
+<!--     <item -->
+<!--         android:id="@+id/action_enaho900" -->
+<!--         android:orderInCategory="100" -->
+<!--         android:showAsAction="never" -->
+<!--         android:title="@string/enaho900"/> -->
+    
+    
+</menu>

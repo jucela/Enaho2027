@@ -1,0 +1,17 @@
+<SQL>
+    
+    <SQLSTATEMENT>UPDATE Diccionario_Item set seccion=52 where seccion=51</SQLSTATEMENT>  
+    
+    <SQLSTATEMENT>UPDATE Diccionario_Seccion set ORDEN=1 WHERE ID=51</SQLSTATEMENT>
+    
+    <SQLSTATEMENT>UPDATE Diccionario_Seccion set ORDEN=2 WHERE ID=52</SQLSTATEMENT>
+    <SQLSTATEMENT>UPDATE Diccionario_Seccion set ORDEN=3 WHERE ID=53</SQLSTATEMENT>
+    <SQLSTATEMENT>UPDATE Diccionario_Seccion set ORDEN=4 WHERE ID=54</SQLSTATEMENT>
+    <SQLSTATEMENT>UPDATE Diccionario_Seccion set ORDEN=5 WHERE ID=55</SQLSTATEMENT>
+    <SQLSTATEMENT>UPDATE Diccionario_Seccion set ORDEN=6 WHERE ID=56</SQLSTATEMENT>
+    <SQLSTATEMENT>UPDATE Diccionario_Seccion set ORDEN=7 WHERE ID=57</SQLSTATEMENT>
+    
+         
+
+</SQL>
+

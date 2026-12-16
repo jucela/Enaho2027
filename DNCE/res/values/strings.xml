@@ -1,0 +1,46 @@
+<resources>
+
+    <string name="app_name">DNCE</string>
+    <string name="btnAceptar">Aceptar</string>
+    <string name="btnOmision">Omisión</string>
+    <string name="btnGuardar">Guardar</string>
+    <string name="btnCancelar">Cancelar</string> 
+    <string name="btnMapa">Ver en Mapa</string> 
+    <string name="btnGPS">GPS</string> 
+    <string name="btnSupervisor">Supervisor</string>
+    <string name="btnCerrar">Cerrar</string>
+    <string name="btnRestore">Restaurar BD</string>
+    <string name="btnBuscar">Buscar</string>
+    <string name="m_select">SELECCIONE</string>
+    <string name="m_current_folder">Ubicación actual:</string>
+    <string name="m_up">SUBIR</string>
+    <string name="tc_n">N\u00B0</string> 
+    <string name="lblBusqueda">Ingrese su busqueda....</string>
+    
+    <string name="op_valor_si">1. Si</string>
+    <string name="op_valor_no">2. No</string>
+    <string name="op_valor_no_corresponde">3. No Corresponde</string>
+    
+    <string name="si">Si</string>
+    <string name="no">No</string>
+    
+    <string name="op_si">SI</string>    
+    <string name="op_no">NO</string>
+    <string name="op_no_corresponde">NO CORRESPONDE</string>
+    
+    <string name="especifique">(ESPECIFIQUE)</string>
+    <string name="especifique2013">(ESPECIFIQUE 2014)</string>
+    <string name="especifique2014">(ESPECIFIQUE 2015)</string>
+    
+    <string name="btnServidor">Servidor</string>
+    <string name="btnTablet">Tablet</string>
+       
+    
+    <string name="gps_titulo">GPS Valores</string>
+    <string name="gps_key">PROPIEDAD</string>
+    <string name="gps_value">VALOR</string>
+    <string name="galeria_titulo">Galeria</string>
+    <string name="observaciones">OBSERVACIONES</string>
+    
+
+</resources>

@@ -1,0 +1,42 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="gob.inei.registronacional2014.Principal" >
+	
+    <item
+        android:id="@+id/action_viviendas"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho_vivienda"/>
+    
+    <item
+        android:id="@+id/action_enfermedades"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho_enfermadades"/>
+    
+    <item
+        android:id="@+id/action_productos_comprados"     
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho_productos_comprados"/> 
+          
+    <item
+        android:id="@+id/action_productos_nocomprados"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho_productos_nocomprados"/>
+
+    <item
+        android:id="@+id/action_preguntas_otros"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho_preguntas_otros"/>
+    
+    <item
+        android:id="@+id/action_literal_actividades"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho_literal_actividades"/>    
+
+    
+</menu>

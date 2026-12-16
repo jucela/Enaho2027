@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@color/tono_gris2" >
+
+    <GridLayout
+        android:id="@+id/grid"
+        android:layout_width="400dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:background="@drawable/login_shape"
+        android:columnCount="2" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_columnSpan="2"
+            android:layout_gravity="center"
+            android:layout_margin="2dp"
+            android:gravity="center"
+            android:orientation="horizontal" >
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="0.5"
+                android:layout_margin="4dp"
+                android:gravity="center" >
+
+                <ImageView
+                    android:id="@+id/imgTituloEncuesta"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:layout_gravity="center"
+                    android:baselineAlignBottom="false"
+                    android:contentDescription="@string/app_fullname"
+                    android:gravity="center"
+                    android:src="@drawable/icono_blanco" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginBottom="2dp"
+                android:layout_marginRight="2dp"
+                android:layout_marginTop="2dp"
+                android:layout_weight="3"
+                android:gravity="center"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:text="@string/app_fullname"
+                android:textColor="@color/blanco"
+                android:textSize="22sp"
+                android:textStyle="bold" 
+                android:shadowColor="@color/black"
+                android:shadowDx="1"
+        		android:shadowDy="1"
+        	    android:shadowRadius="0.6"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_columnSpan="2"
+            android:layout_gravity="center"
+            android:background="@color/login_color_body"
+            android:orientation="vertical" >
+
+<!--             <EditText -->
+<!--                 android:id="@+id/txtUSUARIO" -->
+<!--                 android:layout_width="match_parent" -->
+<!--                 android:layout_height="50dp" -->
+<!--                 android:layout_gravity="center" -->
+<!--                 android:layout_marginBottom="10dp" -->
+<!--                 android:layout_marginLeft="20dp" -->
+<!--                 android:layout_marginRight="20dp" -->
+<!--                 android:layout_marginTop="20dp" -->
+<!--                 android:background="@color/blanco" -->
+<!--                 android:gravity="left|center_vertical" -->
+<!--                 android:hint="@string/h_usuario" -->
+<!--                 android:inputType="textCapCharacters" -->
+<!--                 android:paddingLeft="10dp" -->
+<!--                 android:paddingRight="5dp" -->
+<!--                 android:textSize="19sp" /> -->
+
+<!--             <EditText -->
+<!--                 android:id="@+id/txtCLAVE" -->
+<!--                 android:layout_width="match_parent" -->
+<!--                 android:layout_height="50dp" -->
+<!--                 android:layout_gravity="center" -->
+<!--                 android:layout_marginBottom="10dp" -->
+<!--                 android:layout_marginLeft="20dp" -->
+<!--                 android:layout_marginRight="20dp" -->
+<!--                 android:layout_marginTop="10dp" -->
+<!--                 android:background="@color/blanco" -->
+<!--                 android:gravity="left|center_vertical" -->
+<!--                 android:hint="@string/h_clave" -->
+<!--                 android:inputType="textCapCharacters|textPassword" -->
+<!--                 android:paddingLeft="10dp" -->
+<!--                 android:paddingRight="5dp" -->
+<!--                 android:textSize="19sp" /> -->
+<!--            <EditText
+		                android:id="@+id/txtPIN"
+		                android:layout_width="match_parent"
+		                android:layout_height="50dp"
+		                android:layout_gravity="center"
+		                android:layout_marginBottom="10dp"
+		                android:layout_marginLeft="20dp"
+		                android:layout_marginRight="20dp"
+		                android:layout_marginTop="10dp"
+		                android:background="@color/blanco"
+		                android:gravity="left|center_vertical"
+		                android:inputType="number"
+		                android:hint="@string/h_pin"
+		                android:paddingLeft="10dp"
+		                android:paddingRight="5dp"
+		                android:textSize="19sp" />-->
+		                
+		     <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+			    android:layout_marginBottom="10dp"
+                android:gravity="center"
+                android:paddingLeft="10dp"
+                android:text="@string/title_login"
+                android:textSize="20sp"
+                android:textStyle="bold" />            
+
+			<!-- CAMPO USUARIO -->
+			<LinearLayout
+			    android:id="@+id/containerUsuario"
+			    android:layout_width="match_parent"
+			    android:layout_height="wrap_content"
+			    android:layout_marginLeft="20dp"
+			    android:layout_marginRight="20dp"
+			    android:layout_marginTop="20dp"
+			    android:layout_marginBottom="10dp"
+			    android:orientation="vertical"
+			    android:background="@drawable/bg_input_normal"
+			    android:paddingLeft="10dp"
+			    android:paddingRight="10dp"
+			    android:paddingTop="4dp"
+			    android:paddingBottom="4dp">
+			
+			    <TextView
+			        android:id="@+id/labelUsuario"
+			        android:layout_width="match_parent"
+			        android:layout_height="wrap_content"
+			        android:text="Usuario"
+			        android:textColor="#6750A4"
+			        android:textSize="12sp"
+			        android:textStyle="bold"
+			        android:visibility="gone"/>
+			
+			    <EditText
+			        android:id="@+id/txtUSUARIO"
+			        android:layout_width="match_parent"
+			        android:layout_height="45dp"
+			        android:background="@null"
+			        android:gravity="center_vertical"
+			        android:hint="@string/h_usuario"
+			        android:inputType="textCapCharacters"
+			        android:singleLine="true"
+			        android:textSize="18sp"/>
+			</LinearLayout>
+			
+			<!-- CAMPO CONTRASEÑA -->
+			<LinearLayout
+			    android:id="@+id/containerClave"
+			    android:layout_width="match_parent"
+			    android:layout_height="wrap_content"
+			    android:layout_marginLeft="20dp"
+			    android:layout_marginRight="20dp"
+			    android:layout_marginTop="10dp"
+			    android:layout_marginBottom="10dp"
+			    android:orientation="vertical"
+			    android:background="@drawable/bg_input_normal"
+			    android:paddingLeft="10dp"
+			    android:paddingRight="5dp"
+			    android:paddingTop="4dp"
+			    android:paddingBottom="4dp">
+			
+			    <TextView
+			        android:id="@+id/labelClave"
+			        android:layout_width="match_parent"
+			        android:layout_height="wrap_content"
+			        android:text="Contraseña"
+			        android:textColor="#6750A4"
+			        android:textSize="12sp"
+			        android:textStyle="bold"
+			        android:visibility="gone"/>
+			
+			    <LinearLayout
+			        android:layout_width="match_parent"
+			        android:layout_height="45dp"
+			        android:orientation="horizontal"
+			        android:gravity="center_vertical">
+			
+			        <EditText
+			            android:id="@+id/txtCLAVE"
+			            android:layout_width="0dp"
+			            android:layout_height="match_parent"
+			            android:layout_weight="1"
+			            android:background="@null"
+			            android:gravity="center_vertical"
+			            android:hint="@string/h_clave"
+			            android:inputType="textCapCharacters|textPassword"
+			            android:singleLine="true"
+			            android:textSize="18sp"/>
+			
+			        <TextView
+			            android:id="@+id/btnMostrarClave"
+			            android:layout_width="48dp"
+			            android:layout_height="match_parent"
+			            android:gravity="center"
+			            android:text="◉"
+			            android:textSize="22sp"
+			            android:textColor="#666666"
+			            android:clickable="true"
+			            android:focusable="true"
+			            android:contentDescription="Mostrar contraseña"/>
+			    </LinearLayout>
+			</LinearLayout>
+            <!-- CAMPO PIN -->
+			<LinearLayout
+			    android:id="@+id/containerPin"
+			    android:layout_width="match_parent"
+			    android:layout_height="wrap_content"
+			    android:layout_marginLeft="20dp"
+			    android:layout_marginRight="20dp"
+			    android:layout_marginTop="10dp"
+			    android:layout_marginBottom="10dp"
+			    android:orientation="vertical"
+			    android:background="@drawable/bg_input_normal"
+			    android:paddingLeft="10dp"
+			    android:paddingRight="10dp"
+			    android:paddingTop="4dp"
+			    android:paddingBottom="4dp">
+			
+			    <TextView
+			        android:id="@+id/labelPin"
+			        android:layout_width="match_parent"
+			        android:layout_height="wrap_content"
+			        android:text="PIN"
+			        android:textColor="#6750A4"
+			        android:textSize="12sp"
+			        android:textStyle="bold"
+			        android:visibility="gone"/>
+			
+			    <EditText
+			        android:id="@+id/txtPIN"
+			        android:layout_width="match_parent"
+			        android:layout_height="45dp"
+			        android:background="@null"
+			        android:gravity="center_vertical"
+			        android:hint="@string/h_pin"
+			        android:inputType="number"
+			        android:singleLine="true"
+			        android:textSize="18sp"/>
+			</LinearLayout> 
+            
+                        
+            
+            <RadioGroup 	
+			    android:layout_width="match_parent"
+			    android:layout_height="wrap_content"			    
+			    android:layout_gravity="center"
+	            android:background="@color/login_color_body"
+	            android:clickable="false"
+	            android:focusable="false"
+	            android:focusableInTouchMode="false"
+	            android:gravity="center"
+			    android:orientation="horizontal">
+			    <RadioButton android:id="@+id/radio_encuestador"
+			        android:layout_width="wrap_content"
+			        android:layout_height="wrap_content"
+			        android:text="@string/rb_encuestador"
+			        android:onClick="onRadioButtonClicked"/>
+			    <RadioButton android:id="@+id/radio_digitador"
+			        android:layout_width="wrap_content"
+			        android:layout_height="wrap_content"
+			        android:text="@string/rb_digitador"
+			        android:onClick="onRadioButtonClicked"/>
+			</RadioGroup>
+
+            <TextView
+                android:id="@+id/tvVERSION"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="10dp"
+                android:gravity="center"
+                android:paddingLeft="10dp"
+                android:text="@string/app_version"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+            
+            <RadioGroup 	
+			    android:layout_width="match_parent"
+			    android:layout_height="wrap_content"			    
+			    android:layout_gravity="center"
+	            android:background="@color/login_color_body"
+	            android:clickable="false"
+	            android:focusable="false"
+	            android:focusableInTouchMode="false"
+	            android:gravity="center"
+			    android:orientation="horizontal">
+			    <RadioButton android:id="@+id/rbCampo"
+			        android:layout_width="wrap_content"
+			        android:layout_height="wrap_content"
+			        android:text="@string/rb_campo"
+			        android:onClick="onRadioButtonClicked"/>
+			    <RadioButton android:id="@+id/rbReentrevista"
+			        android:layout_width="wrap_content"
+			        android:layout_height="wrap_content"
+			        android:text="@string/rb_reentrevista"
+			        android:onClick="onRadioButtonClicked"/>
+			    <RadioButton android:id="@+id/rbSupervision"
+			        android:layout_width="wrap_content"
+			        android:layout_height="wrap_content"
+			        android:text="@string/rb_supervision"
+			        android:onClick="onRadioButtonClicked"/>
+			</RadioGroup>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_columnSpan="2"
+            android:layout_gravity="center"
+            android:background="@color/blanco"
+            android:clickable="false"
+            android:focusable="false"
+            android:focusableInTouchMode="false"
+            android:gravity="center"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/btnLOGIN"
+                style="@style/btnStyleButtonAzul"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginTop="10dp"
+                android:onClick="validarLogin"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:text="@string/btnAceptar"
+                android:textSize="19sp" />
+
+            <Button
+                android:id="@+id/btnCERRAR"
+                style="@style/btnStyleButtonAzul"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginTop="10dp"
+                android:onClick="cerrar"
+                android:paddingLeft="5dp"
+                android:paddingRight="5dp"
+                android:text="@string/btnCerrar"
+                android:textSize="19sp" />
+
+            <Button
+                android:id="@+id/btnAdmin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Admin" />
+
+        </LinearLayout>
+    </GridLayout>
+
+</ScrollView>

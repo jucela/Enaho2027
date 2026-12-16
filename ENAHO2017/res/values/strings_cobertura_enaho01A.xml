@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="titulo_cobertura_enaho01A">Cobertura del ENAHO.01A</string>
+    
+    <string name="c_tot200">Tot200</string>
+    <string name="c_tot300">Tot300</string>
+    <string name="c_dig300">Dig300</string>
+    <string name="c_tot400">Tot400</string>
+    <string name="c_dig400">Dig400</string>
+    <string name="c_tot500">Tot500</string>
+    <string name="c_dig500">Dig500</string>
+    <string name="c_estado">Estado</string>
+    <string name="c_tot">Total</string>
+</resources>

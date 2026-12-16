@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="campoena02_cap_2400">2400. GASTOS EN ACTIVIDADES AGRÍCOLAS Y/O FORESTALES</string>
+    <string name="campoena02_cap_2400p1">Durante los últimos meses ¿Cuánto gastó en:</string>
+    <string name="campoena02_cap_2400a">a. Arrendamiento de tierras?</string>
+    <string name="campoena02_cap_2400b">b. Semillas?</string>
+    <string name="campoena02_cap_2400b1">Semillas (2100)</string>
+    <string name="campoena02_cap_2400b2">Compradas</string>
+    <string name="campoena02_cap_2400t">TOTAL</string>
+    
+    <string name="campoena02_cap_2400c">c. Abonos y fertilizantes?</string>
+    <string name="campoena02_cap_2400c1">De mi producción</string>
+    <string name="campoena02_cap_2400c2">Comprada</string>
+    <string name="campoena02_cap_2400d">d. Pesticidas, insecticidas, fungicidas, etc.?</string>
+    <string name="campoena02_cap_2400d1">Pesticidas</string>
+    <string name="campoena02_cap_2400d2">Insecticidas</string>
+    <string name="campoena02_cap_2400d3">Fungicidas</string>
+    <string name="campoena02_cap_2400d4">Otros</string>
+    <string name="campoena02_cap_2400e">e. Pago a jornaleros o peones (monetario y en especie)</string>
+    <string name="campoena02_cap_2400f">f. Compra de sacos, canastas, etc, para sus productos?</string>
+    <string name="campoena02_cap_2400g">g. Transportes (gasolina, lubricantes,etc.)?</string>
+    <string name="campoena02_cap_2400h">h. Almacenamiento de productos?</string>
+    <string name="campoena02_cap_2400i">i. Agua de riego?</string>
+    <string name="campoena02_cap_2400j">j. Elaboración de subproductos (insumos y materia prima)?</string>
+    <string name="campoena02_cap_2400j1">Subproductos (2100) - Materia Prima</string>
+    <string name="campoena02_cap_2400j2">Insumos</string>
+    <string name="campoena02_cap_2400k">k. Asistencia Técnica?</string>
+    <string name="campoena02_cap_2400l">l. Otros gastos como alquiler de maquinaria, tractores, compra de herramientas agrícolas, etc.?</string>
+    <string name="campoena02_cap_2400n">n. Productos agrícolas adquiridos con el FERTIABONO?</string>
+    <string name="campoena02_cap_2400l1">Alquiler de Maquinaria</string>
+    <string name="campoena02_cap_2400l2">Alquiler de tractores</string>
+    <string name="campoena02_cap_2400l3">Reparación de Maquinaria</string>
+    <string name="campoena02_cap_2400l4">Compra de herramientas agrícolas</string>
+    <string name="campoena02_cap_2400l5">Alquiler de yunta</string>
+    <string name="campoena02_cap_2400l6">Otros</string>
+    <string name="campoena02_cap_2400total">TOTAL DE GASTOS AGRÍCOLAS Y/O FORESTALES</string>
+</resources>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="red">#ff0000</color>
+    <color name="green">#00ff00</color>
+    <color name="green_enapres">#307E5D</color>
+    <color name="blue">#0000ff</color>
+    <color name="orange">#FF6600</color>
+    <color name="black">#000000</color>
+    <color name="micolor">#3366CC</color>
+    <color name="cajaweb">#FFFFB0</color>
+    <color name="mitextcolor">#FFFFFF</color>
+    <color name="amarillo">#FFFF33</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="verdeagua">#33FF00</color>
+    <color name="achurado">#CCCCCC</color>
+    <color name="gris">#666666</color>
+    <color name="griscabece">#80939393</color>
+    <color name="celeste">#0099FF</color>
+    <color name="celesteclaro">#A3D1F1</color>
+    <color name="celesteclarito">#99CCFF</color>
+    <color name="celesteenesarrhh">#A3D1F1</color>
+    <color name="deepskyblue">#00BFFF</color>
+    <color name="dodgerblue">#1E90FF</color>
+    <color name="WhiteSmoke">#F5F5F5</color>
+    <color name="celesteenesaguia">#A3D1F1</color>
+    <color name="selecgrilla">#E77A26</color>
+    <color name="amarillointens">#FFFF00</color>
+    <color name="transparente">#00000000</color>
+    <color name="logoverde">#33FF66</color>
+    <color name="marco">#138900</color>
+    <color name="marron">#CD853F</color>
+    <color name="marronclaro">#E8C7B6</color>
+    <color name="azulacero">#4682B4</color>
+    <color name="azulaceroscuro">#142534</color>
+    <color name="azulaceroclaro">#7ba7cc</color>
+    <color name="grisaceo">#4f4f4f</color>
+    <color name="grisaceooscuro">#141414</color>
+    <color name="grisaceoclaro">#cecece</color>
+    <color name="verdeaguatransparent">#8833FF00</color>
+    <color name="pressed_color">#4d90fe</color>
+    <color name="default_color">#ffffff</color>
+    <color name="enfocarlistado">#99CCFF</color>
+    <color name="naranjaclaro1">#FAB911</color>
+    <color name="crema">#FFF0C9</color>
+    
+<!--     https://paletadecolores.online/beige/ -->
+    <color name="beige1">#e8c39e</color>
+    <color name="beige4">#fdecd4</color>
+    
+    
+    <color name="grisacero">#828282</color>
+    <color name="grisaceroclaro">#a2a2a2</color>
+    <color name="grisacerooscuro">#5f5f5f</color>
+
+    <drawable name="highlight_pressed">#98dff3</drawable>
+    <drawable name="highlight_focused">#b9e6f3</drawable>
+
+    <color name="login_color_enedu2014">#3d9970</color>
+    <color name="login_color_body_enedu2014">#eaeaec</color>
+    <color name="verde_oscuro">#20503b</color>
+    <color name="verde_claro">#44ab7d</color>
+    <color name="lila_claro">#6B47B2</color>
+    <color name="lila_oscuro">#3D2E4C</color>
+    <color name="lila_celda">#EBD6FF</color>
+    <color name="azulmarino_claro">#66C2E0</color>
+    <color name="azulmarino_oscuro">#003D52</color>
+    <color name="tono_gris2">#484848</color>
+    <color name="login_color">#3d9970</color>
+    <color name="login_color_body">#eaeaec</color>
+    <color name="seal_brown">#321414</color>
+    <color name="dark_purpura">#6633ff</color>
+    <color name="dark_celeste">#6699ff</color>
+	<color name="dark_red">#3b0000</color>
+	<color name="light_red">#9d0000</color>
+	
+	<color name="dark_red_beca18">#9d0000</color>
+	<color name="light_red_beca18">#FF0000</color>
+	<color name="super_light_red_beca18">#FF4D4D</color>
+	
+	
+	<color name="light_celeste">#99CCFF</color>
+	<color name="dark_azul">#99ccff</color>
+	<color name="light_purpura">#663399</color>
+	<color name="light_green">#5E9CA0</color>
+	<color name="super_light_red">#ff3b3b</color>
+	
+	
+	<color name="super_light_purpura">#9999ff</color>
+	<color name="super_light_celeste">#cce6ff</color>
+	<color name="super_light_green">#98E6BB</color>
+	
+	<color name="dark_orange">#AB5308</color>
+	<color name="dark_green">#1E3D2C</color>
+	<color name="button_green">#385d60</color>
+	<color name="button_purpura">#6633ff</color>
+	<color name="button_celeste">#6699ff</color>
+	<color name="light_orange">#F69037</color>
+	<color name="super_light_orange">#FFE5CC</color>
+	<color name="azul_hog">#1A53FF</color>
+	
+	
+	<color name="azul_oscuro">#061d33</color>
+	
+	
+	<color name="light_azul_acero">#03A9F4</color>
+<!-- 	<color name="light_azul_purpura">#9999FF</color> -->
+	<color name="light_azul_purpura">#0f0f19</color>
+	<color name="dark_azul_acero">#0288D1</color>
+	<color name="dark_azul_purpura">#663399</color>
+	<color name="super_dark_azul_acero">#1976D2</color>
+<!-- 	<color name="super_dark_azul_purpura">#6666CC</color> -->
+	<color name="super_dark_azul_purpura">#5b5bb7</color>
+	
+	<color name="super_dark_azul_acero_dark">#166ABD</color>
+	
+	
+	
+	<color name="dark_verde_acero">#AFB42B</color>
+	<color name="light_verde_acero">#CDDC39</color>
+	<color name="super_light_verde_acero">#F0F4C3</color>
+	
+	
+	<color name="dark_pink">#C2185B</color>
+	<color name="light_pink">#E91E63</color>
+	<color name="super_light_pink">#F8BBD0</color>
+	
+		<!-- 	Pension 65 -->
+	<color name="light_plono">#9E9E9E</color>
+	<color name="dark_plono">#616161</color>
+	<!-- ENA 2015 -->
+	<color name="ena">#3E8B30</color>
+	<color name="enasuperlight">#77AD6E</color>
+	<color name="enalight">#64A259</color>
+	<color name="enadark">#12290E</color>
+	<color name="enasuperdark">#0C1B09</color>
+	
+	<color name="title_background">#ff222222</color>
+    <color name="foreground1">#ff355689</color>
+    
+    <color name="caso01">#ffa500</color>    
+	<color name="caso02">#62ff62</color>    
+	<color name="caso03">#ff4d4d</color>
+
+	<color name="beige">#9f693b</color>
+	<color name="super_dark_beige">#2e2219</color>
+	<color name="dark_beige">#473426</color>
+	<color name="light_beige">#cbb19d</color>
+	<color name="super_light_beige">#e5d8ce</color>
+	<color name="text_beige">#ffffe4</color>
+	
+	
+	<color name="skyblue">#09aad6</color>
+	<color name="super_dark_blue">#1a2d82</color>
+	<color name="dark_blue">#116fad</color>
+	<color name="light_sky">#09aad6</color>
+	<color name="super_light_sky">#00e5ff</color>
+	<color name="text_blue">#ffffff</color>
+	
+	<!-- Innova: -->
+<!-- 	<color name="blueviolet">#283a5e</color> -->
+	<color name="blueviolet">#293367</color>
+	<color name="super_dark_blueviolet">#101429</color>
+	<color name="dark_blueviolet">#181e3d</color>
+	<color name="light_blueviolet">#535b85</color>
+	<color name="super_light_blueviolet">#7e84a3</color>
+	<color name="text_blueviolet">#e9eaef</color>
+	
+	<!-- Encucon 2016 -->	
+	<color name="azulClaro">#1179B6</color>
+	<color name="dark_azulClaro">#1179B6</color>
+	<color name="linea_azul">#003082</color>
+</resources>

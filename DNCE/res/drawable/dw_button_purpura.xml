@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" >
+        <shape android:shape="rectangle">
+            <corners android:radius="5dip" />
+            <stroke android:width="1dip" android:color="@color/super_light_purpura" />
+            <gradient android:angle="-90" android:endColor="@color/button_purpura" android:startColor="@color/button_purpura" />
+        </shape>
+    </item>
+<!--     <item android:state_enabled="false"> -->
+<!--         <shape android:shape="rectangle"> -->
+<!--             <corners android:radius="5dip" /> -->
+<!--             <stroke android:width="1dip" android:color="@color/dark_green" /> -->
+<!--             <solid android:color="@color/light_green" /> -->
+<!--         </shape> -->
+<!--     </item> -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="5dip" />
+            <stroke android:width="1dip" android:color="@color/dark_purpura" />
+            <gradient android:angle="-90" android:endColor="@color/super_light_purpura" android:startColor="@color/super_light_purpura" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="5dip" />
+            <stroke android:width="1.1dip" android:color="@color/dark_purpura" />
+            <gradient android:angle="-90" android:endColor="@color/light_purpura" android:startColor="@color/light_purpura" />
+        </shape>
+    </item>
+</selector>

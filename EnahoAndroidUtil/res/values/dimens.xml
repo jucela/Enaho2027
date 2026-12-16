@@ -1,0 +1,17 @@
+<resources>
+
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+        
+<!--     DIMENSIONES para el componente Tablefixheaders -->
+    <dimen name="table_width">110dp</dimen>
+    <dimen name="table_height">40dp</dimen>
+    
+    <dimen name="margen_layout_seccion">5dp</dimen>
+    
+    <dimen name="pregunta_border">5dp</dimen>
+    <dimen name="pregunta_padding">5dp</dimen>
+    <dimen name="subpregunta_padding">10dp</dimen>
+    
+</resources>

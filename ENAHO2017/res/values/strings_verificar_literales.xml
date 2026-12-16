@@ -1,0 +1,9 @@
+<resources>
+        
+    <string name="vl_p1">Esta opción nos permite verificar y corregir todos los literales digitados durante la entrevista.</string>
+    <string name="vl_instrucciones">INSTRUCCIONES</string>
+    <string name="vl_instrucciones_1">1. Asegúrese de haber seleccionado el conglomerado a revisar en el buscador del Marco de Viviendas</string>
+    <string name="vl_instrucciones_2">2. Para visualizar los reportes puede A) Deslizar la pantalla de derecha a izquierda con el dedo ó B) Usar el menú de la parte superior derecha de la pantalla</string>
+    <string name="vl_instrucciones_3">3. Para corregir presione sobre el literal hasta visualizar el mensaje \"Editar (&#8230;)\" . Digite correctamente el literal y grabe con el botón Aceptar.</string>
+    
+</resources>

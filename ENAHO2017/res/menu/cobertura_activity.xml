@@ -1,0 +1,53 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="gob.inei.registronacional2014.Principal" >
+	
+    <item
+        android:id="@+id/action_enahop110"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho_p110"/>
+    
+    <item
+        android:id="@+id/action_viviendas"     
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/action_viviendas"/> 
+          
+    <item
+        android:id="@+id/action_enaho01"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho01"/>
+
+    <item
+        android:id="@+id/action_enaho01_cap600"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho01_cap600"/>
+    
+    <item
+        android:id="@+id/action_enaho01A"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho01A"/>
+    
+    <item
+        android:id="@+id/action_enaho01B"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho01B"/>
+    
+    <item
+        android:id="@+id/action_enaho02"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho02"/>
+    
+    <item
+        android:id="@+id/action_enaho04"
+        android:orderInCategory="100"
+        android:showAsAction="never"
+        android:title="@string/enaho04"/>
+    
+</menu>
