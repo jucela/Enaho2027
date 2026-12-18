@@ -49,6 +49,15 @@ import gob.inei.enaho.service.CopiaBDService;
 import gob.inei.enaho2027.R;
 import util.android.AndroidUtil;
 import util.exception.ManejarExcepcion;
+
+import android.graphics.drawable.Drawable;
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.text.method.HideReturnsTransformationMethod;
+import android.text.method.PasswordTransformationMethod;
+import android.widget.LinearLayout;
+import android.widget.ImageView;
+
 public class LoginActivity<YourActivity> 
 extends Activity 
 implements ManejarExcepcion
@@ -66,6 +75,17 @@ implements ManejarExcepcion
 	private boolean isSim;
 	private boolean isRed;
 	private boolean isDatosOn;
+	
+	private LinearLayout containerUsuario;
+	private LinearLayout containerClave;
+	private LinearLayout containerPin;
+
+	private TextView labelUsuario;
+	private TextView labelClave;
+	private TextView labelPin;
+	private ImageView btnMostrarClave;
+
+	private boolean claveVisible = false;
 	
 	//private UsuarioService service = AppContext.getServices().getUsuarioService();
 	private CopiaBDService copiaBDService = AppContext.getServices().getCopiaBDService();
@@ -117,6 +137,18 @@ implements ManejarExcepcion
 		lyContainerPin = (LinearLayout) findViewById(R.id.containerPin);
 		lyContainerPin.setVisibility(View.GONE);
 		txtPIN.setVisibility(View.GONE);
+		
+		containerUsuario = (LinearLayout) findViewById(R.id.containerUsuario);
+		containerClave = (LinearLayout) findViewById(R.id.containerClave);
+		containerPin = (LinearLayout) findViewById(R.id.containerPin);
+
+		labelUsuario = (TextView) findViewById(R.id.labelUsuario);
+		labelClave = (TextView) findViewById(R.id.labelClave);
+		labelPin = (TextView) findViewById(R.id.labelPin);
+
+		btnMostrarClave = (ImageView) findViewById(R.id.btnMostrarClave);
+
+		inicializarCamposLogin();
 		
 		
 		//txtUSUARIO.setText("JLAVADO");
@@ -442,7 +474,7 @@ implements ManejarExcepcion
 	            	
 	            	new AlertDialog.Builder(LoginActivity.this)
 		              .setTitle("Modo de Acceso")
-		              .setMessage("Est�s seguro de iniciar en MODO DIGITADOR")
+		              .setMessage("Estás seguro de iniciar en MODO DIGITADOR")
 		              .setCancelable(false) //modal
 		              .setNegativeButton("Cancelar", new OnClickListener() {
 						@Override
@@ -521,6 +553,193 @@ implements ManejarExcepcion
 		return true;
 	}
 	
+
+
+private void inicializarCamposLogin() {
+
+    configurarCampo(txtUSUARIO, labelUsuario, containerUsuario);
+    configurarCampo(txtCLAVE, labelClave, containerClave);
+    configurarCampo(txtPIN, labelPin, containerPin);
+
+    btnMostrarClave.setOnClickListener(new View.OnClickListener() {
+        @Override
+        public void onClick(View v) {
+            alternarVisibilidadClave();
+        }
+    });
+}
+
+private void configurarCampo(
+        final EditText editText,
+        final TextView label,
+        final LinearLayout container) {
+
+    actualizarCampo(editText, label, container);
+
+    editText.setOnFocusChangeListener(new View.OnFocusChangeListener() {
+        @Override
+        public void onFocusChange(View v, boolean hasFocus) {
+            actualizarCampo(editText, label, container);
+        }
+    });
+
+    editText.addTextChangedListener(new TextWatcher() {
+
+        @Override
+        public void beforeTextChanged(
+                CharSequence s, int start, int count, int after) {
+        }
+
+        @Override
+        public void onTextChanged(
+                CharSequence s, int start, int before, int count) {
+
+            actualizarCampo(editText, label, container);
+        }
+
+        @Override
+        public void afterTextChanged(Editable s) {
+        }
+    });
+}
+
+	private void actualizarCampox(
+	        EditText editText,
+	        TextView label,
+	        LinearLayout container) {
 	
-		
+	    boolean tieneTexto = editText.getText().length() > 0;
+	    boolean tieneFoco = editText.hasFocus();
+	
+	    label.setVisibility(
+	            (tieneTexto || tieneFoco) ? View.VISIBLE : View.GONE);
+	
+	    if (tieneTexto || tieneFoco) {
+	        container.setBackgroundResource(
+	                R.drawable.bg_input_focused);
+	    } else {
+	        container.setBackgroundResource(
+	                R.drawable.bg_input_normal);
+	    }
+	}
+	
+
+	private void actualizarCampo(
+	        EditText editText,
+	        TextView label,
+	        LinearLayout container) {
+	
+	    boolean tieneTexto = editText.getText().length() > 0;
+	    boolean tieneFoco = editText.hasFocus();
+	
+	    // Mostrar etiqueta flotante cuando tiene foco o contenido
+	    boolean mostrarLabel = tieneTexto || tieneFoco;
+	
+	    label.setVisibility(
+	            mostrarLabel ? View.VISIBLE : View.GONE);
+	
+	    // Ocultar hint cuando aparece la etiqueta flotante
+	    if (mostrarLabel) {
+	        editText.setHint("");
+	    } else {
+	        if (editText == txtUSUARIO) {
+	            editText.setHint(R.string.h_usuario);
+	        } else if (editText == txtCLAVE) {
+	            editText.setHint(R.string.h_clave);
+	        } else if (editText == txtPIN) {
+	            editText.setHint(R.string.h_pin);
+	        }
+	    }
+	
+	    // Cambiar apariencia del borde
+	    if (tieneFoco) {
+	        container.setBackgroundResource(
+	                R.drawable.bg_input_focused);
+	    } else {
+	        container.setBackgroundResource(
+	                R.drawable.bg_input_normal);
+	    }
+	}
+
+
+	private void alternarVisibilidadClavex() {
+	
+	    int posicion = txtCLAVE.getSelectionStart();
+	
+	    claveVisible = !claveVisible;
+	
+	    if (claveVisible) {
+	
+	        txtCLAVE.setTransformationMethod(
+	                HideReturnsTransformationMethod.getInstance());
+	
+	        //btnMostrarClave.setText("⊘");
+	        btnMostrarClave.setContentDescription(
+	                "Ocultar contraseña");
+	
+	    } else {
+	
+	        txtCLAVE.setTransformationMethod(
+	                PasswordTransformationMethod.getInstance());
+	
+	        //btnMostrarClave.setText("◉");
+	        btnMostrarClave.setContentDescription(
+	                "Mostrar contraseña");
+	    }
+	
+	    if (posicion >= 0) {
+	        txtCLAVE.setSelection(
+	                Math.min(posicion, txtCLAVE.length()));
+	    }
+	}
+
+	private void alternarVisibilidadClave() {
+
+	    int posicion = txtCLAVE.getSelectionStart();
+
+	    claveVisible = !claveVisible;
+
+	    if (claveVisible) {
+
+	        txtCLAVE.setInputType(
+	            android.text.InputType.TYPE_CLASS_TEXT |
+	            android.text.InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS
+	        );
+
+	        txtCLAVE.setTransformationMethod(
+	            android.text.method.HideReturnsTransformationMethod.getInstance()
+	        );
+
+	        btnMostrarClave.setImageResource(
+	            R.drawable.ojo
+	        );
+
+	        btnMostrarClave.setContentDescription("Ocultar contraseña");
+
+	    } else {
+
+	        txtCLAVE.setInputType(
+	            android.text.InputType.TYPE_CLASS_TEXT |
+	            android.text.InputType.TYPE_TEXT_FLAG_CAP_CHARACTERS |
+	            android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
+	        );
+
+	        txtCLAVE.setTransformationMethod(
+	            android.text.method.PasswordTransformationMethod.getInstance()
+	        );
+
+	        btnMostrarClave.setImageResource(
+	            R.drawable.invisible
+	        );
+
+	        btnMostrarClave.setContentDescription("Mostrar contraseña");
+	    }
+
+	    if (posicion >= 0) {
+	        txtCLAVE.setSelection(
+	            Math.min(posicion, txtCLAVE.length())
+	        );
+	    }
+	}
+	
 }

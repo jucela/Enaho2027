@@ -6,7 +6,7 @@
     
     <string name="uno">1</string>   
     
-    <string name="app_version">Version</string>
+    <string name="app_version">Versión:</string>
 
     <string name="navigation_drawer_open">Open navigation drawer</string>
     <string name="navigation_drawer_close">Close navigation drawer</string>
@@ -224,7 +224,7 @@
     <string name="c_tot">TOT</string>
 
     
-    <string name="h_clave">Clave</string>
+    <string name="h_clave">Contraseña</string>
     <string name="h_usuario">Usuario</string>
     <string name="h_pin">PIN</string>
     
