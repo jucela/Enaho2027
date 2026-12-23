@@ -62,6 +62,10 @@ extends Enaho01AFragment {
 	public TextFieldInput in516r3;
 	public TextFieldInput in516r4;
 	
+	@FieldAnnotation(orderIndex=2) 
+	public RadioGroupOtherField rg516a; 
+	Input1 in516a; 
+	
 	
 	ButtonComponent btnP516_;        //Buscar Actividad Economica
 	@FieldAnnotation(orderIndex=2)
@@ -208,6 +212,49 @@ extends Enaho01AFragment {
 		f.agregar("P516R4",in516r4);
 		
 		/*FIN P516*/
+		
+		/*INICIO P516A*/
+		rg516a = new RadioGroupOtherField(getActivity()).size(WRAP_CONTENT,WRAP_CONTENT).orientation(ORIENTATION.VERTICAL);
+		in516a = new RadioGroupOtherFieldInput(rg516a)
+			.agregar("1", "La agricultura o crianza de animales o ambas")
+			.agregar("2", "La pesca")
+			.agregar("3", "Otro tipo de actividad")
+			.setOnCambioValorListener(new OnCambioValor1Listener() {			
+				@Override
+				public void onCambioValor(String valor) throws Exception {
+					System.out.println("JUCE_506A:"+valor);
+					String Pg517 = in517.getValor();
+					if(!valor.isEmpty()) {//falta actaulizar como 506A
+						
+						if(valor.equals("1") || valor.equals("2")) { //->P517H
+							if(Pg517.equals("1") || Pg517.equals("2")) {
+								in517h.setRelevancia(true);
+								in517a.setRelevancia(false);
+							}else if(Pg517.equals("3") || Pg517.equals("4") || Pg517.equals("10") || Pg517.equals("11")) {
+								in509a.setRelevancia(false);
+								in510.setRelevancia(true);
+							}else if(Pg517.equals("6") || Pg517.equals("8") || Pg517.equals("9") || Pg517.equals("12") || Pg517.equals("13")) {
+								in509a.setRelevancia(false);
+								in510.setRelevancia(false);
+							}
+						}else {//->P517B1
+							if(Pg517.equals("1") || Pg517.equals("2")) {
+								in509a.setRelevancia(false);
+								in510.setRelevancia(false);
+							}else if(Pg517.equals("3") || Pg517.equals("4") || Pg517.equals("10") || Pg517.equals("11")) {
+								in509a.setRelevancia(false);
+								in510.setRelevancia(true);
+							}else if(Pg517.equals("6") || Pg517.equals("8") || Pg517.equals("9") || Pg517.equals("12") || Pg517.equals("13")) {
+								in509a.setRelevancia(false);
+								in510.setRelevancia(false);
+							}
+						}																
+					}
+				}
+			})	
+		;	
+		f.agregar("P516A",in516a);	
+		/*FIN P516A*/
 		
 		/*INICIO P517*/
 //		rgP517 = new RadioGroupOtherField(getActivity(),

@@ -401,12 +401,30 @@ extends Enaho01AFragment {
 						
 					}
 					
-					if(valor.equals("5") || valor.equals("8") || valor.equals("9") || valor.equals("12") || valor.equals("13")){//->510A1,510B
+					if(
+						//valor.equals("5") || valor.equals("8") || valor.equals("9") || 
+							valor.equals("12") || valor.equals("13")){//->510A1,510B
 						System.out.println("JUCE_507:C");
 						in508.setRelevancia(false);
 						in509.setRelevancia(false);
 						in509a.setRelevancia(false);
 						in510.setRelevancia(false);
+						in510a1.setRelevancia(true);	
+						in510b.setRelevancia(true);
+						
+					}
+					
+					if(valor.equals("8") || valor.equals("9")){//->A2					
+						System.out.println("JUCE_507:D");
+						in508.setRelevancia(false);
+						in509.setRelevancia(false);		
+						if(Pg506a.equals("1") || Pg506a.equals("2")) {//->P509A
+							in509a.setRelevancia(true);
+							in510.setRelevancia(false);
+						}else {//->P510A1
+							in509a.setRelevancia(false);
+							in510.setRelevancia(false);
+						}
 						in510a1.setRelevancia(true);	
 						in510b.setRelevancia(true);
 						
